@@ -19,7 +19,7 @@ async function init() {
   const mode = weekMode();
   if (mode !== "current") {
     document.getElementById("weekTitle").textContent = `NFL matchups, Week ${sched.week}`;
-    document.title = `Week ${sched.week} · NFL Matchups`;
+    document.title = `NFL matchups, Week ${sched.week} · Weekly Gridiron Board`;
   }
   if (!games.length) {
     gameList.innerHTML = mode === "current"
