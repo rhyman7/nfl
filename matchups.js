@@ -18,7 +18,7 @@ async function init() {
   const games = (sched && sched.games) || [];
   const mode = weekMode();
   if (mode !== "current") {
-    document.getElementById("weekTitle").textContent = `Week ${sched.week}`;
+    document.getElementById("weekTitle").textContent = `NFL matchups, Week ${sched.week}`;
     document.title = `Week ${sched.week} · NFL Matchups`;
   }
   if (!games.length) {
@@ -29,11 +29,11 @@ async function init() {
   }
 
   const count = `${games.length} game${games.length === 1 ? "" : "s"}`;
-  document.getElementById("weekTitle").textContent = `Week ${sched.week}`;
+  document.getElementById("weekTitle").textContent = `NFL matchups, Week ${sched.week}`;
   document.getElementById("weekSub").textContent =
     mode === "past" ? `${count}, final scores. Pick a game for its box score.`
     : mode === "upcoming" ? `${count} on the schedule. Full matchups open when Week ${sched.week} is the current week.`
-    : `${count}. Team stats through Week ${DATA.throughWeek}. Pick a game for the full matchup.`;
+    : `${count}. Pick a game to see both teams' stats, injuries and the betting line. Stats run through Week ${DATA.throughWeek}.`;
 
   const confSel = document.getElementById("confFilter");
   confSel.innerHTML = `<option value="">Conferences</option>` + ["AFC", "NFC"].map(c =>
