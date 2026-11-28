@@ -11,9 +11,9 @@ async function init() {
   }
   const games = scheduleGames().filter(g => DATA.teams[g.away] && DATA.teams[g.home])
     .slice().sort((a, b) => gameStart(a) - gameStart(b));
-  document.getElementById("edgesTitle").textContent = `Week ${DATA.schedule.week} Edges`;
+  document.getElementById("edgesTitle").textContent = `NFL weekly edges, Week ${DATA.schedule.week}`;
   document.getElementById("edgesSub").textContent =
-    `${games.length} games. Stats through Week ${DATA.throughWeek}.` + (injSource() ? ` ${injSource()}.` : "");
+    `Every game's line, pace and matchup numbers on one board, then the players projected above their average. ${games.length} games. Stats through Week ${DATA.throughWeek}.` + (injSource() ? ` ${injSource()}.` : "");
   const draw = () => {
     document.getElementById("gameBoard").innerHTML = gameBoard(games);
     document.getElementById("propBoards").innerHTML = propBoards(games);

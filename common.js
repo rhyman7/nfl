@@ -284,8 +284,9 @@ function initWeekPicker(host) {
       const dates = w.from && w.to ? `, ${w.from === w.to ? day(w.from) : day(w.from) + " to " + day(w.to)}` : "";
       return `<a href="${weekHref(w.week)}" class="wk ${state}${w.week === shown ? " sel" : ""}"${w.week === shown ? ' aria-current="page"' : ""} title="${escapeHtml(`Week ${w.week}${dates}: ${what(w.week)}`)}"><span class="wk-pre">Week </span>${w.week}</a>`;
     }).join("") + `</div>`;
-  const back = host.querySelector(":scope > .back-link");
-  if (back) back.insertAdjacentElement("afterend", box); else host.insertAdjacentElement("afterbegin", box);
+  // where it goes: the page's own slot, else after the back link, else first in the row
+  const slot = host.querySelector(":scope > .week-slot"), back = host.querySelector(":scope > .back-link");
+  if (slot) slot.replaceWith(box); else if (back) back.insertAdjacentElement("afterend", box); else host.insertAdjacentElement("afterbegin", box);
   const sel = box.querySelector(".wp-sel");
   sel.addEventListener("change", () => { location.href = weekHref(+sel.value); });
   window.addEventListener("pageshow", () => { sel.value = String(cur); });   // back from another week: show this one again
