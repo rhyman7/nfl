@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-11-28 (10:50 AM ET) — daily refresh, Week 12
+- Commit "Week 12 daily refresh (2026-11-28)". Through Week 11, schedule Week 12 (16 games, no byes; 5 final: LA 26-13 GB, CHI 39-35 at DET, PHI 39-38 at DAL, BUF 13-10 KC, PIT 27-5 DEN). Published.
+- Lines moved vs 11-27 publish (home spread / total; DEN@PIT is now its closing line): DEN@PIT total 37.5 → 36.5; NO@CIN 10.0/49.5 → 9.5/48.5; NYG@IND spread -6.0 → -5.5; TEN@JAX spread 14.5 → 14.0; NE@LAC -2.5/35.5 → -3.0/34.5; SEA@SF 3.0/43.5 → -1.5/42.5 (favorite flipped to SEA); LV@CLE total 39.5 → 38.5. Week 13+ file lines also refreshed.
+- Referees: 0 of 16 games assigned (still blank in nflverse games.csv, including the five finals; flagged).
+- Fallback: PFR standings not fetched (no web-fetch tool in this run). Records from games.csv; SoS/SRS/OSRS/DSRS computed from final scores through Week 11 (scripts/srs.py).
+- Fresh clone used: the workspace's old clone had diverged from origin/main (main was force-updated), so the fast-forward failed.
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-11-24). All data checks, scripts/smoke.py and the headless interaction tests passed.
+
 ## 2026-11-27 (10:50 AM ET) — daily refresh, Week 12
 - Commit "Week 12 daily refresh (2026-11-27)". Through Week 11, schedule Week 12 (16 games, no byes; 4 final: LA 26-13 GB, CHI 39-35 at DET, PHI 39-38 at DAL, BUF 13-10 KC). Published.
 - Lines moved vs 11-26 publish (home spread / total; KC@BUF is now its closing line): KC@BUF total 45.5 → 46.5; DEN@PIT total 36.5 → 37.5; NYJ@MIA -4.5/40.5 → -5.5/39.5; TEN@JAX total 49.5 → 48.5; NE@LAC spread -1.5 → -2.5; SEA@SF 2.5/44.5 → 3.0/43.5; LV@CLE total 40.5 → 39.5. Week 13+ file lines also refreshed.
