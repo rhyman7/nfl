@@ -258,9 +258,50 @@ function boardQb(g, teamName) {
   return best ? best.n : null;
 }
 
+// A page on the shared frame (a #pageControls row under its title; rhyman7.github.io's DESIGN.md)
+// has no header row of its own, so the week control is built into that row: on a computer a
+// stepper (previous week, a list of every week, next week), on a phone the week strip.
+function initWeekPicker(host) {
+  if (!SEASON || LIVE_WEEK == null || host.querySelector(".weekbox")) return;
+  const page = document.body.dataset.page;
+  const shown = page === "week" || page === "matchup" ? VIEW_WEEK : null;
+  const cur = shown != null ? shown : LIVE_WEEK;
+  const weeks = SEASON.weeks.map(w => w.week);
+  const day = d => new Date(d + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric" });
+  const what = w => (w === LIVE_WEEK ? "this week" : w < LIVE_WEEK ? "final scores" : "schedule");
+  const at = weeks.indexOf(cur), prev = at > 0 ? weeks[at - 1] : null, next = at >= 0 && at < weeks.length - 1 ? weeks[at + 1] : null;
+  const arrow = d => `<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"></path></svg>`;
+  const step = (w, label, d) => w == null
+    ? `<span class="wp-step off" aria-hidden="true">${arrow(d)}</span>`
+    : `<a class="wp-step" href="${weekHref(w)}" aria-label="${label} week, Week ${w}" title="Week ${w}: ${what(w)}">${arrow(d)}</a>`;
+  const box = document.createElement("div");
+  box.className = "weekbox no-print";
+  box.innerHTML = `<div class="weekpick" role="group" aria-label="Week">${step(prev, "Previous", "M15 5l-7 7 7 7")}<select class="wp-sel" aria-label="Week">${
+    weeks.map(w => `<option value="${w}"${w === cur ? " selected" : ""}>Week ${w}${w === LIVE_WEEK ? " (now)" : ""}</option>`).join("")
+  }</select>${step(next, "Next", "M9 5l7 7-7 7")}</div>` +
+    `<div class="weeknav" role="navigation" aria-label="Weeks">` + SEASON.weeks.map(w => {
+      const state = w.week === LIVE_WEEK ? "now" : w.week < LIVE_WEEK ? "past" : "next";
+      const dates = w.from && w.to ? `, ${w.from === w.to ? day(w.from) : day(w.from) + " to " + day(w.to)}` : "";
+      return `<a href="${weekHref(w.week)}" class="wk ${state}${w.week === shown ? " sel" : ""}"${w.week === shown ? ' aria-current="page"' : ""} title="${escapeHtml(`Week ${w.week}${dates}: ${what(w.week)}`)}"><span class="wk-pre">Week </span>${w.week}</a>`;
+    }).join("") + `</div>`;
+  const back = host.querySelector(":scope > .back-link");
+  if (back) back.insertAdjacentElement("afterend", box); else host.insertAdjacentElement("afterbegin", box);
+  const sel = box.querySelector(".wp-sel");
+  sel.addEventListener("change", () => { location.href = weekHref(+sel.value); });
+  window.addEventListener("pageshow", () => { sel.value = String(cur); });   // back from another week: show this one again
+  // the phone strip scrolls sideways and starts on the week in view
+  const strip = box.querySelector(".weeknav"), focus = strip.querySelector(".sel") || strip.querySelector(".now");
+  const fit = () => { if (focus && strip.clientWidth) strip.scrollLeft = focus.offsetLeft - strip.offsetLeft - (strip.clientWidth - focus.offsetWidth) / 2; };
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  window.addEventListener("resize", fit);
+}
+
 // The week strip in the top bar, just left of the player search: one link per week,
 // ending at the season's last week. Finished weeks open their scores, later weeks their schedule.
 function initWeekNav() {
+  const host = document.getElementById("pageControls");
+  if (host) { initWeekPicker(host); return; }
   const nav = document.querySelector(".topbar .topnav");
   if (!nav || !SEASON || LIVE_WEEK == null || nav.querySelector(".weeknav")) return;
   const page = document.body.dataset.page;
@@ -1083,15 +1124,18 @@ function playerIndex() {
   return PLAYER_INDEX;
 }
 
-// Search box in the top bar: type a name, pick a player, and his game log opens.
+// Search box in the top bar (or the controls row of a page on the shared frame): type a name, pick a player, and his game log opens.
 function initPlayerSearch() {
-  const bar = document.querySelector(".topbar");
+  const host = document.getElementById("pageControls");   // a page on the shared frame: the controls row under its title
+  const bar = host || document.querySelector(".topbar");
   if (!bar || bar.querySelector(".psearch") || !DATA.gameLogs) return;
   const wrap = document.createElement("div");
   wrap.className = "psearch no-print";
   wrap.innerHTML = `<input type="search" placeholder="Search players" aria-label="Search players" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="psearchList">
     <ul class="psearch-list" id="psearchList" role="listbox" hidden></ul>`;
-  (bar.querySelector(".topnav") || bar).appendChild(wrap);
+  const spacer = host && host.querySelector(":scope > .wgb-spacer");
+  if (spacer) spacer.insertAdjacentElement("beforebegin", wrap);
+  else (bar.querySelector(".topnav") || bar).appendChild(wrap);
   const input = wrap.querySelector("input"), list = wrap.querySelector("ul");
   let hits = [], active = -1;
   const norm = x => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[.'’-]/g, "");

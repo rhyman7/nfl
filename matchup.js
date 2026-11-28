@@ -31,6 +31,10 @@ async function init() {
 
   const away = DATA.teams[g.away], home = DATA.teams[g.home];
   document.title = `${away.abbr} ${g.neutral ? "vs" : "@"} ${home.abbr}${mode === "current" ? "" : ", Week " + VIEW_WEEK} · NFL Matchups`;
+  // the page title names the game by the teams' nicknames (the header under it has the full names)
+  const nick = t => String(t.team || t.abbr).split(" ").pop();
+  const pageTitle = document.getElementById("pageTitle");
+  if (pageTitle) pageTitle.textContent = `${nick(away)} ${g.neutral ? "vs" : "at"} ${nick(home)}, Week ${VIEW_WEEK}`;
 
   if (mode !== "current") {
     // another week: the game header, then the box score (finished) or a pointer back (not played yet)
