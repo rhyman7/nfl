@@ -3,8 +3,8 @@
  "week": 12,
  "league": "nfl",
  "title": "NFL Week 12 Matchup Report",
- "dataGeneratedAt": "2026-11-27T15:52:05.378418+00:00",
- "generatedAt": "2026-11-28T15:30:21Z",
+ "dataGeneratedAt": "2026-11-28T15:51:55.051566+00:00",
+ "generatedAt": "2026-11-28T15:55:20Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,52 +19,32 @@
  ],
  "slate": {
   "best": [
+   13,
    14,
    15,
-   16,
-   17
+   16
   ],
   "td": [
-   18,
-   19
+   17,
+   18
   ],
   "floors": [
-   20,
-   21
+   19,
+   20
   ],
   "bye": [
-   22,
-   23
+   21,
+   22
   ]
  },
  "games": [
-  {
-   "id": "2026_12_DEN_PIT",
-   "label": "DEN @ PIT",
-   "file": "NFL_Week12_DEN-PIT_packet",
-   "pages": {
-    "report": [
-     2
-    ],
-    "matchup": [
-     8,
-     9
-    ],
-    "epa": [
-     4
-    ]
-   },
-   "missing": [
-    "Value board"
-   ]
-  },
   {
    "id": "2026_12_ATL_MIN",
    "label": "ATL @ MIN",
    "file": "NFL_Week12_ATL-MIN_packet",
    "pages": {
     "report": [
-     3
+     2
     ],
     "matchup": [
      10,
@@ -85,7 +65,7 @@
    "file": "NFL_Week12_BAL-HOU_packet",
    "pages": {
     "report": [
-     4
+     3
     ],
     "matchup": [
      12,
@@ -106,7 +86,7 @@
    "file": "NFL_Week12_NO-CIN_packet",
    "pages": {
     "report": [
-     5
+     4
     ],
     "matchup": [
      14,
@@ -127,7 +107,7 @@
    "file": "NFL_Week12_NYG-IND_packet",
    "pages": {
     "report": [
-     6
+     5
     ],
     "matchup": [
      16,
@@ -148,7 +128,7 @@
    "file": "NFL_Week12_NYJ-MIA_packet",
    "pages": {
     "report": [
-     7
+     6
     ],
     "matchup": [
      18,
@@ -169,7 +149,7 @@
    "file": "NFL_Week12_TEN-JAX_packet",
    "pages": {
     "report": [
-     8
+     7
     ],
     "matchup": [
      20,
@@ -190,7 +170,7 @@
    "file": "NFL_Week12_NE-LAC_packet",
    "pages": {
     "report": [
-     9
+     8
     ],
     "matchup": [
      22,
@@ -211,7 +191,7 @@
    "file": "NFL_Week12_SEA-SF_packet",
    "pages": {
     "report": [
-     10
+     9
     ],
     "matchup": [
      24,
@@ -232,7 +212,7 @@
    "file": "NFL_Week12_WAS-ARI_packet",
    "pages": {
     "report": [
-     11
+     10
     ],
     "matchup": [
      26,
@@ -253,7 +233,7 @@
    "file": "NFL_Week12_LV-CLE_packet",
    "pages": {
     "report": [
-     12
+     11
     ],
     "matchup": [
      28,
@@ -274,7 +254,7 @@
    "file": "NFL_Week12_CAR-TB_packet",
    "pages": {
     "report": [
-     13
+     12
     ],
     "matchup": [
      30,
