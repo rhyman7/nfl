@@ -2381,7 +2381,11 @@
             "rank": 32
           }
         },
-        "rzTrips": 38
+        "rzTrips": 38,
+        "fum": {
+          "n": 15,
+          "rec": 9
+        }
       },
       "pace": {
         "ppg": {
@@ -4239,7 +4243,11 @@
             "rank": 7
           }
         },
-        "rzTrips": 36
+        "rzTrips": 36,
+        "fum": {
+          "n": 26,
+          "rec": 15
+        }
       },
       "pace": {
         "ppg": {
@@ -6296,7 +6304,11 @@
             "rank": 20
           }
         },
-        "rzTrips": 41
+        "rzTrips": 41,
+        "fum": {
+          "n": 22,
+          "rec": 8
+        }
       },
       "pace": {
         "ppg": {
@@ -8144,7 +8156,11 @@
             "rank": 6
           }
         },
-        "rzTrips": 52
+        "rzTrips": 52,
+        "fum": {
+          "n": 23,
+          "rec": 13
+        }
       },
       "pace": {
         "ppg": {
@@ -9984,7 +10000,11 @@
             "rank": 18
           }
         },
-        "rzTrips": 44
+        "rzTrips": 44,
+        "fum": {
+          "n": 19,
+          "rec": 11
+        }
       },
       "pace": {
         "ppg": {
@@ -11808,7 +11828,11 @@
             "rank": 9
           }
         },
-        "rzTrips": 51
+        "rzTrips": 51,
+        "fum": {
+          "n": 20,
+          "rec": 7
+        }
       },
       "pace": {
         "ppg": {
@@ -13675,7 +13699,11 @@
             "rank": 10
           }
         },
-        "rzTrips": 50
+        "rzTrips": 50,
+        "fum": {
+          "n": 23,
+          "rec": 11
+        }
       },
       "pace": {
         "ppg": {
@@ -15533,7 +15561,11 @@
             "rank": 21
           }
         },
-        "rzTrips": 35
+        "rzTrips": 35,
+        "fum": {
+          "n": 27,
+          "rec": 11
+        }
       },
       "pace": {
         "ppg": {
@@ -17596,7 +17628,11 @@
             "rank": 4
           }
         },
-        "rzTrips": 52
+        "rzTrips": 52,
+        "fum": {
+          "n": 19,
+          "rec": 9
+        }
       },
       "pace": {
         "ppg": {
@@ -19404,7 +19440,11 @@
             "rank": 5
           }
         },
-        "rzTrips": 38
+        "rzTrips": 38,
+        "fum": {
+          "n": 21,
+          "rec": 13
+        }
       },
       "pace": {
         "ppg": {
@@ -21292,7 +21332,11 @@
             "rank": 11
           }
         },
-        "rzTrips": 49
+        "rzTrips": 49,
+        "fum": {
+          "n": 16,
+          "rec": 8
+        }
       },
       "pace": {
         "ppg": {
@@ -23130,7 +23174,11 @@
             "rank": 19
           }
         },
-        "rzTrips": 44
+        "rzTrips": 44,
+        "fum": {
+          "n": 25,
+          "rec": 15
+        }
       },
       "pace": {
         "ppg": {
@@ -25025,7 +25073,11 @@
             "rank": 8
           }
         },
-        "rzTrips": 42
+        "rzTrips": 42,
+        "fum": {
+          "n": 13,
+          "rec": 7
+        }
       },
       "pace": {
         "ppg": {
@@ -27071,7 +27123,11 @@
             "rank": 25
           }
         },
-        "rzTrips": 31
+        "rzTrips": 31,
+        "fum": {
+          "n": 18,
+          "rec": 9
+        }
       },
       "pace": {
         "ppg": {
@@ -29033,7 +29089,11 @@
             "rank": 15
           }
         },
-        "rzTrips": 47
+        "rzTrips": 47,
+        "fum": {
+          "n": 19,
+          "rec": 10
+        }
       },
       "pace": {
         "ppg": {
@@ -30908,7 +30968,11 @@
             "rank": 28
           }
         },
-        "rzTrips": 46
+        "rzTrips": 46,
+        "fum": {
+          "n": 22,
+          "rec": 15
+        }
       },
       "pace": {
         "ppg": {
@@ -32738,7 +32802,11 @@
             "rank": 23
           }
         },
-        "rzTrips": 47
+        "rzTrips": 47,
+        "fum": {
+          "n": 19,
+          "rec": 5
+        }
       },
       "pace": {
         "ppg": {
@@ -34588,7 +34656,11 @@
             "rank": 24
           }
         },
-        "rzTrips": 29
+        "rzTrips": 29,
+        "fum": {
+          "n": 26,
+          "rec": 15
+        }
       },
       "pace": {
         "ppg": {
@@ -36583,7 +36655,11 @@
             "rank": 3
           }
         },
-        "rzTrips": 50
+        "rzTrips": 50,
+        "fum": {
+          "n": 26,
+          "rec": 14
+        }
       },
       "pace": {
         "ppg": {
@@ -38498,7 +38574,11 @@
             "rank": 22
           }
         },
-        "rzTrips": 29
+        "rzTrips": 29,
+        "fum": {
+          "n": 18,
+          "rec": 6
+        }
       },
       "pace": {
         "ppg": {
@@ -40371,7 +40451,11 @@
             "rank": 1
           }
         },
-        "rzTrips": 29
+        "rzTrips": 29,
+        "fum": {
+          "n": 16,
+          "rec": 10
+        }
       },
       "pace": {
         "ppg": {
@@ -42313,7 +42397,11 @@
             "rank": 17
           }
         },
-        "rzTrips": 39
+        "rzTrips": 39,
+        "fum": {
+          "n": 23,
+          "rec": 11
+        }
       },
       "pace": {
         "ppg": {
@@ -44137,7 +44225,11 @@
             "rank": 26
           }
         },
-        "rzTrips": 35
+        "rzTrips": 35,
+        "fum": {
+          "n": 23,
+          "rec": 11
+        }
       },
       "pace": {
         "ppg": {
@@ -46027,7 +46119,11 @@
             "rank": 29
           }
         },
-        "rzTrips": 34
+        "rzTrips": 34,
+        "fum": {
+          "n": 22,
+          "rec": 11
+        }
       },
       "pace": {
         "ppg": {
@@ -48015,7 +48111,11 @@
             "rank": 16
           }
         },
-        "rzTrips": 41
+        "rzTrips": 41,
+        "fum": {
+          "n": 29,
+          "rec": 12
+        }
       },
       "pace": {
         "ppg": {
@@ -49858,7 +49958,11 @@
             "rank": 30
           }
         },
-        "rzTrips": 27
+        "rzTrips": 27,
+        "fum": {
+          "n": 18,
+          "rec": 7
+        }
       },
       "pace": {
         "ppg": {
@@ -51701,7 +51805,11 @@
             "rank": 31
           }
         },
-        "rzTrips": 37
+        "rzTrips": 37,
+        "fum": {
+          "n": 21,
+          "rec": 12
+        }
       },
       "pace": {
         "ppg": {
@@ -53552,7 +53660,11 @@
             "rank": 2
           }
         },
-        "rzTrips": 41
+        "rzTrips": 41,
+        "fum": {
+          "n": 18,
+          "rec": 6
+        }
       },
       "pace": {
         "ppg": {
@@ -55532,7 +55644,11 @@
             "rank": 13
           }
         },
-        "rzTrips": 47
+        "rzTrips": 47,
+        "fum": {
+          "n": 21,
+          "rec": 9
+        }
       },
       "pace": {
         "ppg": {
@@ -57359,7 +57475,11 @@
             "rank": 26
           }
         },
-        "rzTrips": 39
+        "rzTrips": 39,
+        "fum": {
+          "n": 17,
+          "rec": 10
+        }
       },
       "pace": {
         "ppg": {
@@ -59275,7 +59395,11 @@
             "rank": 14
           }
         },
-        "rzTrips": 33
+        "rzTrips": 33,
+        "fum": {
+          "n": 18,
+          "rec": 9
+        }
       },
       "pace": {
         "ppg": {
@@ -61152,7 +61276,11 @@
             "rank": 12
           }
         },
-        "rzTrips": 34
+        "rzTrips": 34,
+        "fum": {
+          "n": 19,
+          "rec": 12
+        }
       },
       "pace": {
         "ppg": {
