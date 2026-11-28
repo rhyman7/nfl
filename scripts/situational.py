@@ -42,7 +42,7 @@ EXTRA = {
 PBP_COLS = ["season_type", "week", "game_id", "play_id", "posteam", "defteam", "pass", "rush", "down",
             "yards_gained", "yardline_100", "fixed_drive", "fixed_drive_result", "third_down_converted",
             "third_down_failed", "qb_dropback", "sack", "score_differential", "qtr",
-            "game_seconds_remaining", "pass_oe"]
+            "game_seconds_remaining", "pass_oe", "fumble", "fumble_lost"]
 
 
 def fetch_extras(src, season, notes):
@@ -104,6 +104,16 @@ def build(src, season, through_week, ps, teams, notes, gone=frozenset()):
             return c / (c + f) * 100
 
         plays["exp"] = np.where(plays["pass"] == 1, plays.yards_gained >= 20, plays.yards_gained >= 10).astype(float)
+
+        # fumbles on run and pass plays (the Game breakdown's luck check): how many were put on the
+        # ground in each team's games, by either side, and how many that team came away with
+        fum = None
+        if "fumble" in plays and "fumble_lost" in plays:
+            fb = plays[plays.fumble == 1]
+            own, own_lost = fb.groupby("posteam").size(), fb.groupby("posteam").fumble_lost.sum()
+            opp, opp_lost = fb.groupby("defteam").size(), fb.groupby("defteam").fumble_lost.sum()
+            fum = {t: {"n": int(own.get(t, 0) + opp.get(t, 0)),
+                       "rec": int(own.get(t, 0) - own_lost.get(t, 0) + opp_lost.get(t, 0))} for t in teams}
         pa, ru = plays[plays["pass"] == 1], plays[plays["rush"] == 1]
         db = p[p.qb_dropback == 1]
 
@@ -158,6 +168,8 @@ def build(src, season, through_week, ps, teams, notes, gone=frozenset()):
         for t in teams:
             res[t]["situ"] = {"off": {k: v[t] for k, v in po.items()}, "def": {k: v[t] for k, v in pd_.items()},
                               "rzTrips": int(rz_trips.get(t, 0))}
+            if fum:
+                res[t]["situ"]["fum"] = fum[t]
             res[t]["pace"] = {k: v[t] for k, v in pk.items()}
     else:
         notes.append(f"no {pfile.name}; situational, big-play and pace numbers left out")

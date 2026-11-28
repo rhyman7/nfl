@@ -46,11 +46,12 @@ async function init() {
   gameHeader.innerHTML = parts.head;
   document.getElementById("edges").innerHTML = parts.edges;
   document.getElementById("teamCards").innerHTML = parts.cards;
+  try { if (typeof startBreakdown === "function") startBreakdown(g); } catch (e) { /* the page works without the breakdown */ }
   try { if (typeof initPhoneMatchup === "function") initPhoneMatchup(); } catch (e) { /* the full page still shows */ }
 
   if (typeof startLiveMatchup === "function") startLiveMatchup(g);
   // Fill the forecast and the current line into the header in place (live.js may be updating it too).
-  const refreshExtras = () => refreshHero(g);
+  const refreshExtras = () => { refreshHero(g); try { if (typeof drawBreakdown === "function") drawBreakdown(g); } catch (e) { /* optional */ } };
   if (typeof refreshLines === "function") refreshLines([g], refreshExtras);
   if (typeof startWeather === "function") startWeather([g], refreshExtras);
 }
