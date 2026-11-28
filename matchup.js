@@ -30,7 +30,7 @@ async function init() {
   }
 
   const away = DATA.teams[g.away], home = DATA.teams[g.home];
-  document.title = `${away.abbr} ${g.neutral ? "vs" : "@"} ${home.abbr}${mode === "current" ? "" : ", Week " + VIEW_WEEK} · NFL Matchups`;
+  document.title = `${away.abbr} ${g.neutral ? "vs" : "@"} ${home.abbr}${mode === "current" ? "" : ", Week " + VIEW_WEEK} · NFL · Weekly Gridiron Board`;
   // the page title names the game by the teams' nicknames (the header under it has the full names)
   const nick = t => String(t.team || t.abbr).split(" ").pop();
   const pageTitle = document.getElementById("pageTitle");
