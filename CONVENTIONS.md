@@ -335,6 +335,13 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   positions have no column. A dash = no games yet. Code: `logRankKind()` and `rankInto()` in
   `common.js`, worked out in the browser from the same `allowed` lines and ranking rule as `defVsPosition`, so with
   every game counted it equals the blocks' ranks; change both together. Same column on the CFB site.
+- **Long column in the player hover popup** (Nov 28, 2026): the last stat column (before FPts) is the longest
+  play that game: **longest reception** in WR and TE receiving popups, **longest rush** in RB and FB rushing popups.
+  Hover popup only; the click-through full game log and the other positions' popups don't have it. Data: `recLng`
+  and `rLng` on each `gameLogs` entry, from play-by-play in `build_from_nflverse.py` (the most yards on one
+  completed catch or one carry that game; two-point tries and penalty-erased plays don't count; with one catch or
+  carry it is that game's yards). A long of 0 is left out of the file like other zeros. Code: `popupLongCol()` in
+  `common.js`; data built before the field existed shows a dash. Same column on the CFB site.
 - **This week's row in the player hover popup** (Nov 23, 2026): the popup's last row is the current week's game:
   week, opponent, that defense's Rnk coming into this week (the same number its Defense block shows now, bold) and
   "This week" across the stat columns. Left out on a bye, when the popup has no Rnk column, and once the game is in
