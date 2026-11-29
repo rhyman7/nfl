@@ -23,7 +23,7 @@ async function init() {
   }
   if (!games.length) {
     gameList.innerHTML = mode === "current"
-      ? `<div class="empty-note">This week's schedule shows up after the next weekly update. In the meantime, <a href="compare.html">compare any two teams</a>.</div>`
+      ? `<div class="empty-note">This week's schedule shows up after the next weekly update.</div>`
       : `<div class="empty-note">Week ${sched.week} isn't available right now. <a href="index.html">See this week's matchups</a>.</div>`;
     return;
   }
