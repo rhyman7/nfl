@@ -647,3 +647,48 @@ the block "The sweep, round 2" near the end of `style.css`, identical on both da
 - **On a computer the controls row under the title stays in view** while the page scrolls
   (`position: sticky`), except on Compare and How to read.
 - **Back to top** comes from the shared `site-bar.js` (rhyman7/rhyman7.github.io), not this repo.
+
+## The +EDGE look (Nov 29, 2026)
+
+Step 3 of the +EDGE redesign (Ryan approved the mockup "+EDGE look and feel" on Nov 29). The
+rules and shared pieces are rhyman7.github.io's `DESIGN.md` ("The +EDGE look") and `/site.css`.
+This Week's Matchups and the matchup page are in the look: their `site-bar.js` tag has
+`data-look="edge"`, which puts `edge-look` on `<html>`. The other pages move later, one at a time.
+
+- **Files:** `edge.css` and `edge.js`, the same on the NFL and CFB sites except the `EG_LG` block at
+  the top of `edge.js`. Both are **screen only and display only**: they read `data.json`, the value
+  board's feed and its `docs/data.json` (each game's win chance, its prices and its alternate-line
+  table). Nothing is computed beyond averages, ranks across the teams and fair odds from a
+  probability.
+- **Paper is unchanged.** `edge.css` turns `style.css`'s colours navy for screen only and repaints
+  the page white for print; the new sections are `no-print`. This Week's Matchups draws the old
+  rows as well as the cards (`.eg-print-only`): the rows print, and they come back on screen while
+  games are being picked for packets (`packets.js` ticks `.game-row`). Check any change by printing
+  a matchup and This Week's Matchups to PDF against `main` (they must match pixel for pixel).
+- **This Week's Matchups:** one card per game (`egGameCard()`), grouped by day only (the card has the
+  kickoff time), live games first. A card shows each side's spread or score, then before kickoff
+  the +EDGE win chance (the board's `win.adj`), the +EDGE line (the board's feed, as the old row's
+  "Board") and the total, then the stadium, the forecast or Indoors, and Division game.
+- **The matchup page** (this week only; other weeks are as before) gets, under the header and box
+  score: sticky jump chips (Overview, Matchup, Players, Usage, +EDGE prices, More), the game
+  breakdown (its panels fold at every width in the look; `bkFolds()` in `breakdown.js`), then:
+  - **Offense vs defense:** Season (the team cards' numbers and ranks) or L3, L5, L10 (points and
+    rushing and passing yards, averaged from each game's score and the `allowed` lines, ranked across
+    every team's same last N games), with a swap button.
+  - **Players:** the expected starting QB (the header's), the top RB and the top three WR/TE per
+    team, players tagged Out left off. The coloured line is the other defense's rank against the
+    position (`defVsPosition`; pass yards for a QB): Great, Good, Neutral, Tough by quarter of the
+    league. A tap opens the game log, where `edge.js` adds a bar chart whose line can be dragged;
+    the line is the log's own Line box, so the hit rate and rows follow it.
+  - **Usage:** target share or carry share donuts, season.
+  - **+EDGE prices:** moneyline, spread and total cards with True prob, Fair odds, the posted price
+    and EV per $1, from the board's bet list; other lines from its alternate-line table's
+    market-adjusted projection (`*_proj`, which equals the bet list at the posted line). The line
+    buttons step through it. The verdict line is the board's bet sheet (its feed), so it always
+    matches the header's "Bet sheet". Hidden when the board has no game for it.
+  - **More on this game:** Head to head (with pace and betting trends) and Full team stats fold
+    behind two headers. They stay in place in the page (they print); only the screen hides them.
+- **No phone tabs in the look.** `matchup.js` calls `initEdgeGame()` instead of
+  `initPhoneMatchup()`; the page is one scroll with the jump chips.
+- Team colours: chips use the block colour lettered in the secondary (`teamVars()`); bars on navy
+  use the readable ink (`teamColors().ink`), so a near-black team still shows.

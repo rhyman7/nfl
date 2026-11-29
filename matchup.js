@@ -51,7 +51,12 @@ async function init() {
   document.getElementById("edges").innerHTML = parts.edges;
   document.getElementById("teamCards").innerHTML = parts.cards;
   try { if (typeof startBreakdown === "function") startBreakdown(g); } catch (e) { /* the page works without the breakdown */ }
-  try { if (typeof initPhoneMatchup === "function") initPhoneMatchup(); } catch (e) { /* the full page still shows */ }
+  // The +EDGE look (edge.js) lays the page out as sections with jump chips, so it has no phone tabs.
+  if (typeof EDGE !== "undefined" && EDGE && typeof initEdgeGame === "function") {
+    try { initEdgeGame(g).catch(() => { /* the full page still shows */ }); } catch (e) { /* the full page still shows */ }
+  } else {
+    try { if (typeof initPhoneMatchup === "function") initPhoneMatchup(); } catch (e) { /* the full page still shows */ }
+  }
 
   if (typeof startLiveMatchup === "function") startLiveMatchup(g);
   // Fill the forecast and the current line into the header in place (live.js may be updating it too).
