@@ -126,8 +126,10 @@
 
   @media (min-width: 1100px) {
     /* a computer: offense vs defense beside the usage donuts; players, prices and More full width */
-    .eg-wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
-    #eg-players, #eg-prices, #eg-more { grid-column: 1 / -1; }
+    .eg-wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start;
+      grid-template-areas: "ovd usage" "players players" "prices prices" "more more"; }
+    #eg-ovd { grid-area: ovd; } #eg-usage { grid-area: usage; } #eg-players { grid-area: players; }
+    #eg-prices { grid-area: prices; } #eg-more { grid-area: more; }
     #eg-usage .eg-usage-pair { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 760px) {
