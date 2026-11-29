@@ -42,6 +42,8 @@ async function init() {
   const rerender = () => renderWeek(games);
   [confSel, document.getElementById("teamSearch")].forEach(el => el.addEventListener("input", rerender));
   rerender();
+  // the +EDGE cards show the value board's win chance: draw again once its file is in
+  if (typeof EDGE !== "undefined" && EDGE && typeof egLoadSlate === "function") egLoadSlate().then(rerender);
   if (typeof startLiveWeek === "function") startLiveWeek(games, rerender);
   if (typeof startWeather === "function") startWeather(games, rerender);
 }
@@ -101,7 +103,29 @@ function renderWeek(allGames) {
     grp.label = `${grp.day}, ${fmtTime(same ? starts[0] : hour)}`;
   });
 
-  gameList.innerHTML = `
+  if (typeof EDGE !== "undefined" && EDGE && typeof egGameCard === "function") {
+    // the +EDGE look (edge.js): one card per game, in the same day and time groups
+    // one group per day (each card shows its own kickoff time), live games still first
+    const days = [];
+    groups.forEach(grp => {
+      const last = days[days.length - 1];
+      if (!grp.live && last && !last.live && last.day === grp.day) last.games = last.games.concat(grp.games);
+      else days.push({ live: grp.live, day: grp.day, label: grp.live ? grp.label : grp.day, games: grp.games.slice() });
+    });
+    // the cards are screen only; the old rows below still print, so paper is unchanged
+    gameList.innerHTML = `<div class="eg-cards-wrap">` + days.map(grp => `
+    <section class="day-group">
+      <h2 class="day-label">${grp.live ? '<span class="live-dot"></span>' : ""}${escapeHtml(grp.label)}${grp.games.length > 1 ? ` <span class="day-count">${grp.games.length} games</span>` : ""}</h2>
+      <div class="eg-cards">${grp.games.map(g => egGameCard(g)).join("")}</div>
+    </section>`).join("") + byeNote(DATA.schedule.byes) + `</div><div class="eg-print-only">` + boardRows(groups) + `</div>`;
+    return;
+  }
+  gameList.innerHTML = boardRows(groups);
+}
+
+// The board's rows (before the +EDGE look, and still what prints).
+function boardRows(groups) {
+  return `
     <div class="board-cols" aria-hidden="true"><span>Away</span><span></span><span>Home</span><span>Spread</span><span>Total</span><span>Implied score</span><span>Where</span></div>`
     + groups.map(grp => `
     <section class="day-group">
