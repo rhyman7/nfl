@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-11-29 (10:50 AM ET) — daily refresh, Week 12
+- Commit "Week 12 daily refresh (2026-11-29)". Through Week 11, schedule Week 12 (16 games, no byes; same 5 finals: LA 26-13 GB, CHI 39-35 at DET, PHI 39-38 at DAL, BUF 13-10 KC, PIT 27-5 DEN; Sunday games not yet started). Published.
+- Lines moved vs last night's publish (home spread / total): NYJ@MIA spread -5.5 → -6.0; TEN@JAX total 48.5 → 47.5; NE@LAC total 35.5 → 36.5. Week 13 file lines also refreshed.
+- Referees: 0 of 16 games assigned (still blank in nflverse games.csv on Sunday, including the five finals; flagged).
+- Fallback: PFR standings not fetched (no direct web-fetch tool in this run; the instructions rule out handing addresses to a subagent). Records from games.csv; SoS/SRS/OSRS/DSRS computed from final scores through Week 11 (scripts/srs.py).
+- Fresh clone used (the workspace's old clone had diverged from origin/main).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-11-24). All data checks, scripts/smoke.py and the headless interaction tests passed (Weekly Edges prop tables hide locally because the value-board feed is a same-site path not served in the workspace test).
+
 ## 2026-11-28 (11:50 PM ET, extra run) — daily refresh, Week 12
 - Commit "Week 12 daily refresh (2026-11-28, late)". Extra run started by Ryan so the hover popup's new Long column (PR #80) gets its data. Through Week 11, schedule Week 12 (16 games, no byes; same 5 finals as this morning, Saturday has no games). Published.
 - gameLogs now carry rLng / recLng (from play-by-play): 1,193 of 1,220 entries with carries have rLng and 1,911 of 1,926 entries with catches have recLng; the few without are mostly kneel-downs or zero/negative-yard games. Spot-checked Olave Wk 1 long catch 47 and Etienne Wk 1 long rush 18 against play-by-play; the hover popup shows the Long column for a WR and an RB in the headless test.
