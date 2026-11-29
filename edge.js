@@ -3,12 +3,29 @@
 // data-look="edge" (site-bar.js puts the class "edge-look" on <html>). Everything here is screen
 // only and display only: it reads the files the page already reads, plus the value board's
 // docs/data.json for each game's win chance and its prices at every line. Nothing is worked out
-// here beyond averages, ranks across the 32 teams and turning a probability into fair odds.
-// The file is the same on the NFL and CFB sites except the EG_LG block just below.
+// here beyond averages, ranks across the teams and turning a probability into fair odds.
+// The file is the same on the NFL and CFB sites except the EG_LG block just below, which is where
+// the two sites' data differ (how a game names its teams, injuries, the starting quarterback).
 const EG_LG = {
-  league: "NFL",
   slate: "/fb-value-board/docs/data.json",   // the value board's full file: win chance, prices, alt lines
-  unit: "teams",
+  // one side of a schedule game: the team's stats (null if untracked), its label, colour key, record, final score
+  side(g, key) {
+    const t = DATA.teams[g[key]] || null, ab = t ? t.abbr : abbrOf(g[key]);
+    return { t, abbr: ab, ck: ab, name: t ? EG_LG.nick(t) : g[key], rank: null,
+      record: weekMode() !== "current" ? g[key + "Record"] : t ? fmtRecord(t) : "", score: isFinal(g) ? g[key + "Score"] : null };
+  },
+  ck: t => t.abbr,                                     // a team's key in teamcolors.js
+  nick: t => String(t.team).split(" ").pop(),           // "Chargers"
+  final: g => isFinal(g),
+  start: g => gameStart(g),
+  timeTbd: g => !g.gametime,
+  where: (g, started) => [g.stadium, g.indoor === true ? "Indoors" : !started && WX[g.id] ? `${WX[g.id].temp}°${WX[g.id].wind != null ? `, ${WX[g.id].wind} mph wind` : ""}` : null, g.divisional ? "Division game" : null],
+  slateId: g => g.id,
+  boardUrl: g => boardGameUrl(g),
+  games: t => t.games || [],                            // a team's played games, each with res and allowed
+  qb: (g, key) => heroQb(g, g[key], g[key + "Qb"]),     // the header's quarterback
+  out: r => !!(r && r.inj && ["O", "IR", "PUP", "SUSP"].includes(r.inj.s)),
+  injTag: r => (r && r.inj ? injTag(r.inj) : ""),
 };
 const EDGE = document.documentElement.classList.contains("edge-look");
 
@@ -22,10 +39,13 @@ function egRank(r, colour) {
   const k = n === 32 ? r : Math.max(1, Math.min(32, Math.round(((r - 1) / Math.max(1, n - 1)) * 31) + 1));
   return `<span class="wgb-rank" data-rank="${k}"${colour ? ` style="--rc:${colour}"` : ""}>${egOrd(r)}</span>`;
 }
-function egChip(abbr, cls) {
-  return `<span class="wgb-chip ${cls || ""}" style="${teamVars(abbr)};--tc-on:var(--tc-on2)">${escapeHtml(abbr)}</span>`;
+// A team chip: label, and the team's key in teamcolors.js (the label when not given).
+function egChip(label, cls, key) {
+  return `<span class="wgb-chip ${cls || ""}" style="${teamVars(key || label)};--tc-on:var(--tc-on2)">${escapeHtml(label)}</span>`;
 }
-function egNick(t) { return String(t.team || t.abbr).split(" ").pop(); }
+function egTChip(t, cls) { return egChip(t.abbr, cls, EG_LG.ck(t)); }
+function egNick(t) { return EG_LG.nick(t); }
+function egNorm(n) { return String(n || "").toLowerCase().replace(/\b(jr|sr|ii|iii|iv|v)\b\.?/g, "").replace(/[^a-z]/g, ""); }
 function egFair(p) {
   if (!(p > 0 && p < 1)) return "–";
   return p >= 0.5 ? MINUS + Math.round((100 * p) / (1 - p)) : "+" + Math.round((100 * (1 - p)) / p);
@@ -48,7 +68,7 @@ async function egLoadSlate() {
   } catch (e) { EG_SLATE = {}; }
   return EG_SLATE;
 }
-function egSlateGame(g) { return EG_SLATE && weekMode() === "current" ? EG_SLATE[g.id] || null : null; }
+function egSlateGame(g) { const id = EG_SLATE && weekMode() === "current" ? EG_LG.slateId(g) : null; return id ? EG_SLATE[id] || null : null; }
 
 /* ---------------- This Week's Matchups: game cards ---------------- */
 // One card per game: status and time, both teams with the score (once it starts) or their side of
@@ -56,44 +76,43 @@ function egSlateGame(g) { return EG_SLATE && weekMode() === "current" ? EG_SLATE
 function egGameCard(g) {
   const L = liveFor(g);
   const isLive = !!L && L.state === "in";
-  const done = isFinal(g) || (!!L && L.state === "post");
+  const final = EG_LG.final(g);
+  const done = final || (!!L && L.state === "post");
   const started = isLive || done;
   const mode = weekMode();
   const ln = lineFor(g);
-  const away = DATA.teams[g.away], home = DATA.teams[g.home];
+  const A = EG_LG.side(g, "away"), H = EG_LG.side(g, "home");
   const side = key => {
-    const t = DATA.teams[g[key]];
-    const ab = t ? t.abbr : abbrOf(g[key]);
+    const S = key === "away" ? A : H, O = key === "away" ? H : A;
     let right = "";
-    if (started || isFinal(g)) {
-      const s = isFinal(g) ? g[key + "Score"] : L && L[key] ? L[key].score : null;
-      const o = isFinal(g) ? g[(key === "away" ? "home" : "away") + "Score"] : L && L[key === "away" ? "home" : "away"] ? L[key === "away" ? "home" : "away"].score : null;
-      if (s != null) right = `<span class="eg-score${done && o != null && s < o ? " lost" : ""}">${s}</span>`;
+    if (started || final) {
+      const sc = final ? S.score : L && L[key] ? L[key].score : null;
+      const oc = final ? O.score : L && L[key === "away" ? "home" : "away"] ? L[key === "away" ? "home" : "away"].score : null;
+      if (sc != null) right = `<span class="eg-score${done && oc != null && sc < oc ? " lost" : ""}">${sc}</span>`;
     } else if (ln && (ln.pick || ln.fav)) {
       right = `<span>${ln.pick ? "PK" : ln.fav === key ? MINUS + ln.spread : "+" + ln.spread}</span>`;
     }
-    const rec = mode !== "current" ? g[key + "Record"] : t ? fmtRecord(t) : "";
     const poss = isLive && L.possession === key ? ` <span class="poss" title="Has the ball">●</span>` : "";
-    return `<div class="eg-team" style="${teamVars(ab)}">${egChip(ab)}<div class="eg-tn"><b>${escapeHtml(t ? egNick(t) : g[key])}${poss}</b><small>${escapeHtml(rec || "")}</small></div>${right}</div>`;
+    return `<div class="eg-team" style="${teamVars(S.ck)}">${egChip(S.abbr, "", S.ck)}<div class="eg-tn"><b>${S.rank ? `<span class="eg-ap">#${S.rank}</span> ` : ""}${escapeHtml(S.name)}${poss}</b><small>${escapeHtml(S.record || "")}</small></div>${right}</div>`;
   };
   let status;
   if (isLive) status = `<b class="eg-live"><span class="live-dot"></span>${escapeHtml(L.detail || "Live")}</b>`;
   else if (done) status = `<b>${escapeHtml((L && L.state === "post" && L.detail) || "Final")}</b>`;
-  else status = `<b>${g.gametime ? gameStart(g).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) : "Time TBD"}</b>`;
+  else status = `<b>${EG_LG.timeTbd(g) ? "Time TBD" : EG_LG.start(g).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" })}</b>`;
 
   // the +EDGE strip: the board's win chance and line, before kickoff, this week only
   let strip = "";
   const sg = !started ? egSlateGame(g) : null, bg = !started ? boardGame(g) : null;
-  if (sg && sg.win && sg.win.adj != null && away && home) {
+  if (sg && sg.win && sg.win.adj != null) {
     const hw = sg.win.adj, aw = 1 - hw;
-    strip = `<div class="eg-strip"><div class="eg-row"><span>+EDGE win chance</span><span><b>${away.abbr} ${egPct(aw, 0)}</b> · <b>${home.abbr} ${egPct(hw, 0)}</b></span></div>
+    strip = `<div class="eg-strip"><div class="eg-row"><span>+EDGE win chance</span><span><b>${escapeHtml(A.abbr)} ${egPct(aw, 0)}</b> · <b>${escapeHtml(H.abbr)} ${egPct(hw, 0)}</b></span></div>
       <div class="wgb-split" aria-hidden="true"><i style="width:${(aw * 100).toFixed(1)}%;background:var(--a)"></i><i style="flex:1;background:var(--h)"></i></div>
-      <div class="eg-row"><span>${bg ? `+EDGE line <b>${escapeHtml(boardSpreadText(g, bg))}</b>` : ""}</span><span>Total <b>${ln && ln.total != null ? ln.total : "–"}</b></span></div></div>`;
-    strip = strip.replace("var(--a)", egBar(away.abbr)).replace("var(--h)", egBar(home.abbr));
+      <div class="eg-row"><span>${bg ? `+EDGE line <b>${escapeHtml(boardSpreadText(g, bg))}</b>` : ""}</span><span>${ln && ln.total != null ? `Total <b>${ln.total}</b>` : ""}</span></div></div>`;
+    strip = strip.replace("var(--a)", egBar(A.ck)).replace("var(--h)", egBar(H.ck));
   } else if (!started && ln && ln.total != null) {
     strip = `<div class="eg-strip"><div class="eg-row"><span>${bg ? `+EDGE line <b>${escapeHtml(boardSpreadText(g, bg))}</b>` : "Market line"}</span><span>Total <b>${ln.total}</b></span></div></div>`;
   }
-  const where = [g.stadium, g.indoor === true ? "Indoors" : !started && WX[g.id] ? `${WX[g.id].temp}°${WX[g.id].wind != null ? `, ${WX[g.id].wind} mph wind` : ""}` : null, g.divisional ? "Division game" : null].filter(Boolean).join(" · ");
+  const where = EG_LG.where(g, started).filter(Boolean).join(" · ");
   const opens = !(mode === "upcoming" && !started);
   const tag = opens ? "a" : "div";
   return `<${tag} class="eg-card${isLive ? " live" : ""}"${opens ? ` href="matchup.html?game=${encodeURIComponent(g.id)}"` : ""}>
@@ -103,15 +122,15 @@ function egGameCard(g) {
   </${tag}>`;
 }
 // A team's colour for a bar on navy: its readable ink, so a near-black primary shows.
-function egBar(abbr) { return teamColors(abbr).ink; }
+function egBar(key) { return teamColors(key).ink; }
 
 /* ---------------- The matchup page ---------------- */
 const EG_SECTIONS = [["breakdown", "Overview"], ["eg-ovd", "Matchup"], ["eg-players", "Players"], ["eg-usage", "Usage"], ["eg-prices", "+EDGE prices"], ["eg-more", "More"]];
 
 async function initEdgeGame(g) {
   document.body.classList.add("eg-on");
-  const away = DATA.teams[g.away], home = DATA.teams[g.home];
-  const main = document.getElementById("app");
+  const away = EG_LG.side(g, "away").t, home = EG_LG.side(g, "home").t;
+  if (!away || !home) return;   // a game against a team the site doesn't track: the page as before
   const bd = document.getElementById("breakdown");
   // the new sections go between the breakdown and Head to head; Head to head and the team cards
   // stay where they are (they print) and fold behind "More on this game" headers on screen
@@ -190,12 +209,12 @@ function egGameLines() {
   Object.values(DATA.teams).forEach(t => { byAbbr[t.abbr] = t; });
   const out = {};
   Object.values(DATA.teams).forEach(t => {
-    out[t.abbr] = (t.games || []).filter(e => e.res && e.allowed).map(e => {
+    out[t.abbr] = EG_LG.games(t).filter(e => e.res && e.allowed).map(e => {
       const m = /^([WLT])\s+(\d+)-(\d+)/.exec(e.res);
       if (!m) return null;
       const a = +m[2], b = +m[3];
       const pf = m[1] === "W" ? Math.max(a, b) : m[1] === "L" ? Math.min(a, b) : a;
-      const o = byAbbr[e.opp], oe = o && (o.games || []).find(x => x.w === e.w && x.opp === t.abbr);
+      const o = byAbbr[e.opp], oe = o && EG_LG.games(o).find(x => x.w === e.w && x.opp === t.abbr);
       return {
         w: e.w, pf, pa: a + b - pf, dRush: e.allowed.rush, dPass: e.allowed.pass,
         oRush: oe && oe.allowed ? oe.allowed.rush : null, oPass: oe && oe.allowed ? oe.allowed.pass : null,
@@ -260,9 +279,9 @@ function egOvd(away, home) {
     box.innerHTML = `<h2 class="wgb-panel-h">Offense vs defense <small>${period === "season" ? "Season" : "Last " + period.slice(1)}</small></h2>
       <div class="wgb-seg eg-period" role="group" aria-label="Games">${["L3", "L5", "L10", "Season"].map(p => `<button type="button" data-p="${p.toLowerCase()}" aria-pressed="${p.toLowerCase() === period}">${p}</button>`).join("")}</div>
       <div class="eg-ovd-top">
-        <div class="eg-ovd-side">${egChip(off.abbr, "sm")}<span>${escapeHtml(egNick(off))} offense</span></div>
+        <div class="eg-ovd-side">${egTChip(off, "sm")}<span>${escapeHtml(egNick(off))} offense</span></div>
         <button type="button" class="eg-swap" aria-label="Swap sides: show the other offense">⇄</button>
-        <div class="eg-ovd-side r"><span>${escapeHtml(egNick(def))} defense</span>${egChip(def.abbr, "sm")}</div>
+        <div class="eg-ovd-side r"><span>${escapeHtml(egNick(def))} defense</span>${egTChip(def, "sm")}</div>
       </div>
       ${rows.map(([label, a, b, f]) => {
         const offOn = a.r != null && b.r != null && a.r < b.r, defOn = a.r != null && b.r != null && b.r < a.r;
@@ -289,12 +308,12 @@ function egTier(rank) {
   return s >= 0.75 ? ["Great matchup", "var(--wgb-r1)"] : s >= 0.5 ? ["Good matchup", "var(--wgb-r2)"]
     : s >= 0.25 ? ["Neutral matchup", "var(--wgb-r3)"] : ["Tough matchup", "var(--wgb-r4)"];
 }
-function egOut(r) { return r && r.inj && ["O", "IR", "PUP", "SUSP"].includes(r.inj.s); }
+function egOut(r) { return EG_LG.out(r); }
 function egPlayers(g, away, home) {
   const box = document.getElementById("eg-players");
   const pick = t => {
-    const qbName = heroQb(g, t.team, t === away ? g.awayQb : g.homeQb);
-    let qb = (t.passing || []).find(r => qbName && normName(r.player) === normName(qbName));
+    const qbName = EG_LG.qb(g, t === away ? "away" : "home");
+    let qb = (t.passing || []).find(r => qbName && egNorm(r.player) === egNorm(qbName));
     if (!qb && qbName) { const nr = newQbRows(t, qbName); qb = nr.passing; }
     // the expected starter with no passing this season (a backup, or new to the league): his card, no numbers
     if (!qb && qbName) qb = { player: qbName, noStats: true };
@@ -323,8 +342,8 @@ function egPlayers(g, away, home) {
     const canOpen = r.log && DATA.gameLogs && DATA.gameLogs[r.log];
     const tagName = canOpen ? "button" : "div";
     return `<${tagName}${canOpen ? ` type="button" data-log="${escapeHtml(r.log)}" data-kind="${kind}" data-pos="${escapeHtml(pos)}" data-name="${escapeHtml(r.player)}"` : ""} class="eg-pl">
-      <span class="wgb-av" style="${teamVars(t.abbr)};--tc-on:var(--tc-on2)">${escapeHtml(ini)}</span>
-      <span class="eg-pl-who"><b>${escapeHtml(r.player)}${r.inj ? injTag(r.inj) : ""}</b><small>${escapeHtml(pos)} · ${escapeHtml(t.abbr)}${r.from ? ` (stats with ${escapeHtml(r.from)})` : ""}</small>
+      <span class="wgb-av" style="${teamVars(EG_LG.ck(t))};--tc-on:var(--tc-on2)">${escapeHtml(ini)}</span>
+      <span class="eg-pl-who"><b>${escapeHtml(r.player)}${EG_LG.injTag(r)}</b><small>${escapeHtml(pos)} · ${escapeHtml(t.abbr)}${r.from ? ` (stats with ${escapeHtml(r.from)})` : ""}</small>
         ${tier ? `<span class="eg-mu" style="color:${tier[1]}">${tier[0]}</span><small>${escapeHtml(opp.abbr)} defense ${egOrd(rank)} ${vs}</small>` : ""}</span>
       <span class="eg-pl-st">${r.noStats ? `<small>No passing this season</small>` : ""}${stats.map(([v, l]) => `<span><b>${dispNum(v)}</b><small>${l}</small></span>`).join("")}</span>
     </${tagName}>`;
@@ -345,7 +364,7 @@ function egPlayers(g, away, home) {
 // the panel's own Line box, so the hit rate and the game rows follow it as before.
 function egEnhanceLog(card) {
   if (!card || card.querySelector(".eg-chart")) return;
-  const key = card.closest(".plog") && card.dataset.player;
+  const key = !!card.closest(".plog");
   const sel = card.querySelector(".prop-stat"), inp = card.querySelector(".prop-line");
   const tool = card.querySelector(".prop-tool");
   if (!sel || !inp || !tool || !key) return;
@@ -426,7 +445,7 @@ function egUsage(away, home) {
   const donut = t => {
     const src = kind === "targets" ? (t.usage.targets || []).map(r => [r.player, r.ts]) : (t.usage.carries || []).map(r => [r.player, r.cs]);
     const list = src.filter(x => typeof x[1] === "number").sort((a, b) => b[1] - a[1]).slice(0, 5);
-    if (!list.length) return `<div class="eg-usage"><div class="eg-usage-team">${egChip(t.abbr, "sm")}${escapeHtml(egNick(t))}</div><p class="eg-note">No ${kind === "targets" ? "target" : "carry"} shares yet.</p></div>`;
+    if (!list.length) return `<div class="eg-usage"><div class="eg-usage-team">${egTChip(t, "sm")}${escapeHtml(egNick(t))}</div><p class="eg-note">No ${kind === "targets" ? "target" : "carry"} shares yet.</p></div>`;
     const sum = list.reduce((s, x) => s + x[1], 0);
     if (sum < 99.5) list.push(["Everyone else", Math.max(0, 100 - sum)]);
     const r = 46, C = 2 * Math.PI * r;
@@ -435,7 +454,7 @@ function egUsage(away, home) {
       const len = (C * x[1]) / 100, s = `<circle r="${r}" cx="60" cy="60" fill="none" stroke="${EG_DONUT[i]}" stroke-width="18" stroke-dasharray="${Math.max(0, len - 1.5).toFixed(2)} ${(C - len + 1.5).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 60 60)"/>`;
       off += len; return s;
     }).join("");
-    return `<div class="eg-usage"><div class="eg-usage-team">${egChip(t.abbr, "sm")}${escapeHtml(egNick(t))}</div>
+    return `<div class="eg-usage"><div class="eg-usage-team">${egTChip(t, "sm")}${escapeHtml(egNick(t))}</div>
       <svg viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="${escapeHtml(t.team)} ${kind === "targets" ? "target" : "carry"} share">${arcs}
         <text x="60" y="58" text-anchor="middle" fill="var(--wgb-text)" font-size="17" font-weight="800">${list[0][1].toFixed(1)}%</text>
         <text x="60" y="74" text-anchor="middle" fill="var(--wgb-dim)" font-size="10">${kind === "targets" ? "top target" : "top back"}</text></svg>
@@ -460,7 +479,7 @@ function egUsage(away, home) {
 function egPrices(g, away, home) {
   const box = document.getElementById("eg-prices");
   const sg = egSlateGame(g);
-  if (!sg || !sg.bets || !sg.market || isFinal(g)) { box.hidden = true; return; }
+  if (!sg || !sg.bets || !sg.market || EG_LG.final(g)) { box.hidden = true; return; }
   const bet = (market, side) => sg.bets.find(b => b.market === market && b.side === side) || null;
   const spAlts = ((sg.alts && sg.alts.spread) || []).filter(x => x.home_proj != null);
   const totAlts = ((sg.alts && sg.alts.total) || []).filter(x => x.over_proj != null);
@@ -475,11 +494,11 @@ function egPrices(g, away, home) {
   const draw = () => {
     let html = "";
     const mlA = bet("Moneyline", "away"), mlH = bet("Moneyline", "home");
-    if (mlA && mlH) html += `<div class="eg-mkt">Moneyline</div><div class="wgb-pair">${sideCard(egChip(away.abbr, "sm"), escapeHtml(away.abbr), mlA.prob, mlA, true)}${sideCard(egChip(home.abbr, "sm"), escapeHtml(home.abbr), mlH.prob, mlH, true)}</div>`;
+    if (mlA && mlH) html += `<div class="eg-mkt">Moneyline</div><div class="wgb-pair">${sideCard(egTChip(away, "sm"), escapeHtml(away.abbr), mlA.prob, mlA, true)}${sideCard(egTChip(home, "sm"), escapeHtml(home.abbr), mlH.prob, mlH, true)}</div>`;
     const sRow = spAlts.find(x => Math.abs(x.line - sp) < 0.01);
     const sPosted = Math.abs(sp - sg.market.spread) < 0.01;
     if (sRow) {
-      html += `<div class="eg-mkt">Spread</div><div class="wgb-pair">${sideCard(egChip(away.abbr, "sm"), `${escapeHtml(away.abbr)} ${egLineTxt(sp)}`, sRow.away_proj, bet("Spread", "away"), sPosted)}${sideCard(egChip(home.abbr, "sm"), `${escapeHtml(home.abbr)} ${egLineTxt(-sp)}`, sRow.home_proj, bet("Spread", "home"), sPosted)}</div>
+      html += `<div class="eg-mkt">Spread</div><div class="wgb-pair">${sideCard(egTChip(away, "sm"), `${escapeHtml(away.abbr)} ${egLineTxt(sp)}`, sRow.away_proj, bet("Spread", "away"), sPosted)}${sideCard(egTChip(home, "sm"), `${escapeHtml(home.abbr)} ${egLineTxt(-sp)}`, sRow.home_proj, bet("Spread", "home"), sPosted)}</div>
         <div class="eg-ladder" data-l="sp" role="group" aria-label="Spread lines, ${escapeHtml(home.abbr)} side">${near(spAlts, sg.market.spread, 4).slice().sort((a, b) => b.line - a.line).map(x => `<button type="button" data-v="${x.line}" aria-pressed="${Math.abs(x.line - sp) < 0.01}">${escapeHtml(home.abbr)} ${egLineTxt(-x.line)}</button>`).join("")}</div>`;
     }
     const tRow = totAlts.find(x => Math.abs(x.line - tot) < 0.01);
@@ -494,7 +513,7 @@ function egPrices(g, away, home) {
       ? `<b>On the bet sheet: ${flagged.map(b => escapeHtml(boardBetText(b))).join(", ")}.</b>`
       : `<b>No bet on this game.</b> The value board's bet sheet has none of these sides.`;
     box.innerHTML = `<h2 class="wgb-panel-h">+EDGE prices <small>Model vs market</small></h2>${html}
-      <div class="eg-verdict">${verdict} <a href="${boardGameUrl(g)}">Open on the value board</a></div>
+      <div class="eg-verdict">${verdict} <a href="${EG_LG.boardUrl(g)}">Open on the value board</a></div>
       <p class="eg-note">Step through the lines: True prob and Fair odds follow. Market and EV per $1 show at the posted line, where there is a price. Not betting advice.</p>`;
     box.querySelectorAll(".eg-ladder").forEach(l => { const on = l.querySelector('[aria-pressed="true"]'); if (on) l.scrollLeft = on.offsetLeft - l.clientWidth / 2 + on.clientWidth / 2; });
   };

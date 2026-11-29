@@ -30,6 +30,7 @@
   .eg-tn b { font-family: var(--wgb-narrow); font-size: 18px; font-weight: 700; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .eg-tn small { font-size: 13px; color: var(--wgb-dim); }
   .eg-team > span:last-child { font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .eg-ap { font-family: var(--wgb-font, inherit); font-size: 12px; font-weight: 700; color: var(--wgb-dim); }
   .eg-score { font-size: 22px !important; font-family: var(--wgb-narrow); }
   .eg-score.lost { color: var(--wgb-dim); }
   .eg-strip { display: grid; gap: 7px; margin-top: 6px; padding: 10px 14px 12px; border-top: 1px solid var(--wgb-border); font-size: 13px; color: var(--wgb-dim); }
