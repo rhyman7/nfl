@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 12 Matchup Report",
  "dataGeneratedAt": "2026-11-29T15:52:51.401276+00:00",
- "generatedAt": "2026-11-29T20:56:18Z",
+ "generatedAt": "2026-11-29T23:56:04Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -52,12 +52,11 @@
     ],
     "epa": [
      5
-    ],
-    "value": [
-     0
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_12_BAL_HOU",
@@ -73,12 +72,11 @@
     ],
     "epa": [
      6
-    ],
-    "value": [
-     1
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_12_NO_CIN",
@@ -94,12 +92,11 @@
     ],
     "epa": [
      7
-    ],
-    "value": [
-     2
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_12_NYG_IND",
@@ -115,12 +112,11 @@
     ],
     "epa": [
      8
-    ],
-    "value": [
-     3
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_12_NYJ_MIA",
@@ -138,7 +134,7 @@
      9
     ],
     "value": [
-     4
+     0
     ]
    },
    "missing": []
@@ -157,12 +153,11 @@
     ],
     "epa": [
      10
-    ],
-    "value": [
-     5
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_12_NE_LAC",
@@ -180,7 +175,7 @@
      11
     ],
     "value": [
-     6
+     1
     ]
    },
    "missing": []
@@ -201,7 +196,7 @@
      12
     ],
     "value": [
-     7
+     2
     ]
    },
    "missing": []
@@ -222,7 +217,7 @@
      13
     ],
     "value": [
-     8
+     3
     ]
    },
    "missing": []
@@ -243,7 +238,7 @@
      14
     ],
     "value": [
-     9
+     4
     ]
    },
    "missing": []
@@ -264,7 +259,7 @@
      15
     ],
     "value": [
-     10
+     5
     ]
    },
    "missing": []
