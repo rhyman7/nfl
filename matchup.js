@@ -25,7 +25,7 @@ async function init() {
     document.body.classList.remove("mprint");
   }
   if (!g || !DATA.teams[g.away] || !DATA.teams[g.home]) {
-    gameHeader.innerHTML = `<div class="empty-note">That game isn't on ${mode === "current" ? "this week's schedule anymore" : "the Week " + VIEW_WEEK + " schedule"}. <a href="index.html">See this week's matchups</a> or <a href="compare.html">compare any two teams</a>.</div>`;
+    gameHeader.innerHTML = `<div class="empty-note">That game isn't on ${mode === "current" ? "this week's schedule anymore" : "the Week " + VIEW_WEEK + " schedule"}. <a href="index.html">See this week's matchups</a>.</div>`;
     return;
   }
 
@@ -40,7 +40,7 @@ async function init() {
     // another week: the game header, then the box score (finished) or a pointer back (not played yet)
     gameHeader.innerHTML = renderHero(g, away, home);
     document.getElementById("edges").innerHTML = mode === "past" ? ""
-      : `<div class="empty-note">The full matchup opens when Week ${VIEW_WEEK} is the current week. <a href="compare.html?t1=${encodeURIComponent(g.away)}&t2=${encodeURIComponent(g.home)}">Compare these two teams now</a>.</div>`;
+      : `<div class="empty-note">The full matchup opens when Week ${VIEW_WEEK} is the current week.</div>`;
     if (mode === "past" && typeof startLiveMatchup === "function") startLiveMatchup(g);
     return;
   }
