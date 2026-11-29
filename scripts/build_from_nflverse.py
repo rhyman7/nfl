@@ -470,10 +470,22 @@ def main():
 
     # ---- efficiency from play-by-play: EPA per play and success rate (pass and run plays) ----
     eff = {}
+    longs = {}  # (week, team, player_id) -> {"rLng", "recLng"}; empty without the play-by-play file
     pfile = src / f"play_by_play_{season}.csv.gz"
     if pfile.exists():
         pbp = pd.read_csv(pfile, low_memory=False,
-                          usecols=["season_type", "week", "posteam", "defteam", "pass", "rush", "epa", "success"])
+                          usecols=["season_type", "week", "posteam", "defteam", "pass", "rush", "epa", "success",
+                                   "rusher_player_id", "rushing_yards", "receiver_player_id", "receiving_yards",
+                                   "complete_pass"])
+        # longest rush and longest catch per player per game, for the hover popup's Long column.
+        # rushing_yards / receiving_yards are empty on two-point tries and plays wiped out by a penalty.
+        reg = pbp[(pbp.season_type == "REG") & (pbp.week <= through_week) & pbp.posteam.notna()]
+        ru = reg[reg.rusher_player_id.notna() & reg.rushing_yards.notna()]
+        for (w, t, pid), v in ru.groupby(["week", "posteam", "rusher_player_id"]).rushing_yards.max().items():
+            longs.setdefault((int(w), t, pid), {})["rLng"] = int(v)
+        ca = reg[reg.receiver_player_id.notna() & reg.receiving_yards.notna() & (reg.complete_pass == 1)]
+        for (w, t, pid), v in ca.groupby(["week", "posteam", "receiver_player_id"]).receiving_yards.max().items():
+            longs.setdefault((int(w), t, pid), {})["recLng"] = int(v)
         pbp = pbp[(pbp.season_type == "REG") & (pbp.week <= through_week) & ((pbp["pass"] == 1) | (pbp["rush"] == 1))
                   & pbp.epa.notna() & pbp.posteam.notna()]
 
@@ -600,7 +612,13 @@ def main():
                 "car": int(n0(r.carries)), "rYds": int(n0(r.rushing_yards)), "rTd": int(n0(r.rushing_tds)),
                 "tgt": int(n0(r.targets)), "rec": int(n0(r.receptions)), "recYds": int(n0(r.receiving_yards)),
                 "recTd": int(n0(r.receiving_tds)), "fl": int(fl), "fp": r1(n0(r.fantasy_points_ppr)),
+                **longs.get((int(r.week), team, pid), {}),
             })
+        for e in log:  # one carry or catch: the long is that game's yards (the box score wins over play-by-play)
+            if e["car"] == 1 and "rLng" in e:
+                e["rLng"] = e["rYds"]
+            if e["rec"] == 1 and "recLng" in e:
+                e["recLng"] = e["recYds"]
         # stat fields that are 0 are left out to keep the file small; the site reads them as 0
         game_logs[key] = [{k: v for k, v in e.items() if v or k in ("w", "opp", "at", "fp")} for e in log]
         return key
