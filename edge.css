@@ -212,10 +212,10 @@
 
   /* ---- Weekly edges (Nov 29, 2026) ---- */
   #eg-board, #eg-props { scroll-margin-top: 76px; margin: 10px 0 22px; }
-  .eg-gb { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+  .eg-gb { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
   .eg-day { grid-column: 1 / -1; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--wgb-dim); margin: 6px 0 -2px; }
   .eg-pts { font-family: var(--wgb-narrow); font-size: 22px !important; }
-  .eg-cells { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; padding: 10px 14px; border-top: 1px solid var(--wgb-border); margin-top: 6px; }
+  .eg-cells { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr) minmax(0, 1.1fr) minmax(0, 1.1fr); gap: 6px; padding: 10px 14px; border-top: 1px solid var(--wgb-border); margin-top: 6px; }
   .eg-cells > div { display: grid; gap: 2px; min-width: 0; align-content: start; }
   .eg-cells small { font-size: 11.5px; color: var(--wgb-dim); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .eg-cells b { font-family: var(--wgb-narrow); font-size: 16px; white-space: nowrap; }
