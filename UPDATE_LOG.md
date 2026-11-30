@@ -4,6 +4,16 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-11-30 (10:50 AM ET) — daily refresh, Week 12
+- Commit "Week 12 daily refresh (2026-11-30)". Through Week 11, schedule Week 12 (16 games, no byes; 15 final after Sunday: NO 9-19 at CIN, BAL 23-26 at HOU, NYG 34-30 at IND, TEN 20-37 at JAX, NYJ 23-12 at MIA, ATL 14-28 at MIN, NE 35-10 at LAC, WAS 27-17 at ARI, SEA 17-20 at SF, LV 16-13 at CLE, plus the 5 earlier finals; CAR@TB Monday night still to play). Published.
+- Lines moved vs yesterday's publish (home spread / total; Sunday games are now their closing lines): NO@CIN total 48.5 → 47.5; NYJ@MIA spread -6.0 → -6.5; SEA@SF total 41.5 → 40.5; WAS@ARI spread -6.5 → -6.0; LV@CLE 6.0/38.5 → 6.5/37.5; CAR@TB spread 3.0 → 3.5. Week 13+ file lines also refreshed.
+- Referees: 0 of 16 games assigned (still blank in nflverse games.csv, including all 15 finals; flagged).
+- Fallback: PFR standings not fetched (no web-fetch tool in this run; the instructions rule out handing addresses to a subagent). Records from games.csv; SoS/SRS/OSRS/DSRS computed from final scores through Week 11 (scripts/srs.py).
+- Fresh clone used (the workspace's old clone had diverged from origin/main).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- scripts/smoke.py: edges.html "#propBoards table tbody tr" found 4 of 10 rows. Expected on Monday: Weekly Edges leaves out teams whose game is final, so only CAR and TB remain (the published data passes). Every other page passed, as did the matchup checks (EPA / Success rows, Betting trends, hover tooltip, prop check "Over X: N of M games") and the top-bar search.
+- lineOpen unchanged (set 2026-11-24). All data checks passed.
+
 ## 2026-11-29 (10:50 AM ET) — daily refresh, Week 12
 - Commit "Week 12 daily refresh (2026-11-29)". Through Week 11, schedule Week 12 (16 games, no byes; same 5 finals: LA 26-13 GB, CHI 39-35 at DET, PHI 39-38 at DAL, BUF 13-10 KC, PIT 27-5 DEN; Sunday games not yet started). Published.
 - Lines moved vs last night's publish (home spread / total): NYJ@MIA spread -5.5 → -6.0; TEN@JAX total 48.5 → 47.5; NE@LAC total 35.5 → 36.5. Week 13 file lines also refreshed.
