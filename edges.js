@@ -31,6 +31,7 @@ function gameBoard(games) {
   // Referees are only in the data once a game is played, so the column is left out until one is known.
   // (A crew's over/under record also predicted nothing against the closing total in testing.)
   const showRef = games.some(g => g.referee);
+  const model = [];   // the same numbers for the +EDGE look's game cards (edge.js)
   const rows = games.map(g => {
     const a = DATA.teams[g.away], h = DATA.teams[g.home];
     const ln = lineFor(g), it = impliedTotals(g);
@@ -49,6 +50,16 @@ function gameBoard(games) {
     const pace = paceCells(a, h);
     const d = gameStart(g);
     const when = isFinal(g) ? "Final" : d.toLocaleDateString(undefined, { weekday: "short" }) + " " + (g.gametime ? d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) : "TBD");
+    const both = hasPace() ? a.pace.ppg.v + h.pace.ppg.v : null;
+    const proe = t => t.pace && t.pace.proe ? `${t.pace.proe.v > 0 ? "+" : ""}${dispNum(t.pace.proe.v.toFixed(1))}%` : "—";
+    model.push({ id: g.id, url: `matchup.html?game=${encodeURIComponent(g.id)}`, when, final: isFinal(g),
+      day: isFinal(g) ? "Final" : d.toLocaleDateString(undefined, { weekday: "long" }), at: g.neutral ? "vs" : "@",
+      away: { abbr: a.abbr, ck: a.abbr, name: String(a.team).split(" ").pop(), rec: fmtRecord(a), rank: null, pts: it ? it.away : null, pr: hasPace() ? proe(a) : null },
+      home: { abbr: h.abbr, ck: h.abbr, name: String(h.team).split(" ").pop(), rec: fmtRecord(h), rank: null, pts: it ? it.home : null, pr: hasPace() ? proe(h) : null },
+      spread, total: ln && ln.total != null ? ln.total : null, move: move === "—" ? "" : move,
+      epa: na != null && nh != null ? { abbr: (na >= nh ? a : h).abbr, gap: Math.abs(na - nh) } : null,
+      pace: both == null ? null : { v: both, d: both - leaguePlays() }, prLabel: "Pass o/e",
+      ref: g.referee ? (DATA.referees && DATA.referees[g.referee] ? `${g.referee} (O ${DATA.referees[g.referee].o}-${DATA.referees[g.referee].u})` : g.referee) : "" });
     return `<tr>
       <td>${escapeHtml(when)}</td>
       <td><a class="board-link" href="matchup.html?game=${encodeURIComponent(g.id)}">${slabHtml(a.abbr, a.abbr)} <span class="board-at">${g.neutral ? "vs" : "at"}</span> ${slabHtml(h.abbr, h.abbr)}</a></td>
@@ -61,6 +72,7 @@ function gameBoard(games) {
       ${ref}
     </tr>`;
   }).join("");
+  if (typeof egEdgeBoard === "function") { try { egEdgeBoard(model); } catch (e) { /* the table still shows */ } }
   return `<table>
     <thead><tr><th>Kickoff</th><th>Game</th><th class="num">Spread</th><th class="num">O/U</th><th class="num">Implied</th><th class="num">Line move</th><th class="num">Net EPA edge</th>${hasPace() ? `<th class="num" title="Both teams' plays per game added together; the colored figure is the difference from the league average of ${leaguePlays().toFixed(1)}">Plays / G</th><th class="num" title="Early-down pass rate over expected, neutral situations">Pass o/e</th>` : ""}${showRef ? `<th>Referee (${escapeHtml(DATA.refereeSeasons || "")})</th>` : ""}</tr></thead>
     <tbody>${rows}</tbody></table>`;
@@ -116,7 +128,8 @@ function propBoards(games) {
     opp[g.home] = { t: DATA.teams[g.away], at: false };
   }
   const teams = Object.values(DATA.teams);
-  return PROP_BOARDS.map(([title, table, positions, minAvg, allowed, allowedRank, what, stat]) => {
+  const model = [];   // the same rows for the +EDGE look's player cards (edge.js)
+  const html = PROP_BOARDS.map(([title, table, positions, minAvg, allowed, allowedRank, what, stat]) => {
     const rows = [];
     for (const t of teams) {
       const o = opp[t.team];
@@ -130,6 +143,10 @@ function propBoards(games) {
       }
     }
     rows.sort((x, y) => y.proj - x.proj);   // biggest projections first; "vs avg" says how unusual the week is
+    model.push({ title, what, n: teams.length, rows: rows.slice(0, 10).map(({ r, t, o, proj, ln, kind }) => ({
+      name: r.player, log: r.log, kind, pos: r.pos || "", inj: injTag(r.inj), team: { abbr: t.abbr, ck: t.abbr }, opp: { abbr: o.t.abbr, ck: o.t.abbr },
+      at: o.at, avg: r.ydsG, allowed: allowed(o.t), rank: allowedRank(o.t), proj, line: ln ? ln.L : null,
+      share: kind === "passing" ? null : shareFor(t, r, kind), shareKind: kind === "rushing" ? "carries" : "targets" })) });
     const body = rows.slice(0, 10).map(({ r, t, o, proj, d, ln, kind }) => `<tr>
       <td><button type="button" class="plink" data-log="${escapeHtml(r.log)}" data-kind="${kind}" data-pos="${escapeHtml(r.pos || "")}" data-name="${escapeHtml(r.player)}">${escapeHtml(r.player)}</button>${injTag(r.inj)}</td>
       <td>${escapeHtml(t.abbr)} ${o.at ? "@" : "vs"} ${escapeHtml(o.t.abbr)}</td>
@@ -149,6 +166,8 @@ function propBoards(games) {
         : `<div class="empty-note">The board has nobody above his average here this week.</div>`}
     </div>`;
   }).join("");
+  if (typeof egEdgeProps === "function") { try { egEdgeProps(model, true); } catch (e) { /* the tables still show */ } }
+  return html;
 }
 
 function isFinalFor(teamName, games) {
