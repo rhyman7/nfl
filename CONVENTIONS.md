@@ -651,8 +651,9 @@ the block "The sweep, round 2" near the end of `style.css`, identical on both da
 
 Step 3 of the +EDGE redesign (Ryan approved the mockup "+EDGE look and feel" on Nov 29). The
 rules and shared pieces are rhyman7.github.io's `DESIGN.md` ("The +EDGE look") and `/site.css`.
-This Week's Matchups and the matchup page are in the look: their `site-bar.js` tag has
-`data-look="edge"`, which puts `edge-look` on `<html>`. The other pages move later, one at a time.
+This Week's Matchups, the matchup page, EPA and Weekly edges are in the look: their `site-bar.js`
+tag has `data-look="edge"`, which puts `edge-look` on `<html>`. The other pages move later, one at
+a time.
 
 - **Files:** `edge.css` and `edge.js`, the same on the NFL and CFB sites except the `EG_LG` block at
   the top of `edge.js`. Both are **screen only and display only**: they read `data.json`, the value
@@ -687,6 +688,19 @@ This Week's Matchups and the matchup page are in the look: their `site-bar.js` t
     matches the header's "Bet sheet". Hidden when the board has no game for it.
   - **More on this game:** Head to head (with pace and betting trends) and Full team stats fold
     behind two headers. They stay in place in the page (they print); only the screen hides them.
+- **EPA** (Nov 30; mockup "EPA and Weekly edges" approved): `epa.js` calls `egEpaDraw()` at the end
+  of `drawGame()`. On screen the page gets three tiles, jump chips, chip game pickers, a header
+  with the EPA line and total against the market as two tracks, Offense vs defense as bars (rows
+  from `epaEdgeRows()`, the same z-score edges the old panel used), "EPA line vs the market" (each
+  game's gap, Sides or Totals, biggest first) and a map of every team (offense right, defense up).
+  The 16-game table and the ratings fold behind headers (`.eg-shut`, screen only).
+- **Weekly edges:** `edges.js` builds a plain model for each game and each prop board and hands it
+  to `egEdgeBoard()` and `egEdgeProps()`; they draw game cards and player cards (season average,
+  books' line and the board's projection on one track; the matchup rank is the defense's, so a
+  low number is a soft spot). The game board and prop tables fold behind headers, with
+  `phonebar.js`'s table chips. No book links.
+- Both hooks are wrapped in `try` and check that the function exists, so a page without `edge.js`
+  or with an error in it draws as before. Print both pages to PDF against `main` after a change.
 - **No phone tabs in the look.** `matchup.js` calls `initEdgeGame()` instead of
   `initPhoneMatchup()`; the page is one scroll with the jump chips.
 - Team colours: chips use the block colour lettered in the secondary (`teamVars()`); bars on navy
