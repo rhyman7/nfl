@@ -4,6 +4,14 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-01 (10:50 AM ET) — new-week update, Week 13
+- Commit "Week 13 data update (through Week 12, 2026)". Through Week 12 (all 16 games final; Monday night CAR 38-20 at TB), schedule Week 13 (14 games; byes BAL, IND, LV, NYJ). Published.
+- Strength ratings from PFR standings (fetched with the Exa page reader; no WebFetch tool in this run). PFR hadn't added Monday night yet, so CAR (6-5) and TB (3-8) W-L-T were corrected from games.csv; PFR's SoS/SRS/OSRS/DSRS kept for all 32.
+- QB check vs PFR passing (yards / games): Prescott 3340/12, Burrow 3236/11, Goff 3029/11, Mahomes 2883/11, Allen 2608/11 all match. Bryce Young differs (nflverse 2955/11 vs PFR 2651/10) only because PFR is missing Monday night.
+- Referees: 0 of 14 Week 13 games assigned (blank in nflverse games.csv; fine early in the week).
+- lineOpen set today (2026-12-01), home spread / total: KC@LA -2.5/43.5; CIN@CLE -7.0/43.5; DET@ATL -5.5/52.5; GB@NO -7.0/44.5; JAX@CHI 3.5/47.5; LAC@TB 7.0/40.5; SF@NYG -6.0/46.5; WAS@TEN -5.5/47.5; MIA@DEN 14.5/35.5; PHI@ARI -4.5/37.5; BUF@NE -9.5/42.5; CAR@MIN 6.5/43.5; HOU@PIT -2.5/40.5; DAL@SEA 6.5/51.5.
+- All data checks, scripts/smoke.py and the headless interaction tests passed (matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 50.5: 11 of 11 games", top-bar search, EPA Print all, week strip pages). Weekly Edges prop tables hide in the local-server test because the value-board feed isn't served there; smoke.py (live feed) passed.
+
 ## 2026-11-30 (10:50 AM ET) — daily refresh, Week 12
 - Commit "Week 12 daily refresh (2026-11-30)". Through Week 11, schedule Week 12 (16 games, no byes; 15 final after Sunday: NO 9-19 at CIN, BAL 23-26 at HOU, NYG 34-30 at IND, TEN 20-37 at JAX, NYJ 23-12 at MIA, ATL 14-28 at MIN, NE 35-10 at LAC, WAS 27-17 at ARI, SEA 17-20 at SF, LV 16-13 at CLE, plus the 5 earlier finals; CAR@TB Monday night still to play). Published.
 - Lines moved vs yesterday's publish (home spread / total; Sunday games are now their closing lines): NO@CIN total 48.5 → 47.5; NYJ@MIA spread -6.0 → -6.5; SEA@SF total 41.5 → 40.5; WAS@ARI spread -6.5 → -6.0; LV@CLE 6.0/38.5 → 6.5/37.5; CAR@TB spread 3.0 → 3.5. Week 13+ file lines also refreshed.
