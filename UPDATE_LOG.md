@@ -4,6 +4,14 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-02 (10:50 AM ET) — daily refresh, Week 13
+- Commit "Week 13 daily refresh (2026-12-02)". Through Week 12, schedule Week 13 (14 games, none played yet; byes BAL, IND, LV, NYJ). Published.
+- Strength ratings from PFR standings (fetched with the Exa page reader; no WebFetch tool in this run). All 32 teams' W-L-T matched games.csv (PFR now includes Monday night), so PFR's records and SoS/SRS/OSRS/DSRS were used as is.
+- Lines moved vs yesterday's publish (home spread / total): KC@LA total 43.5 → 42.5; CIN@CLE -7.0/43.5 → -6.5/42.5; DET@ATL total 52.5 → 54.5; GB@NO -7.0/44.5 → -6.5/43.5; JAX@CHI total 47.5 → 45.5; SF@NYG -6.0/46.5 → -6.5/45.5; WAS@TEN -5.5/47.5 → -4.5/44.5; MIA@DEN 14.5/35.5 → 16.5/36.5; PHI@ARI total 37.5 → 38.5; HOU@PIT total 40.5 → 39.5. Unchanged: LAC@TB, BUF@NE, CAR@MIN, DAL@SEA. Week 14 file lines also refreshed.
+- Referees: 0 of 14 Week 13 games assigned (blank in nflverse games.csv; fine midweek).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-01). All data checks, scripts/smoke.py and the headless interaction tests passed (matchup EPA / Success rows, Betting trends, hover popup with Long column, prop check "Over 20.5: 11 of 11 games", top-bar search, EPA Print all, week strip pages for Weeks 10 and 15).
+
 ## 2026-12-01 (10:50 AM ET) — new-week update, Week 13
 - Commit "Week 13 data update (through Week 12, 2026)". Through Week 12 (all 16 games final; Monday night CAR 38-20 at TB), schedule Week 13 (14 games; byes BAL, IND, LV, NYJ). Published.
 - Strength ratings from PFR standings (fetched with the Exa page reader; no WebFetch tool in this run). PFR hadn't added Monday night yet, so CAR (6-5) and TB (3-8) W-L-T were corrected from games.csv; PFR's SoS/SRS/OSRS/DSRS kept for all 32.

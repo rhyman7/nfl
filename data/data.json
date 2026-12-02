@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:52:10.184879+00:00",
+  "generatedAt": "2026-12-02T15:52:29.100010+00:00",
   "season": 2026,
   "throughWeek": 12,
   "schedule": {
@@ -15,7 +15,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": -2.5,
-        "total": 43.5,
+        "total": 42.5,
         "stadium": "SoFi Stadium",
         "roof": "dome",
         "divisional": false,
@@ -46,8 +46,8 @@
         "home": "Cleveland Browns",
         "awayScore": null,
         "homeScore": null,
-        "spread": -7.0,
-        "total": 43.5,
+        "spread": -6.5,
+        "total": 42.5,
         "stadium": "Huntington Bank Field",
         "roof": "outdoors",
         "divisional": true,
@@ -79,7 +79,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": -5.5,
-        "total": 52.5,
+        "total": 54.5,
         "stadium": "Mercedes-Benz Stadium",
         "roof": null,
         "divisional": false,
@@ -110,13 +110,13 @@
         "home": "New Orleans Saints",
         "awayScore": null,
         "homeScore": null,
-        "spread": -7.0,
-        "total": 44.5,
+        "spread": -6.5,
+        "total": 43.5,
         "stadium": "Caesars Superdome",
         "roof": "dome",
         "divisional": false,
         "awayQb": "Jordan Love",
-        "homeQb": "Tyler Shough",
+        "homeQb": "Spencer Rattler",
         "referee": null,
         "awayRest": 11,
         "homeRest": 7,
@@ -143,7 +143,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": 3.5,
-        "total": 47.5,
+        "total": 45.5,
         "stadium": "Soldier Field",
         "roof": "outdoors",
         "divisional": false,
@@ -206,8 +206,8 @@
         "home": "New York Giants",
         "awayScore": null,
         "homeScore": null,
-        "spread": -6.0,
-        "total": 46.5,
+        "spread": -6.5,
+        "total": 45.5,
         "stadium": "MetLife Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -238,8 +238,8 @@
         "home": "Tennessee Titans",
         "awayScore": null,
         "homeScore": null,
-        "spread": -5.5,
-        "total": 47.5,
+        "spread": -4.5,
+        "total": 44.5,
         "stadium": "Nissan Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -270,8 +270,8 @@
         "home": "Denver Broncos",
         "awayScore": null,
         "homeScore": null,
-        "spread": 14.5,
-        "total": 35.5,
+        "spread": 16.5,
+        "total": 36.5,
         "stadium": "Empower Field at Mile High",
         "roof": "outdoors",
         "divisional": false,
@@ -303,7 +303,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": -4.5,
-        "total": 37.5,
+        "total": 38.5,
         "stadium": "State Farm Stadium",
         "roof": null,
         "divisional": false,
@@ -340,7 +340,7 @@
         "roof": "outdoors",
         "divisional": true,
         "awayQb": "Josh Allen",
-        "homeQb": "Drake Maye",
+        "homeQb": "Tommy DeVito",
         "referee": null,
         "awayRest": 10,
         "homeRest": 7,
@@ -399,7 +399,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": -2.5,
-        "total": 40.5,
+        "total": 39.5,
         "stadium": "Acrisure Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -2578,10 +2578,10 @@
         "w": 3,
         "l": 8,
         "t": 0,
-        "sos": 2.8,
+        "sos": 2.7,
         "srs": -3.7,
-        "osrs": -1.9,
-        "dsrs": -1.8
+        "osrs": -2.0,
+        "dsrs": -1.7
       },
       "offense": {
         "ppg": 19.5,
@@ -4572,10 +4572,10 @@
         "w": 4,
         "l": 8,
         "t": 0,
-        "sos": -1.0,
-        "srs": -5.6,
+        "sos": -0.9,
+        "srs": -5.5,
         "osrs": -2.6,
-        "dsrs": -3.0
+        "dsrs": -2.9
       },
       "offense": {
         "ppg": 22.1,
@@ -6792,7 +6792,7 @@
         "sos": -0.4,
         "srs": 9.4,
         "osrs": 6.9,
-        "dsrs": 2.4
+        "dsrs": 2.5
       },
       "offense": {
         "ppg": 29.6,
@@ -8766,9 +8766,9 @@
         "l": 5,
         "t": 0,
         "sos": -0.4,
-        "srs": -1.9,
-        "osrs": 2.6,
-        "dsrs": -4.6
+        "srs": -0.1,
+        "osrs": 3.9,
+        "dsrs": -4.0
       },
       "offense": {
         "ppg": 26.5,
@@ -10752,7 +10752,7 @@
         "sos": 0.1,
         "srs": 6.3,
         "osrs": 5.2,
-        "dsrs": 1.1
+        "dsrs": 1.2
       },
       "offense": {
         "ppg": 27.4,
@@ -12716,9 +12716,9 @@
         "w": 8,
         "l": 3,
         "t": 0,
-        "sos": -1.1,
-        "srs": 7.4,
-        "osrs": 6.1,
+        "sos": -1.2,
+        "srs": 7.2,
+        "osrs": 5.9,
         "dsrs": 1.3
       },
       "offense": {
@@ -14728,8 +14728,8 @@
         "t": 0,
         "sos": -0.8,
         "srs": -4.0,
-        "osrs": -5.4,
-        "dsrs": 1.4
+        "osrs": -5.5,
+        "dsrs": 1.5
       },
       "offense": {
         "ppg": 18.3,
@@ -16712,9 +16712,9 @@
         "w": 5,
         "l": 7,
         "t": 0,
-        "sos": -2.6,
-        "srs": -0.6,
-        "osrs": 7.2,
+        "sos": -2.7,
+        "srs": -0.7,
+        "osrs": 7.1,
         "dsrs": -7.8
       },
       "offense": {
@@ -18895,10 +18895,10 @@
         "w": 8,
         "l": 3,
         "t": 0,
-        "sos": 2.0,
-        "srs": 2.3,
+        "sos": 2.1,
+        "srs": 2.5,
         "osrs": -0.1,
-        "dsrs": 2.4
+        "dsrs": 2.5
       },
       "offense": {
         "ppg": 21.9,
@@ -20834,8 +20834,8 @@
         "t": 0,
         "sos": -0.1,
         "srs": 5.7,
-        "osrs": 6.8,
-        "dsrs": -1.1
+        "osrs": 6.7,
+        "dsrs": -1.0
       },
       "offense": {
         "ppg": 29.4,
@@ -22888,9 +22888,9 @@
         "w": 6,
         "l": 5,
         "t": 0,
-        "sos": 2.0,
+        "sos": 1.9,
         "srs": 1.2,
-        "osrs": -0.4,
+        "osrs": -0.5,
         "dsrs": 1.7
       },
       "offense": {
@@ -29108,7 +29108,7 @@
         "t": 0,
         "sos": -2.8,
         "srs": 9.7,
-        "osrs": 5.1,
+        "osrs": 5.2,
         "dsrs": 4.5
       },
       "offense": {
@@ -31221,7 +31221,7 @@
         "l": 3,
         "t": 0,
         "sos": -2.4,
-        "srs": 7.1,
+        "srs": 7.2,
         "osrs": 1.6,
         "dsrs": 5.5
       },
@@ -33215,7 +33215,7 @@
         "w": 7,
         "l": 4,
         "t": 0,
-        "sos": -1.7,
+        "sos": -1.6,
         "srs": 5.1,
         "osrs": 0.7,
         "dsrs": 4.4
@@ -35215,7 +35215,7 @@
         "t": 0,
         "sos": 0.8,
         "srs": -10.4,
-        "osrs": -6.3,
+        "osrs": -6.2,
         "dsrs": -4.1
       },
       "offense": {
@@ -39352,9 +39352,9 @@
         "w": 1,
         "l": 10,
         "t": 0,
-        "sos": 2.5,
-        "srs": -7.0,
-        "osrs": -7.2,
+        "sos": 2.4,
+        "srs": -7.1,
+        "osrs": -7.3,
         "dsrs": 0.2
       },
       "offense": {
@@ -41411,10 +41411,10 @@
         "w": 8,
         "l": 3,
         "t": 0,
-        "sos": 1.4,
-        "srs": 4.9,
-        "osrs": -3.3,
-        "dsrs": 8.2
+        "sos": 1.2,
+        "srs": 4.8,
+        "osrs": -3.4,
+        "dsrs": 8.1
       },
       "offense": {
         "ppg": 19.5,
@@ -45490,10 +45490,10 @@
         "w": 3,
         "l": 8,
         "t": 0,
-        "sos": 0.7,
-        "srs": -4.1,
+        "sos": 0.8,
+        "srs": -3.9,
         "osrs": -2.8,
-        "dsrs": -1.3
+        "dsrs": -1.2
       },
       "offense": {
         "ppg": 20.4,
@@ -47469,7 +47469,7 @@
         "l": 3,
         "t": 1,
         "sos": -2.2,
-        "srs": -0.8,
+        "srs": -0.7,
         "osrs": -1.0,
         "dsrs": 0.2
       },
@@ -49493,10 +49493,10 @@
         "w": 4,
         "l": 8,
         "t": 0,
-        "sos": -0.7,
+        "sos": -0.8,
         "srs": -4.6,
         "osrs": -3.0,
-        "dsrs": -1.5
+        "dsrs": -1.6
       },
       "offense": {
         "ppg": 20.3,
@@ -51641,10 +51641,10 @@
         "w": 4,
         "l": 7,
         "t": 0,
-        "sos": 0.5,
-        "srs": -5.7,
+        "sos": 0.7,
+        "srs": -5.6,
         "osrs": -5.6,
-        "dsrs": -0.1
+        "dsrs": 0.0
       },
       "offense": {
         "ppg": 18.7,
@@ -53628,10 +53628,10 @@
         "w": 7,
         "l": 4,
         "t": 0,
-        "sos": -0.6,
-        "srs": 2.6,
-        "osrs": -0.7,
-        "dsrs": 3.4
+        "sos": -0.7,
+        "srs": 2.4,
+        "osrs": -0.8,
+        "dsrs": 3.3
       },
       "offense": {
         "ppg": 21.9,
@@ -55631,8 +55631,8 @@
         "w": 6,
         "l": 5,
         "t": 0,
-        "sos": 0.2,
-        "srs": 4.3,
+        "sos": 0.3,
+        "srs": 4.4,
         "osrs": -1.9,
         "dsrs": 6.3
       },
@@ -57618,7 +57618,7 @@
         "w": 10,
         "l": 1,
         "t": 0,
-        "sos": -0.6,
+        "sos": -0.5,
         "srs": 9.7,
         "osrs": 8.0,
         "dsrs": 1.7
@@ -59725,10 +59725,10 @@
         "w": 3,
         "l": 8,
         "t": 0,
-        "sos": 1.8,
-        "srs": 3.2,
-        "osrs": -0.6,
-        "dsrs": 3.8
+        "sos": 1.7,
+        "srs": 1.3,
+        "osrs": -1.2,
+        "dsrs": 2.5
       },
       "offense": {
         "ppg": 22.1,
