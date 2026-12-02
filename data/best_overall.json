@@ -4688,9 +4688,9 @@
      "log": "CIN|00-0038597",
      "kind": "scrim",
      "avg": 68.5,
-     "proj": 87.0,
+     "proj": 96.2,
      "v": "board",
-     "at": "2026-12-01T16:05Z"
+     "at": "2026-12-02T11:20Z"
     },
     "ATL": {
      "rk": 4,
@@ -4700,81 +4700,69 @@
      "log": "ATL|00-0036970",
      "kind": "rec",
      "avg": 26.3,
-     "proj": 40.9,
+     "proj": 38.4,
      "v": "board",
-     "at": "2026-12-01T16:05Z"
+     "at": "2026-12-02T11:20Z"
     },
     "LAC": {
-     "rk": 10,
+     "rk": 11,
      "name": "Omarion Hampton",
      "pos": "RB",
      "opp": "TB",
      "log": "LAC|00-0040666",
      "kind": "scrim",
      "avg": 68.1,
-     "proj": 72.9,
+     "proj": 73.1,
      "v": "board",
-     "at": "2026-12-01T16:05Z"
+     "at": "2026-12-02T11:20Z"
     },
     "TB": {
-     "rk": 9,
+     "rk": 10,
      "name": "Chris Godwin Jr.",
      "pos": "WR",
      "opp": "LAC",
      "log": "TB|00-0033921",
      "kind": "rec",
      "avg": 28.3,
-     "proj": 37.7,
+     "proj": 37.6,
      "v": "board",
-     "at": "2026-12-01T16:05Z"
+     "at": "2026-12-02T11:20Z"
     },
     "SF": {
-     "rk": 5,
+     "rk": 8,
      "name": "Christian McCaffrey",
      "pos": "RB",
      "opp": "NYG",
      "log": "SF|00-0033280",
      "kind": "scrim",
      "avg": 99.4,
-     "proj": 110.7,
+     "proj": 105.7,
      "v": "board",
-     "at": "2026-12-01T16:05Z"
-    },
-    "TEN": {
-     "rk": 11,
-     "name": "Gunnar Helm",
-     "pos": "TE",
-     "opp": "WAS",
-     "log": "TEN|00-0040584",
-     "kind": "rec",
-     "avg": 22.2,
-     "proj": 23.7,
-     "v": "board",
-     "at": "2026-12-01T16:05Z"
+     "at": "2026-12-02T11:20Z"
     },
     "DEN": {
-     "rk": 7,
+     "rk": 6,
      "name": "Jaylen Waddle",
      "pos": "WR",
      "opp": "MIA",
      "log": "DEN|00-0036613",
      "kind": "rec",
      "avg": 41.0,
-     "proj": 52.8,
+     "proj": 53.1,
      "v": "board",
-     "at": "2026-12-01T16:05Z"
+     "at": "2026-12-02T11:20Z"
     },
     "PHI": {
-     "rk": 8,
+     "rk": 7,
      "name": "Makai Lemon",
      "pos": "WR",
      "opp": "ARI",
      "log": "PHI|00-0040867",
      "kind": "rec",
      "avg": 33.3,
-     "proj": 46.3,
+     "proj": 45.8,
      "v": "board",
-     "at": "2026-12-01T16:05Z"
+     "at": "2026-12-02T11:20Z"
     },
     "ARI": {
      "rk": 1,
@@ -4784,9 +4772,9 @@
      "log": "ARI|00-0037744",
      "kind": "rec",
      "avg": 63.0,
-     "proj": 72.6,
+     "proj": 72.8,
      "v": "board",
-     "at": "2026-12-01T16:05Z"
+     "at": "2026-12-02T11:20Z"
     },
     "MIN": {
      "rk": 3,
@@ -4796,21 +4784,33 @@
      "log": "MIN|00-0036322",
      "kind": "rec",
      "avg": 62.7,
-     "proj": 84.6,
+     "proj": 80.6,
      "v": "board",
-     "at": "2026-12-01T16:05Z"
+     "at": "2026-12-02T11:20Z"
     },
     "SEA": {
-     "rk": 6,
+     "rk": 5,
      "name": "AJ Barner",
      "pos": "TE",
      "opp": "DAL",
      "log": "SEA|00-0039793",
      "kind": "rec",
      "avg": 22.3,
-     "proj": 27.6,
+     "proj": 27.7,
      "v": "board",
-     "at": "2026-12-01T16:05Z"
+     "at": "2026-12-02T11:20Z"
+    },
+    "CLE": {
+     "rk": 9,
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "opp": "CIN",
+     "log": "CLE|00-0040784",
+     "kind": "scrim",
+     "avg": 65.8,
+     "proj": 71.4,
+     "v": "board",
+     "at": "2026-12-02T11:20Z"
     }
    }
   }
