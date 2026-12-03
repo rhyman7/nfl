@@ -4,6 +4,14 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-03 (10:50 AM ET) — daily refresh, Week 13
+- Commit "Week 13 daily refresh (2026-12-03)". Through Week 12, schedule Week 13 (14 games, none played yet; byes BAL, IND, LV, NYJ). Published.
+- Strength ratings from PFR standings (fetched with the Exa page reader; no WebFetch tool in this run). All 32 teams' W-L-T matched games.csv, so PFR's records and SoS/SRS/OSRS/DSRS were used as is.
+- Lines moved vs yesterday's publish (home spread / total): KC@LA -2.5/42.5 → -1.5/43.5; CIN@CLE -6.5/42.5 → -7.0/41.5; DET@ATL spread -5.5 → -4.5; GB@NO spread -6.5 → -5.5; JAX@CHI spread 3.5 → 3.0; LAC@TB spread 7.0 → 6.5; SF@NYG total 45.5 → 46.5; WAS@TEN spread -4.5 → -3.5; BUF@NE total 42.5 → 43.5; CAR@MIN 6.5/43.5 → 7.0/44.5; HOU@PIT total 39.5 → 38.5. Unchanged: PHI@ARI, MIA@DEN, DAL@SEA. Week 14 file lines also refreshed.
+- Referees: 0 of 14 Week 13 games assigned (blank in nflverse games.csv; TNF is tonight).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-01). All data checks, scripts/smoke.py and the headless interaction tests passed (matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 11 of 11 games", top-bar search, EPA Print all, week strip pages for Weeks 10 and 15). Weekly Edges prop tables hide in the local-server test (value-board feed not served there); smoke.py with the live feed passed.
+
 ## 2026-12-02 (10:50 AM ET) — daily refresh, Week 13
 - Commit "Week 13 daily refresh (2026-12-02)". Through Week 12, schedule Week 13 (14 games, none played yet; byes BAL, IND, LV, NYJ). Published.
 - Strength ratings from PFR standings (fetched with the Exa page reader; no WebFetch tool in this run). All 32 teams' W-L-T matched games.csv (PFR now includes Monday night), so PFR's records and SoS/SRS/OSRS/DSRS were used as is.
