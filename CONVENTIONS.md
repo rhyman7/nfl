@@ -33,7 +33,8 @@ has its own CONVENTIONS.md; the shared rules below are the same in both files.
   Model project, not in this repo.
 - **What does commit straight to `main`** (automated, not hand edits): the weekly data
   update (`data/` and `UPDATE_LOG.md`), the **Build matchup PDFs** Action (`pdf/`), the **Fetch player props**
-  Action (`data/props.json`) and the **Fetch injuries** Action (`data/injuries.json`). Everything else goes through a PR.
+  Action (`data/props.json`), the **Fetch injuries** Action (`data/injuries.json`) and the **Fetch officials**
+  Action (`data/officials.json`). Everything else goes through a PR.
 - **Task merges are pre-approved.** `.claude/settings.json` lets Claude sessions, including the
   scheduled tasks, merge their own PRs (`gh api -X PUT repos/rhyman7/nfl/pulls/<n>/merge`)
   without stopping to ask. The checks above still decide whether a PR is merged. Keep it in
@@ -523,6 +524,22 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   `standings.json` out of the download folder: the build then computes SoS / SRS / OSRS / DSRS
   from the final scores (`scripts/srs.py`, PFR's method) instead of reusing stale values. Lines: ESPN in the browser, nflverse in the
   weekly data.
+- **PFR fetch route (Dec 3, 2026, fix C6).** The standings fetch failed in 44 of 60 daily runs
+  (Oct 23 – Nov 30): WebFetch refused (client error), an approval prompt nobody answered, or no
+  WebFetch tool in the run. The daily task now fetches PFR with the Exa page reader first and
+  WebFetch once as backup, never waits on an approval, and falls back to the computed ratings.
+  The computed ratings matched PFR's within 0.3 (mean 0.1) for every team on the Dec 3 data,
+  so a fallback day costs almost nothing. `data.json` records which was used in
+  `sources.ratings` (`pfr` or `computed`); the site status page shows it.
+- **Referees (Dec 3, 2026, fix C6).** nflverse's `games.csv` stopped filling `referee` after
+  Week 5 of 2026 (65 of 180 finished games had one on Dec 3). The **Fetch officials** Action
+  (`.github/workflows/fetch-officials.yml`, twice a day Sep–Jan, or by hand) runs
+  `scripts/fetch_espn_officials.py`, which asks ESPN for the referee of every game nflverse
+  leaves blank (finished, or within the next 8 days) and adds it to `data/officials.json`
+  (entries are only added or corrected, never dropped). The build fills blank referees from
+  that file, in nflverse's spelling of the name; nflverse wins wherever it has one. Counts are
+  in `data.json`'s `sources.referees` and the build's `referees:` NOTE; the status page shows
+  them. Only the Action writes `data/officials.json`.
 - **Build:** `python scripts/build_from_nflverse.py --season 2026 --src <download folder>`
   writes `data/data.json`, `data/epa.json` (via `scripts/epa_ratings.py`),
   `data/season.json` and the `data/weeks/<N>.json` that changed. `scripts/situational.py`
