@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-04 (10:50 AM ET) — daily refresh, Week 13
+- Commit "Week 13 daily refresh (2026-12-04)". Through Week 12, schedule Week 13 (14 games; byes BAL, IND, LV, NYJ; TNF final: KC 17 at LA 10). Published.
+- Strength ratings: PFR (fetched with Exa)
+- PFR standings already include Thursday night (KC 9-3, LA 7-5), so the build kept through-Week-12 records from games.csv for KC (8-3) and LA (7-4); PFR's SoS/SRS/OSRS/DSRS kept for all 32 (KC's and LA's include the TNF game). The other 30 teams' W-L-T matched games.csv.
+- Lines moved vs yesterday's publish (home spread / total; KC@LA is now its closing line): KC@LA spread -1.5 → 1.5 (favorite flipped to LA at close); CIN@CLE total 41.5 → 42.5; JAX@CHI total 45.5 → 44.5; LAC@TB 6.5/40.5 → 6.0/41.5; WAS@TEN total 44.5 → 43.5; BUF@NE -9.5/43.5 → -8.5/44.5; HOU@PIT total 38.5 → 37.5. Unchanged: DET@ATL, GB@NO, SF@NYG, MIA@DEN, PHI@ARI, CAR@MIN, DAL@SEA. Week 14 file lines also refreshed.
+- Referees: 1 of 14 Week 13 games assigned (KC@LA, Carl Cheffers); the 13 Sunday/Monday games are still blank on Friday (flagged). Fetch officials Action's latest run (2026-12-04 04:43 UTC) succeeded. Finished 2026 games with a referee: 179 of 180 (114 from ESPN); Week 5–12 week files picked up ESPN referees in this build.
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-01). All data checks, scripts/smoke.py and the headless interaction tests passed (matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 11 of 11 games", top-bar search, EPA Print all, week strip pages for Weeks 10 and 15).
+
 ## 2026-12-03 (10:50 AM ET) — daily refresh, Week 13
 - Commit "Week 13 daily refresh (2026-12-03)". Through Week 12, schedule Week 13 (14 games, none played yet; byes BAL, IND, LV, NYJ). Published.
 - Strength ratings from PFR standings (fetched with the Exa page reader; no WebFetch tool in this run). All 32 teams' W-L-T matched games.csv, so PFR's records and SoS/SRS/OSRS/DSRS were used as is.
