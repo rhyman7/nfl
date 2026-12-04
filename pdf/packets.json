@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 13 Matchup Report",
  "dataGeneratedAt": "2026-12-04T15:52:04.594504+00:00",
- "generatedAt": "2026-12-04T20:49:06Z",
+ "generatedAt": "2026-12-04T21:13:56Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,18 +19,18 @@
  ],
  "slate": {
   "best": [
+   15,
    16,
    17,
-   18,
-   19
+   18
   ],
   "td": [
-   20,
-   21
+   19,
+   20
   ],
   "floors": [
-   22,
-   23
+   21,
+   22
   ]
  },
  "games": [
@@ -229,7 +229,7 @@
    "file": "NFL_Week13_BUF-NE_packet",
    "pages": {
     "report": [
-     12
+     11
     ],
     "matchup": [
      20,
@@ -250,7 +250,7 @@
    "file": "NFL_Week13_CAR-MIN_packet",
    "pages": {
     "report": [
-     13
+     12
     ],
     "matchup": [
      22,
@@ -271,7 +271,7 @@
    "file": "NFL_Week13_HOU-PIT_packet",
    "pages": {
     "report": [
-     14
+     13
     ],
     "matchup": [
      24,
@@ -292,7 +292,7 @@
    "file": "NFL_Week13_DAL-SEA_packet",
    "pages": {
     "report": [
-     15
+     14
     ],
     "matchup": [
      26,
