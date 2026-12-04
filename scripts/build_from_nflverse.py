@@ -379,8 +379,25 @@ def main():
     src, season = Path(args.src), args.season
 
     all_games = pd.read_csv(src / "games.csv")
-    games = all_games[(all_games.season == season) & (all_games.game_type == "REG")].copy()
     notes = []
+    # nflverse stopped filling `referee` after Week 5 of 2026; fill blanks from ESPN's officials
+    # (data/officials.json, written by the Fetch officials Action). nflverse wins where it has a name.
+    ref_from_espn = 0
+    ofile = Path(args.out).parent / "officials.json"
+    if ofile.exists():
+        off = json.loads(ofile.read_text())
+        # use nflverse's spelling of a referee's name when ESPN writes it differently (periods, "Jr.")
+        def key(n):
+            return " ".join(w for w in str(n).lower().replace(".", "").replace(",", "").split() if w not in ("jr", "sr", "ii", "iii"))
+        spelled = {key(n): n for n in all_games.referee.dropna().unique()}
+        espn_ref = {k: spelled.get(key(v["referee"]), v["referee"])
+                    for k, v in off.get("games", {}).items() if v.get("referee")}
+        blank = all_games.referee.isna() & all_games.game_id.isin(espn_ref.keys())
+        all_games.loc[blank, "referee"] = all_games.loc[blank, "game_id"].map(espn_ref)
+        ref_from_espn = int(blank.sum())
+    else:
+        notes.append(f"no {ofile.name}; referees come from nflverse only")
+    games = all_games[(all_games.season == season) & (all_games.game_type == "REG")].copy()
     done = games.dropna(subset=["home_score", "away_score"])
     if done.empty:
         sys.exit("No completed regular-season games for this season yet.")
@@ -662,6 +679,7 @@ def main():
     # ---- standings / ratings from PFR (optional) ----
     ratings = {}
     sfile = src / "standings.json"
+    ratings_source = "pfr" if sfile.exists() else "computed"
     if sfile.exists():
         for row in json.loads(sfile.read_text()):
             ratings[row["Tm"]] = row
@@ -764,6 +782,27 @@ def main():
             notes.append(f"{g['id']}: no ESPN id in games.csv; live scores will match it by team")
     byes = sorted(n for n in teams_out if n not in playing)
 
+    # Where the strength ratings and referees came from, for the status page and the run log
+    fin = games[games.home_score.notna()]
+    wk = [g for g in schedule_games if g["start"] and g["start"] <= datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")]
+    sources = {
+        "ratings": ratings_source,                     # "pfr" = PFR's standings page; "computed" = scripts/srs.py
+        "ratingsThroughWeek": through_week,
+        "referees": {
+            "finishedGames": int(len(fin)),
+            "finishedWithReferee": int(fin.referee.notna().sum()),
+            "fromEspn": ref_from_espn,                 # blanks filled from data/officials.json (all seasons)
+            "weekGames": len(schedule_games),
+            "weekAssigned": sum(1 for g in schedule_games if g["referee"]),
+            "weekStarted": len(wk),
+            "weekStartedAssigned": sum(1 for g in wk if g["referee"]),
+        },
+    }
+    miss = sources["referees"]["finishedGames"] - sources["referees"]["finishedWithReferee"]
+    notes.append(f"referees: {ref_from_espn} filled from ESPN (data/officials.json); "
+                 f"{miss} of {len(fin)} finished {season} games still have none; "
+                 f"{sources['referees']['weekAssigned']} of {len(schedule_games)} Week {sched_week} games assigned")
+
     data = {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "season": season,
@@ -775,6 +814,7 @@ def main():
         "injuryWeek": injury_week,
         "referees": referees,
         "refereeSeasons": f"{season - 3}–{season}",
+        "sources": sources,
         "leagueAverage": {"rushTdG": r1(o.rushTdG.mean()), "passTdG": r1(o.passTdG.mean()), "ppg": r1(o.ppg.mean())},
         "gaugeRanges": {"offRushYdsG": gauge_range(o.rushYdsG), "offPassYdsG": gauge_range(o.passYdsG),
                         "defRushYdsG": gauge_range(d.rushYdsG), "defPassYdsG": gauge_range(d.passYdsG)},

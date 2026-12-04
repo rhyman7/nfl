@@ -159,7 +159,8 @@ Yds / G: passing yards before sacks divided by completions for the offense, and 
 for what the defense has allowed (`passYdsComp` on each team's `offense` and `defense`).
 For a defense, lower is better.
 
-**Referee.** When nflverse has the week's referee assignment, the matchup header and
+**Referee.** When the week's referee assignment is known (from nflverse, or from ESPN through
+the **Fetch officials** Action's `data/officials.json` where nflverse is blank), the matchup header and
 Weekly Edges show the referee with his over/under record and points per game. These
 are the only multi-season numbers on the site (`refereeSeasons`, e.g. 2023–2026),
 because one season gives a crew just a few games.

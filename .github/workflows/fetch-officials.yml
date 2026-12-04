@@ -1,0 +1,47 @@
+name: Fetch officials
+
+# nflverse's games.csv stopped listing referees after Week 5 of 2026, so this pulls each game's
+# referee from ESPN (scripts/fetch_espn_officials.py) into data/officials.json for every game
+# nflverse leaves blank: finished games, and games in the next 8 days once ESPN has the crew.
+# The daily data update fills blank referees from that file. Twice a day in season (before the
+# 10:50 AM ET update and in the evening, when Thursday-to-Monday crews tend to appear);
+# commits only when a referee was added. Run it by hand from the Actions tab for an immediate refresh.
+on:
+  schedule:
+    - cron: "23 13,23 * 9-12,1 *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-officials
+  cancel-in-progress: false
+
+jobs:
+  officials:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch officials
+        run: python scripts/fetch_espn_officials.py
+
+      - name: Commit officials
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/officials.json
+          if git diff --staged --quiet; then exit 0; fi
+          git commit -m "Update referees (ESPN)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
