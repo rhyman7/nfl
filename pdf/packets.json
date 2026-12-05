@@ -3,8 +3,8 @@
  "week": 13,
  "league": "nfl",
  "title": "NFL Week 13 Matchup Report",
- "dataGeneratedAt": "2026-12-04T15:52:04.594504+00:00",
- "generatedAt": "2026-12-05T11:55:11Z",
+ "dataGeneratedAt": "2026-12-05T15:51:56.086642+00:00",
+ "generatedAt": "2026-12-05T15:54:53Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,18 +19,18 @@
  ],
  "slate": {
   "best": [
+   15,
    16,
    17,
-   18,
-   19
+   18
   ],
   "td": [
-   20,
-   21
+   19,
+   20
   ],
   "floors": [
-   22,
-   23
+   21,
+   22
   ]
  },
  "games": [
@@ -292,7 +292,7 @@
    "file": "NFL_Week13_DAL-SEA_packet",
    "pages": {
     "report": [
-     15
+     14
     ],
     "matchup": [
      26,
