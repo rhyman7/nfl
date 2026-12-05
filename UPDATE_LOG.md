@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-05 (10:50 AM ET) — daily refresh, Week 13
+- Commit "Week 13 daily refresh (2026-12-05)". Through Week 12, schedule Week 13 (14 games; byes BAL, IND, LV, NYJ; TNF final: KC 17 at LA 10). Published.
+- Strength ratings: PFR (fetched with Exa)
+- PFR standings include Thursday night (KC 9-3, LA 7-5), so the build kept through-Week-12 records from games.csv for KC (8-3) and LA (7-4); PFR's SoS/SRS/OSRS/DSRS kept for all 32. The other 30 teams' W-L-T matched games.csv.
+- Lines moved vs yesterday's publish (home spread / total): CIN@CLE total 42.5 → 40.5; DET@ATL -4.5/54.5 → -6.5/53.5; JAX@CHI total 44.5 → 43.5; PHI@ARI -4.5/38.5 → -3.5/37.5; HOU@PIT -2.5/37.5 → -1.5/36.5. Unchanged: KC@LA (final), GB@NO, LAC@TB, SF@NYG, WAS@TEN, MIA@DEN, BUF@NE, CAR@MIN, DAL@SEA. Week 14 file lines also refreshed.
+- Referees: 1 of 14 Week 13 games assigned (KC@LA, Carl Cheffers); the 13 Sunday/Monday games are still blank on Saturday (flagged). Fetch officials Action's latest run (2026-12-05 04:30 UTC) succeeded. Finished 2026 games with a referee: 179 of 180 (114 from ESPN).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-01). All data checks, scripts/smoke.py and the headless interaction tests passed (matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 11 of 11 games", top-bar search, EPA Print all, week strip pages for Weeks 10 and 15).
+
 ## 2026-12-04 (10:50 AM ET) — daily refresh, Week 13
 - Commit "Week 13 daily refresh (2026-12-04)". Through Week 12, schedule Week 13 (14 games; byes BAL, IND, LV, NYJ; TNF final: KC 17 at LA 10). Published.
 - Strength ratings: PFR (fetched with Exa)
