@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-06 (10:50 AM ET) — daily refresh, Week 13
+- Commit "Week 13 daily refresh (2026-12-06)". Through Week 12, schedule Week 13 (14 games; byes BAL, IND, LV, NYJ; TNF final: KC 17 at LA 10). Published.
+- Strength ratings: PFR (fetched with Exa)
+- PFR standings include Thursday night (KC 9-3, LA 7-5), so the build kept through-Week-12 records from games.csv for KC (8-3) and LA (7-4); PFR's SoS/SRS/OSRS/DSRS kept for all 32. The other 30 teams' W-L-T matched games.csv.
+- Lines moved vs yesterday's publish (home spread / total): CIN@CLE total 40.5 → 39.5; DET@ATL total 53.5 → 54.5; GB@NO -5.5/43.5 → -6.0/44.5; JAX@CHI total 43.5 → 42.5; SF@NYG -6.5/46.5 → -7.0/47.5; WAS@TEN total 43.5 → 41.5; MIA@DEN 16.5/36.5 → 17.5/37.5; PHI@ARI total 37.5 → 38.5; HOU@PIT spread -1.5 → -2.5; DAL@SEA spread 6.5 → 7.0. Unchanged: KC@LA (final), LAC@TB, BUF@NE, CAR@MIN. Week 14 file lines also refreshed.
+- Referees: 1 of 14 Week 13 games assigned (KC@LA, Carl Cheffers); the 13 Sunday/Monday games are still blank on game day (flagged). Fetch officials Action's latest run (2026-12-06 04:03 UTC) succeeded, but data/officials.json hasn't changed since 2026-12-04, so ESPN isn't listing this week's crews yet. Finished 2026 games with a referee: 179 of 180 (114 from ESPN).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-01). All data checks, scripts/smoke.py and the headless interaction tests passed (matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 12 of 12 games", top-bar search, EPA Print all, week strip pages for Weeks 10 and 15).
+
 ## 2026-12-05 (10:50 AM ET) — daily refresh, Week 13
 - Commit "Week 13 daily refresh (2026-12-05)". Through Week 12, schedule Week 13 (14 games; byes BAL, IND, LV, NYJ; TNF final: KC 17 at LA 10). Published.
 - Strength ratings: PFR (fetched with Exa)
