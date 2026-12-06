@@ -18,6 +18,12 @@ Hand overrides: data/injury_overrides.json clears a tag ESPN hasn't caught up on
 listed Out who is confirmed to play). Each row {team, name, until, source} drops that player's
 ESPN entry through `until` (an ET date, inclusive); after that the row does nothing, so it lapses
 by itself. Delete stale rows when you see them.
+
+Game-day results (Dec 6, 2026): the same file's `gameday` list holds rows {team, name, status, until,
+source} written by the "NFL late availability" Claude tasks once a game's official inactives are out.
+They apply only to a player ESPN lists Questionable or Doubtful: status "Active" drops his tag (he is
+playing), status "Inactive" turns it into Out with "inactive" added to the note. An Out, IR or other
+tag is never changed by this list. Rows lapse after `until` (the game's ET date) like `clear` rows.
 """
 import argparse
 import json
@@ -48,14 +54,42 @@ SHOWN = {"out", "doubtful", "questionable", "injured reserve", "physically unabl
          "suspension", "suspended"}
 
 
-def load_overrides(path):
+def _today_et():
+    return (datetime.now(timezone.utc) - timedelta(hours=5)).date()   # ET (EST; close enough)
+
+
+def load_overrides(path, today=None):
     """(team abbreviation, lower-case name) pairs to clear today, from data/injury_overrides.json."""
     if not path.exists():
         return set()
-    today = (datetime.now(timezone.utc) - timedelta(hours=5)).date()   # ET (EST; close enough)
+    today = today or _today_et()
     rows = json.loads(path.read_text()).get("clear", [])
     return {(r["team"].upper(), r["name"].strip().lower()) for r in rows
             if date.fromisoformat(r["until"]) >= today}
+
+
+def load_gameday(path, today=None):
+    """{(team abbreviation, lower-case name): "active" | "inactive"} still in force today, from the
+    `gameday` list of data/injury_overrides.json."""
+    if not path.exists():
+        return {}
+    today = today or _today_et()
+    out = {}
+    for r in json.loads(path.read_text()).get("gameday", []):
+        st = str(r.get("status", "")).strip().lower()
+        if st in ("active", "inactive") and date.fromisoformat(r["until"]) >= today:
+            out[(r["team"].upper(), r["name"].strip().lower())] = st
+    return out
+
+
+def apply_gameday(status, note, result):
+    """The tag (status, note) to show for a player ESPN lists as `status`, given his game-day result
+    (None, "active" or "inactive"). Returns None to drop the tag. Only Questionable / Doubtful change."""
+    if result is None or status.strip().lower() not in ("questionable", "doubtful"):
+        return status, note
+    if result == "active":
+        return None
+    return "Out", (f"{note} - inactive" if note else "Inactive")
 
 
 def get(url, tries=4):
@@ -107,6 +141,7 @@ def main():
     names = dict(zip(keep, pool.map(lambda k: get(k[1]).get("displayName", ""), keep)))
 
     cleared = load_overrides(ROOT / "data" / "injury_overrides.json")
+    gameday = load_gameday(ROOT / "data" / "injury_overrides.json")
     groups = []
     for tid, (abbr, name) in TEAMS.items():
         rows = []
@@ -118,9 +153,17 @@ def main():
                 continue
             status = str(it.get("status") or (it.get("type") or {}).get("description") or "").strip()
             det = it.get("details") or {}
+            note = det.get("type") if isinstance(det.get("type"), str) else None
+            shown = apply_gameday(status, note, gameday.get((abbr, names[(t, aref)].strip().lower())))
+            if shown is None:
+                print(f"Game day: {names[(t, aref)]} ({abbr}) active; {status} tag dropped")
+                continue
+            if shown[0] != status:
+                print(f"Game day: {names[(t, aref)]} ({abbr}) inactive; {status} -> {shown[0]}")
+            status, note = shown
             rows.append({"status": status, "date": it.get("date"),
                          "athlete": {"displayName": names[(t, aref)]},
-                         "details": {"type": det.get("type", "")} if isinstance(det.get("type"), str) else {}})
+                         "details": {"type": note} if note is not None else {}})
         rows.sort(key=lambda r: r["athlete"]["displayName"])
         groups.append({"displayName": name, "abbreviation": abbr, "injuries": rows})
 

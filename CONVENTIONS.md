@@ -552,6 +552,15 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   player listed Out who is confirmed to play), add `{team, name, until, source}` to `clear`: the fetch
   drops that player's tag through `until` (ET date, inclusive), then the row lapses by itself. `team`
   is ESPN's abbreviation and `name` ESPN's spelling. Edits go through a PR; delete stale rows.
+  **Game-day results: the `gameday` list in the same file** (Dec 6, 2026). ESPN keeps a player's
+  Questionable / Doubtful tag through the game even when he plays, so once a game's official inactives
+  are out, the fb-value-board "NFL late availability" Claude tasks
+  (`scripts/tasks/nfl_late_availability.md` there) write `{team, name, status, until, source}` rows:
+  `status` "Active" drops the tag, "Inactive" turns it into O with "inactive" in the hover note.
+  Only Q and D tags change; O, IR and the rest never do. `until` is the game's ET date, so rows
+  lapse the next day. The task merges its own PR here and then starts Fetch injuries by hand (the
+  3-hourly schedule only fires 1-2 times a day). CFB needs no equivalent: its tags come from the
+  conferences' Game Day availability reports.
 - **The data update is manual and done together**, not fully automated: a scheduled task
   runs daily at 10:50 AM ET (new-week update after the week's last game, otherwise a refresh
   of referees and lines). The README's "Weekly update (current)" section has the steps.
