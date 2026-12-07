@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 13 Matchup Report",
  "dataGeneratedAt": "2026-12-06T15:51:44.819557+00:00",
- "generatedAt": "2026-12-06T20:57:27Z",
+ "generatedAt": "2026-12-07T02:33:26Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -48,12 +48,11 @@
     ],
     "epa": [
      1
-    ],
-    "value": [
-     0
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_DET_ATL",
@@ -69,12 +68,11 @@
     ],
     "epa": [
      2
-    ],
-    "value": [
-     1
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_GB_NO",
@@ -90,12 +88,11 @@
     ],
     "epa": [
      3
-    ],
-    "value": [
-     2
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_JAX_CHI",
@@ -111,12 +108,11 @@
     ],
     "epa": [
      4
-    ],
-    "value": [
-     3
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_LAC_TB",
@@ -132,12 +128,11 @@
     ],
     "epa": [
      5
-    ],
-    "value": [
-     4
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_SF_NYG",
@@ -153,12 +148,11 @@
     ],
     "epa": [
      6
-    ],
-    "value": [
-     5
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_WAS_TEN",
@@ -174,12 +168,11 @@
     ],
     "epa": [
      7
-    ],
-    "value": [
-     6
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_MIA_DEN",
@@ -195,12 +188,11 @@
     ],
     "epa": [
      8
-    ],
-    "value": [
-     7
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_PHI_ARI",
@@ -216,12 +208,11 @@
     ],
     "epa": [
      9
-    ],
-    "value": [
-     8
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_BUF_NE",
@@ -237,12 +228,11 @@
     ],
     "epa": [
      10
-    ],
-    "value": [
-     9
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_CAR_MIN",
@@ -258,12 +248,11 @@
     ],
     "epa": [
      11
-    ],
-    "value": [
-     10
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_13_HOU_PIT",
@@ -281,7 +270,7 @@
      12
     ],
     "value": [
-     11
+     0
     ]
    },
    "missing": []
@@ -302,7 +291,7 @@
      13
     ],
     "value": [
-     12
+     1
     ]
    },
    "missing": []
