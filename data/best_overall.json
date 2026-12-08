@@ -4728,7 +4728,10 @@
         -650
        ]
       ]
-     }
+     },
+     "y": 63,
+     "ly": 26,
+     "res": "miss"
     },
     "ATL": {
      "rk": 5,
@@ -4778,7 +4781,10 @@
         -440
        ]
       ]
-     }
+     },
+     "y": 44,
+     "ly": 44,
+     "res": "beat"
     },
     "LAC": {
      "rk": 8,
@@ -4828,7 +4834,10 @@
         -580
        ]
       ]
-     }
+     },
+     "y": 49,
+     "ly": 49,
+     "res": "miss"
     },
     "TB": {
      "rk": 9,
@@ -4878,7 +4887,10 @@
         -341
        ]
       ]
-     }
+     },
+     "y": 34,
+     "ly": 34,
+     "res": "beat"
     },
     "DEN": {
      "rk": 9,
@@ -4928,7 +4940,10 @@
         -300
        ]
       ]
-     }
+     },
+     "y": 44,
+     "ly": 44,
+     "res": "beat"
     },
     "PHI": {
      "rk": 7,
@@ -4978,7 +4993,10 @@
         -440
        ]
       ]
-     }
+     },
+     "y": 21,
+     "ly": 21,
+     "res": "miss"
     },
     "ARI": {
      "rk": 1,
@@ -5028,7 +5046,10 @@
         -490
        ]
       ]
-     }
+     },
+     "y": 64,
+     "ly": 64,
+     "res": "beat"
     },
     "MIN": {
      "rk": 4,
@@ -5078,7 +5099,10 @@
         -321
        ]
       ]
-     }
+     },
+     "y": 219,
+     "ly": 219,
+     "res": "beat"
     },
     "SEA": {
      "rk": 1,
@@ -5128,7 +5152,10 @@
         -580
        ]
       ]
-     }
+     },
+     "y": 34,
+     "ly": 34,
+     "res": "beat"
     },
     "SF": {
      "rk": 2,
@@ -5178,7 +5205,10 @@
         -481
        ]
       ]
-     }
+     },
+     "y": 138,
+     "ly": 95,
+     "res": "beat"
     },
     "JAX": {
      "rk": 12,
@@ -5228,7 +5258,10 @@
         -450
        ]
       ]
-     }
+     },
+     "y": 83,
+     "ly": 83,
+     "res": "beat"
     },
     "MIA": {
      "rk": 11,
@@ -5278,7 +5311,134 @@
         -670
        ]
       ]
-     }
+     },
+     "y": 36,
+     "ly": 32,
+     "res": "miss"
+    }
+   }
+  },
+  "14": {
+   "picks": {
+    "MIN": {
+     "rk": 3,
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "opp": "NE",
+     "log": "MIN|00-0036322",
+     "kind": "rec",
+     "avg": 76.9,
+     "proj": 84.8,
+     "v": "board",
+     "at": "2026-12-08T15:57Z"
+    },
+    "ATL": {
+     "rk": 2,
+     "name": "Kyle Pitts",
+     "pos": "TE",
+     "opp": "CLE",
+     "log": "ATL|00-0036970",
+     "kind": "rec",
+     "avg": 27.8,
+     "proj": 34.2,
+     "v": "board",
+     "at": "2026-12-08T15:57Z"
+    },
+    "CLE": {
+     "rk": 1,
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "opp": "ATL",
+     "log": "CLE|00-0040784",
+     "kind": "scrim",
+     "avg": 67.5,
+     "proj": 81.0,
+     "v": "board",
+     "at": "2026-12-08T15:57Z"
+    },
+    "PHI": {
+     "rk": 6,
+     "name": "Makai Lemon",
+     "pos": "WR",
+     "opp": "IND",
+     "log": "PHI|00-0040867",
+     "kind": "rec",
+     "avg": 32.2,
+     "proj": 47.2,
+     "v": "board",
+     "at": "2026-12-08T15:57Z"
+    },
+    "KC": {
+     "rk": 10,
+     "name": "Xavier Worthy",
+     "pos": "WR",
+     "opp": "CIN",
+     "log": "KC|00-0039894",
+     "kind": "rec",
+     "avg": 30.9,
+     "proj": 34.0,
+     "v": "board",
+     "at": "2026-12-08T15:57Z"
+    },
+    "TB": {
+     "rk": 8,
+     "name": "Chris Godwin Jr.",
+     "pos": "WR",
+     "opp": "BAL",
+     "log": "TB|00-0033921",
+     "kind": "rec",
+     "avg": 28.8,
+     "proj": 33.9,
+     "v": "board",
+     "at": "2026-12-08T15:57Z"
+    },
+    "TEN": {
+     "rk": 7,
+     "name": "Gunnar Helm",
+     "pos": "TE",
+     "opp": "DET",
+     "log": "TEN|00-0040584",
+     "kind": "rec",
+     "avg": 20.2,
+     "proj": 23.6,
+     "v": "board",
+     "at": "2026-12-08T15:57Z"
+    },
+    "LAC": {
+     "rk": 5,
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "opp": "LV",
+     "log": "LAC|00-0040666",
+     "kind": "scrim",
+     "avg": 66.5,
+     "proj": 75.9,
+     "v": "board",
+     "at": "2026-12-08T15:57Z"
+    },
+    "SEA": {
+     "rk": 4,
+     "name": "AJ Barner",
+     "pos": "TE",
+     "opp": "NYG",
+     "log": "SEA|00-0039793",
+     "kind": "rec",
+     "avg": 23.2,
+     "proj": 28.9,
+     "v": "board",
+     "at": "2026-12-08T15:57Z"
+    },
+    "PIT": {
+     "rk": 9,
+     "name": "DK Metcalf",
+     "pos": "WR",
+     "opp": "JAX",
+     "log": "PIT|00-0035640",
+     "kind": "rec",
+     "avg": 44.1,
+     "proj": 47.2,
+     "v": "board",
+     "at": "2026-12-08T15:57Z"
     }
    }
   }
