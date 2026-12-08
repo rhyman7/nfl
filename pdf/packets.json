@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 13 Matchup Report",
  "dataGeneratedAt": "2026-12-07T15:52:14.373203+00:00",
- "generatedAt": "2026-12-07T15:56:10Z",
+ "generatedAt": "2026-12-08T02:37:12Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -50,7 +50,7 @@
      13
     ],
     "value": [
-     1
+     0
     ]
    },
    "missing": []
