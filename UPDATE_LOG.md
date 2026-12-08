@@ -4,6 +4,16 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-08 (10:50 AM ET) — new-week update, Week 14
+- Commit "Week 14 data update (through Week 13, 2026)". Through Week 13 (MNF final: DAL 10 at SEA 36), schedule Week 14 (15 games; byes ARI, DAL). Published.
+- Strength ratings: PFR (fetched with Exa)
+- PFR standings didn't yet include Monday night (DAL 5-7, SEA 6-5), so the build used games.csv records for DAL (5-8) and SEA (7-5); PFR's SoS/SRS/OSRS/DSRS kept for all 32. The other 30 teams' W-L-T matched games.csv.
+- PFR passing check (Exa): Burrow 3542/12 G, Prescott 3533/13, Mahomes 3198/12, Goff 3287/12, Purdy 2932/11, Lock 837/4 all match nflverse exactly.
+- Referees: 0 of 15 Week 14 games assigned (normal on Tuesday). Finished 2026 games with a referee: 179 of 193 (114 from ESPN); Week 13's 13 Sunday/Monday games still have none.
+- Weekly Edges prop tables were empty in the headless test: the live value board feed (fb-value-board docs/feed/nfl.json) still says Week 13, though the board repo's main already has a Week 14 feed. They fill once the board's Pages deploy catches up; nothing in this repo to fix. scripts/smoke.py flagged only that; every other page passed.
+- lineOpen set today (2026-12-08), home spread / total: MIN@NE -5.5/39.5; ATL@CLE 4.5/36.5; CHI@MIA -16.5/43.5; DEN@NYJ -3.0/42.5; HOU@WAS -2.5/44.5; IND@PHI 3.0/41.5; KC@CIN -3.0/47.5; NO@CAR 5.5/45.5; TB@BAL 2.5/43.5; TEN@DET 8.5/54.5; LAC@LV 3.5/43.5; LA@SF 5.5/46.5; NYG@SEA 7.0/40.5; BUF@GB -2.5/49.5; PIT@JAX 6.5/40.5.
+- All data checks and the headless interaction tests passed (15 game rows, matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 7 of 8 games", top-bar search, EPA Print all and 15-game picker, week strip pages for Weeks 12 and 16).
+
 ## 2026-12-07 (10:50 AM ET) — daily refresh, Week 13
 - Commit "Week 13 daily refresh (2026-12-07)". Through Week 12, schedule Week 13 (14 games; byes BAL, IND, LV, NYJ; 13 final after Sunday: KC 17-10 at LA, DET 20-12 at ATL, JAX 9-27 at CHI, CIN 10-27 at CLE, GB 33-20 at NO, SF 33-23 at NYG, LAC 12-20 at TB, WAS 20-27 at TEN, PHI 38-39 at ARI, MIA 10-41 at DEN, CAR 17-30 at MIN, BUF 24-26 at NE, HOU 10-13 at PIT; DAL@SEA Monday night still to play). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa fetched the page, but its standings already include Sunday's Week 13 games, so 26 of 32 teams' W-L-T were ahead of the through-Week-12 data; not used, standings.json left out). SoS/SRS/OSRS/DSRS computed from final scores through Week 12 (scripts/srs.py); records from games.csv. WebFetch wasn't in this run's tool list.
