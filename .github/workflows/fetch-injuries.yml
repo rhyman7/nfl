@@ -4,9 +4,23 @@ name: Fetch injuries
 # data/injuries.json, which the pages read for the O / D / Q / IR tags next to player names.
 # Every 3 hours; commits only when a designation changed. Run it by hand from the Actions tab
 # for an immediate refresh.
+# Game-day runs (Dec 9, 2026): ESPN clears a Questionable / Doubtful tag once a team's inactives
+# post (about 90 minutes before kickoff), so these extra runs land just after the inactives for
+# each kickoff window: Sunday about 11:40 am, 2:55 pm and 6:55 pm ET, Monday and Thursday about
+# 6:55 pm ET. GitHub cron is UTC and has no daylight saving, so there is one set for Eastern
+# Daylight Time (Sep-Nov, UTC-4) and one for Eastern Standard Time (Nov-Feb, UTC-5); in November
+# both fire, an hour apart. GitHub can start scheduled runs late.
 on:
   schedule:
     - cron: "17 */3 * 8-12,1-2 *"
+    # EDT (Sep-Nov): Sunday 15:40, 18:55, 22:55 UTC; Monday and Thursday 22:55 UTC
+    - cron: "40 15 * 9-11 0"
+    - cron: "55 18,22 * 9-11 0"
+    - cron: "55 22 * 9-11 1,4"
+    # EST (Nov-Feb): Sunday 16:40, 19:55, 23:55 UTC; Monday and Thursday 23:55 UTC
+    - cron: "40 16 * 11,12,1,2 0"
+    - cron: "55 19,23 * 11,12,1,2 0"
+    - cron: "55 23 * 11,12,1,2 1,4"
   workflow_dispatch: {}
 
 permissions:
