@@ -117,7 +117,7 @@ Each player row carries `pos` for this.
 
 **Injury tags.** Player names carry a tag from ESPN's injury report: O, D, Q, IR (injured
 reserve), PUP or SUSP; hover it for the injury. The **Fetch injuries** Action
-(`.github/workflows/fetch-injuries.yml`, every 3 hours in season, or by hand) runs
+(`.github/workflows/fetch-injuries.yml`, every 3 hours in season plus game-day runs just after inactives post, or by hand) runs
 `scripts/fetch_espn_injuries.py`, which reads ESPN's per-team injury lists (core API), keeps
 each player's latest entry and writes `data/injuries.json` in the same shape as ESPN's
 league feed. The pages read that file; if it is missing or more than 2 days old they try
