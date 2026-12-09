@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-09 (10:50 AM ET) — daily refresh, Week 14
+- Commit "Week 14 daily refresh (2026-12-09)". Through Week 13, schedule Week 14 (15 games; byes ARI, DAL; first game MIN@NE Thursday). Published.
+- Strength ratings: PFR (fetched with Exa)
+- PFR standings still don't include Monday night (DAL 5-7, SEA 6-5), so the build used games.csv records for DAL (5-8) and SEA (7-5); PFR's SoS/SRS/OSRS/DSRS kept for all 32. The other 30 teams' W-L-T matched games.csv.
+- Lines moved vs yesterday's publish (home spread / total): MIN@NE spread -5.5 → -4.5; ATL@CLE spread 4.5 → 3.5; CHI@MIA total 43.5 → 42.5; HOU@WAS spread -2.5 → -3.0; IND@PHI spread 3.0 → 2.5; KC@CIN -3.0/47.5 → -2.5/46.5; TEN@DET spread 8.5 → 7.5; LAC@LV spread 3.5 → 3.0; PIT@JAX total 40.5 → 39.5. Unchanged: TB@BAL, NO@CAR, DEN@NYJ, NYG@SEA, LA@SF, BUF@GB. Week 15 file lines also refreshed.
+- Referees: 0 of 15 Week 14 games assigned (normal on Wednesday). Finished 2026 games with a referee: 179 of 193 (114 from ESPN); Week 13's 13 Sunday/Monday games still have none.
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-08). All data checks, scripts/smoke.py and the headless interaction tests passed (15 game rows, matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 12 of 12 games", top-bar search, EPA Print all and 15-game picker, week strip pages for Weeks 12 and 16).
+
 ## 2026-12-08 (10:50 AM ET) — new-week update, Week 14
 - Commit "Week 14 data update (through Week 13, 2026)". Through Week 13 (MNF final: DAL 10 at SEA 36), schedule Week 14 (15 games; byes ARI, DAL). Published.
 - Strength ratings: PFR (fetched with Exa)
