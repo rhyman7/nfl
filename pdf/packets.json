@@ -3,8 +3,8 @@
  "week": 14,
  "league": "nfl",
  "title": "NFL Week 14 Matchup Report",
- "dataGeneratedAt": "2026-12-10T15:51:45.166176+00:00",
- "generatedAt": "2026-12-11T12:24:20Z",
+ "dataGeneratedAt": "2026-12-11T15:51:54.859575+00:00",
+ "generatedAt": "2026-12-11T16:09:50Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,52 +19,32 @@
  ],
  "slate": {
   "best": [
+   16,
    17,
    18,
-   19,
-   20
+   19
   ],
   "td": [
-   21,
-   22
+   20,
+   21
   ],
   "floors": [
-   23,
-   24
+   22,
+   23
   ],
   "bye": [
-   25,
-   26
+   24,
+   25
   ]
  },
  "games": [
-  {
-   "id": "2026_14_MIN_NE",
-   "label": "MIN @ NE",
-   "file": "NFL_Week14_MIN-NE_packet",
-   "pages": {
-    "report": [
-     2
-    ],
-    "matchup": [
-     0,
-     1
-    ],
-    "epa": [
-     0
-    ]
-   },
-   "missing": [
-    "Value board"
-   ]
-  },
   {
    "id": "2026_14_ATL_CLE",
    "label": "ATL @ CLE",
    "file": "NFL_Week14_ATL-CLE_packet",
    "pages": {
     "report": [
-     3
+     2
     ],
     "matchup": [
      2,
@@ -85,7 +65,7 @@
    "file": "NFL_Week14_CHI-MIA_packet",
    "pages": {
     "report": [
-     4
+     3
     ],
     "matchup": [
      4,
@@ -106,7 +86,7 @@
    "file": "NFL_Week14_DEN-NYJ_packet",
    "pages": {
     "report": [
-     5
+     4
     ],
     "matchup": [
      6,
@@ -127,7 +107,7 @@
    "file": "NFL_Week14_HOU-WAS_packet",
    "pages": {
     "report": [
-     6
+     5
     ],
     "matchup": [
      8,
@@ -148,7 +128,7 @@
    "file": "NFL_Week14_IND-PHI_packet",
    "pages": {
     "report": [
-     7
+     6
     ],
     "matchup": [
      10,
@@ -169,7 +149,7 @@
    "file": "NFL_Week14_KC-CIN_packet",
    "pages": {
     "report": [
-     8
+     7
     ],
     "matchup": [
      12,
@@ -190,7 +170,7 @@
    "file": "NFL_Week14_NO-CAR_packet",
    "pages": {
     "report": [
-     9
+     8
     ],
     "matchup": [
      14,
@@ -211,7 +191,7 @@
    "file": "NFL_Week14_TB-BAL_packet",
    "pages": {
     "report": [
-     10
+     9
     ],
     "matchup": [
      16,
@@ -232,7 +212,7 @@
    "file": "NFL_Week14_TEN-DET_packet",
    "pages": {
     "report": [
-     11
+     10
     ],
     "matchup": [
      18,
@@ -253,7 +233,7 @@
    "file": "NFL_Week14_LAC-LV_packet",
    "pages": {
     "report": [
-     12
+     11
     ],
     "matchup": [
      20,
@@ -274,7 +254,7 @@
    "file": "NFL_Week14_LA-SF_packet",
    "pages": {
     "report": [
-     13
+     12
     ],
     "matchup": [
      22,
@@ -295,7 +275,7 @@
    "file": "NFL_Week14_NYG-SEA_packet",
    "pages": {
     "report": [
-     14
+     13
     ],
     "matchup": [
      24,
@@ -316,7 +296,7 @@
    "file": "NFL_Week14_BUF-GB_packet",
    "pages": {
     "report": [
-     15
+     14
     ],
     "matchup": [
      26,
@@ -337,7 +317,7 @@
    "file": "NFL_Week14_PIT-JAX_packet",
    "pages": {
     "report": [
-     16
+     15
     ],
     "matchup": [
      28,
