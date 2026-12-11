@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-11 (10:50 AM ET) — daily refresh, Week 14
+- Commit "Week 14 daily refresh (2026-12-11)". Through Week 13, schedule Week 14 (15 games; byes ARI, DAL; TNF final: MIN 10 at NE 9). Published.
+- Strength ratings: PFR (fetched with Exa)
+- PFR standings still don't include Monday night of Week 13 (DAL 5-7, SEA 6-5), so standings.json used games.csv records for DAL (5-8) and SEA (7-5); PFR's SoS/SRS/OSRS/DSRS kept for all 32. The other 30 teams' W-L-T matched games.csv.
+- Lines moved vs yesterday's publish (home spread / total; MIN@NE is now its closing line): IND@PHI spread 2.5 → 3.0; KC@CIN total 46.5 → 47.5; TEN@DET spread 9.5 → 10.0; LAC@LV spread 2.5 → 3.0; NYG@SEA 7.5/40.5 → 8.5/39.5; BUF@GB total 49.5 → 50.5. Unchanged: MIN@NE, ATL@CLE, CHI@MIA, DEN@NYJ, HOU@WAS, NO@CAR, TB@BAL, LA@SF, PIT@JAX. Week 15–18 file lines also refreshed.
+- Referees: 0 of 15 Week 14 games assigned on Friday, including the finished MIN@NE (flagged). Fetch officials Action's latest run (2026-12-11 06:41 UTC) succeeded, but data/officials.json hasn't changed since 2026-12-05. Finished 2026 games with a referee: 179 of 194 (114 from ESPN).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-08). All data checks, scripts/smoke.py (all pages ok) and the headless interaction tests passed (15 game rows, matchup EPA / Success rows, Betting trends, hover popup after opening the "Full team stats" fold, prop check "Over 20.5: 12 of 12 games", top-bar search, EPA Print all and 32-team table, Weekly Edges tables, week strip pages for Weeks 12 and 16).
+
 ## 2026-12-10 (10:50 AM ET) — daily refresh, Week 14
 - Commit "Week 14 daily refresh (2026-12-10)". Through Week 13, schedule Week 14 (15 games; byes ARI, DAL; MIN@NE Thursday night tonight). Published.
 - Strength ratings: PFR (fetched with Exa)
