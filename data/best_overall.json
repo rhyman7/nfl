@@ -5867,16 +5867,16 @@
      }
     },
     "JAX": {
-     "rk": 5,
+     "rk": 6,
      "name": "Jakobi Meyers",
      "pos": "WR",
      "opp": "PIT",
      "log": "JAX|00-0034960",
      "kind": "rec",
      "avg": 53.0,
-     "proj": 61.9,
+     "proj": 58.7,
      "v": "board",
-     "at": "2026-12-13T15:54Z",
+     "at": "2026-12-13T21:30Z",
      "lad": {
       "fd": [
        [
