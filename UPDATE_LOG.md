@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-13 (10:50 AM ET) — daily refresh, Week 14
+- Commit "Week 14 daily refresh (2026-12-13)". Through Week 13, schedule Week 14 (15 games; byes ARI, DAL; TNF final: MIN 10 at NE 9). Published. Run started by hand early Sunday (07:02 UTC); no run on 2026-12-12.
+- Strength ratings: PFR (fetched with Exa)
+- PFR standings still don't include Monday night of Week 13 (DAL 5-7, SEA 6-5), so standings.json used games.csv records for DAL (5-8) and SEA (7-5); PFR's SoS/SRS/OSRS/DSRS kept for all 32. The other teams' W-L-T matched games.csv (the build kept MIN 9-3 and NE 7-5 through Week 13).
+- Lines moved vs the 2026-12-11 publish (home spread / total): ATL@CLE total 35.5 → 36.5; CHI@MIA -15.5/40.5 → -16.5/39.5; DEN@NYJ total 42.5 → 43.5; HOU@WAS total 44.5 → 45.5; KC@CIN total 47.5 → 48.5; TEN@DET spread 10.0 → 9.5; NYG@SEA spread 8.5 → 9.5; PIT@JAX total 38.5 → 37.5. Unchanged: MIN@NE (final), IND@PHI, NO@CAR, TB@BAL, LAC@LV, LA@SF, BUF@GB. Week 15 file lines also refreshed.
+- Referees: 0 of 15 Week 14 games assigned on game day, including the finished MIN@NE (flagged). Fetch officials Action's latest run (2026-12-13 05:17 UTC) succeeded, but data/officials.json hasn't changed since 2026-12-06. Finished 2026 games with a referee: 179 of 194 (114 from ESPN).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-08). All data checks, scripts/smoke.py (all pages ok) and the headless interaction tests passed (15 game rows, matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 12 of 12 games", top-bar search, EPA Print all and 32-team table, Weekly Edges game board plus five prop tables (value board feed served from a local clone), week strip pages for Weeks 12 and 16).
+
 ## 2026-12-11 (10:50 AM ET) — daily refresh, Week 14
 - Commit "Week 14 daily refresh (2026-12-11)". Through Week 13, schedule Week 14 (15 games; byes ARI, DAL; TNF final: MIN 10 at NE 9). Published.
 - Strength ratings: PFR (fetched with Exa)
