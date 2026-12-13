@@ -5,6 +5,15 @@ entries first, and committed with the data it describes. Before Nov 5, 2026 this
 project doc; those entries were moved here unchanged.
 
 ## 2026-12-13 (10:50 AM ET) — daily refresh, Week 14
+- Commit "Week 14 daily refresh (2026-12-13)" (second refresh today, after the hand-started 07:02 UTC run). Through Week 13, schedule Week 14 (15 games; byes ARI, DAL; TNF final: MIN 10 at NE 9). Published.
+- Strength ratings: PFR (fetched with Exa)
+- PFR standings still don't include Monday night of Week 13 (DAL 5-7, SEA 6-5), so standings.json used games.csv records for DAL (5-8) and SEA (7-5); PFR's SoS/SRS/OSRS/DSRS kept for all 32. The other 30 teams' W-L-T matched games.csv.
+- Lines moved vs this morning's 07:02 UTC publish (home spread / total): ATL@CLE total 36.5 → 37.5; IND@PHI total 42.5 → 41.5; KC@CIN total 48.5 → 49.5; BUF@GB total 50.5 → 51.5. All other Week 14 lines unchanged. Stats unchanged.
+- Referees: 0 of 15 Week 14 games assigned on game day, including the finished MIN@NE (flagged). Fetch officials Action's latest run (2026-12-13 05:17 UTC) succeeded, but data/officials.json hasn't changed since 2026-12-06. Finished 2026 games with a referee: 179 of 194 (114 from ESPN).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-08). All data checks, scripts/smoke.py (all pages ok) and the headless interaction tests passed (15 game rows, matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 12 of 12 games", top-bar search, week strip pages for Weeks 12 and 16).
+
+## 2026-12-13 (10:50 AM ET) — daily refresh, Week 14
 - Commit "Week 14 daily refresh (2026-12-13)". Through Week 13, schedule Week 14 (15 games; byes ARI, DAL; TNF final: MIN 10 at NE 9). Published. Run started by hand early Sunday (07:02 UTC); no run on 2026-12-12.
 - Strength ratings: PFR (fetched with Exa)
 - PFR standings still don't include Monday night of Week 13 (DAL 5-7, SEA 6-5), so standings.json used games.csv records for DAL (5-8) and SEA (7-5); PFR's SoS/SRS/OSRS/DSRS kept for all 32. The other teams' W-L-T matched games.csv (the build kept MIN 9-3 and NE 7-5 through Week 13).
