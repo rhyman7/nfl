@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:51:44.114179+00:00",
+  "generatedAt": "2026-12-14T15:52:18.051499+00:00",
   "season": 2026,
   "throughWeek": 13,
   "schedule": {
@@ -44,9 +44,9 @@
         "gametime": "13:00",
         "away": "Atlanta Falcons",
         "home": "Cleveland Browns",
-        "awayScore": null,
-        "homeScore": null,
-        "spread": 3.0,
+        "awayScore": 13,
+        "homeScore": 27,
+        "spread": 3.5,
         "total": 37.5,
         "stadium": "Huntington Bank Field",
         "roof": "outdoors",
@@ -76,8 +76,8 @@
         "gametime": "13:00",
         "away": "Chicago Bears",
         "home": "Miami Dolphins",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 29,
+        "homeScore": 23,
         "spread": -16.5,
         "total": 39.5,
         "stadium": "Hard Rock Stadium",
@@ -108,8 +108,8 @@
         "gametime": "13:00",
         "away": "Denver Broncos",
         "home": "New York Jets",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 24,
+        "homeScore": 22,
         "spread": -3.0,
         "total": 43.5,
         "stadium": "MetLife Stadium",
@@ -140,10 +140,10 @@
         "gametime": "13:00",
         "away": "Houston Texans",
         "home": "Washington Commanders",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 19,
+        "homeScore": 22,
         "spread": -3.0,
-        "total": 45.5,
+        "total": 44.5,
         "stadium": "Northwest Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -172,8 +172,8 @@
         "gametime": "13:00",
         "away": "Indianapolis Colts",
         "home": "Philadelphia Eagles",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 27,
+        "homeScore": 0,
         "spread": 3.0,
         "total": 41.5,
         "stadium": "Lincoln Financial Field",
@@ -204,8 +204,8 @@
         "gametime": "13:00",
         "away": "Kansas City Chiefs",
         "home": "Cincinnati Bengals",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 20,
+        "homeScore": 30,
         "spread": -2.5,
         "total": 49.5,
         "stadium": "Paycor Stadium",
@@ -236,9 +236,9 @@
         "gametime": "13:00",
         "away": "New Orleans Saints",
         "home": "Carolina Panthers",
-        "awayScore": null,
-        "homeScore": null,
-        "spread": 5.5,
+        "awayScore": 35,
+        "homeScore": 52,
+        "spread": 6.0,
         "total": 45.5,
         "stadium": "Bank of America Stadium",
         "roof": "outdoors",
@@ -268,8 +268,8 @@
         "gametime": "13:00",
         "away": "Tampa Bay Buccaneers",
         "home": "Baltimore Ravens",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 33,
+        "homeScore": 32,
         "spread": 2.5,
         "total": 43.5,
         "stadium": "M&T Bank Stadium",
@@ -300,8 +300,8 @@
         "gametime": "13:00",
         "away": "Tennessee Titans",
         "home": "Detroit Lions",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 24,
+        "homeScore": 31,
         "spread": 9.5,
         "total": 53.5,
         "stadium": "Ford Field",
@@ -332,8 +332,8 @@
         "gametime": "16:05",
         "away": "Los Angeles Chargers",
         "home": "Las Vegas Raiders",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 41,
+        "homeScore": 18,
         "spread": 3.0,
         "total": 43.5,
         "stadium": "Allegiant Stadium",
@@ -364,9 +364,9 @@
         "gametime": "16:25",
         "away": "Los Angeles Rams",
         "home": "San Francisco 49ers",
-        "awayScore": null,
-        "homeScore": null,
-        "spread": 5.5,
+        "awayScore": 12,
+        "homeScore": 27,
+        "spread": 4.5,
         "total": 46.5,
         "stadium": "Levi's Stadium",
         "roof": "outdoors",
@@ -396,8 +396,8 @@
         "gametime": "16:25",
         "away": "New York Giants",
         "home": "Seattle Seahawks",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 10,
+        "homeScore": 38,
         "spread": 9.5,
         "total": 39.5,
         "stadium": "Lumen Field",
@@ -428,8 +428,8 @@
         "gametime": "20:20",
         "away": "Buffalo Bills",
         "home": "Green Bay Packers",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 40,
+        "homeScore": 37,
         "spread": -2.5,
         "total": 51.5,
         "stadium": "Lambeau Field",
@@ -462,7 +462,7 @@
         "home": "Jacksonville Jaguars",
         "awayScore": null,
         "homeScore": null,
-        "spread": 6.5,
+        "spread": 6.0,
         "total": 37.5,
         "stadium": "EverBank Stadium",
         "roof": "outdoors",
@@ -110409,12 +110409,12 @@
     "ratings": "pfr",
     "ratingsThroughWeek": 13,
     "referees": {
-      "finishedGames": 194,
+      "finishedGames": 207,
       "finishedWithReferee": 179,
       "fromEspn": 114,
       "weekGames": 15,
       "weekAssigned": 0,
-      "weekStarted": 1,
+      "weekStarted": 14,
       "weekStartedAssigned": 0
     }
   },
@@ -110462,11 +110462,11 @@
     "splits": {
       "all": {
         "cur": {
-          "w": 18,
-          "l": 8,
+          "w": 19,
+          "l": 11,
           "t": 0,
-          "aw": 14,
-          "al": 12,
+          "aw": 16,
+          "al": 14,
           "ap": 0
         },
         "recent": {
@@ -110488,11 +110488,11 @@
       },
       "rested": {
         "cur": {
-          "w": 17,
-          "l": 7,
+          "w": 18,
+          "l": 10,
           "t": 0,
-          "aw": 13,
-          "al": 11,
+          "aw": 15,
+          "al": 13,
           "ap": 0
         },
         "recent": {
@@ -110541,10 +110541,10 @@
       "fav": {
         "cur": {
           "w": 15,
-          "l": 2,
+          "l": 4,
           "t": 0,
           "aw": 11,
-          "al": 6,
+          "al": 8,
           "ap": 0
         },
         "recent": {
@@ -110566,10 +110566,10 @@
       },
       "dog": {
         "cur": {
-          "w": 2,
-          "l": 5,
+          "w": 3,
+          "l": 6,
           "t": 0,
-          "aw": 2,
+          "aw": 4,
           "al": 5,
           "ap": 0
         },
@@ -110593,10 +110593,10 @@
       "home": {
         "cur": {
           "w": 11,
-          "l": 2,
+          "l": 5,
           "t": 0,
-          "aw": 7,
-          "al": 6,
+          "aw": 8,
+          "al": 8,
           "ap": 0
         },
         "recent": {
@@ -110618,10 +110618,10 @@
       },
       "road": {
         "cur": {
-          "w": 6,
+          "w": 7,
           "l": 5,
           "t": 0,
-          "aw": 6,
+          "aw": 7,
           "al": 5,
           "ap": 0
         },
@@ -110645,10 +110645,10 @@
       "fav_home": {
         "cur": {
           "w": 10,
-          "l": 1,
+          "l": 3,
           "t": 0,
           "aw": 6,
-          "al": 5,
+          "al": 7,
           "ap": 0
         },
         "recent": {
@@ -110697,9 +110697,9 @@
       "dog_home": {
         "cur": {
           "w": 1,
-          "l": 1,
+          "l": 2,
           "t": 0,
-          "aw": 1,
+          "aw": 2,
           "al": 1,
           "ap": 0
         },
@@ -110722,10 +110722,10 @@
       },
       "dog_road": {
         "cur": {
-          "w": 1,
+          "w": 2,
           "l": 4,
           "t": 0,
-          "aw": 1,
+          "aw": 2,
           "al": 4,
           "ap": 0
         },
@@ -111033,6 +111033,50 @@
         "pf": 17,
         "pa": 20,
         "ats": "L"
+      },
+      {
+        "w": 14,
+        "team": "BAL",
+        "opp": "TB",
+        "home": true,
+        "neutral": false,
+        "line": -2.5,
+        "pf": 32,
+        "pa": 33,
+        "ats": "L"
+      },
+      {
+        "w": 14,
+        "team": "IND",
+        "opp": "PHI",
+        "home": false,
+        "neutral": false,
+        "line": 3.0,
+        "pf": 27,
+        "pa": 0,
+        "ats": "W"
+      },
+      {
+        "w": 14,
+        "team": "LV",
+        "opp": "LAC",
+        "home": true,
+        "neutral": false,
+        "line": -3.0,
+        "pf": 18,
+        "pa": 41,
+        "ats": "L"
+      },
+      {
+        "w": 14,
+        "team": "NYJ",
+        "opp": "DEN",
+        "home": true,
+        "neutral": false,
+        "line": 3.0,
+        "pf": 22,
+        "pa": 24,
+        "ats": "W"
       }
     ],
     "thisWeek": {
