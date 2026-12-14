@@ -398,6 +398,9 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   `scripts/report.css`, `vendor/pdf-lib.min.js`). For every game, four parts back to back:
   the Weekly Matchup Report page, the printed matchup, the EPA matchup page and the value
   board's matchup. Each matchup page has **Print packet / Save packet** (that game's four parts).
+  When the week has no unplayed games, `build_packets.py` logs it and exits cleanly, leaving the
+  last packets as they are (Dec 14, 2026; same guard as the cfb repo, added after the college
+  build failed on its empty post-Army–Navy slate).
 - This Week's Matchups has only **Print packets / Save packets** (no Print all, Download PDF or
   report buttons). Pressing one puts a checkbox to the left of every game that has a packet
   (all unticked), **Select all** above the list (it ticks the games the filters show) and a
