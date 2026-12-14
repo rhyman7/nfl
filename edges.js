@@ -11,7 +11,7 @@ async function init() {
   }
   const games = scheduleGames().filter(g => DATA.teams[g.away] && DATA.teams[g.home])
     .slice().sort((a, b) => gameStart(a) - gameStart(b));
-  document.getElementById("edgesTitle").textContent = `NFL weekly edges, Week ${DATA.schedule.week}`;
+  document.getElementById("edgesTitle").textContent = `NFL weekly edges, ${weekName(DATA.schedule.week)}`;
   document.getElementById("edgesSub").textContent =
     `Every game's line, pace and matchup numbers on one board, then the players projected above their average. ${games.length} games. Stats through Week ${DATA.throughWeek}.` + (injSource() ? ` ${injSource()}.` : "");
   const draw = () => {
@@ -121,7 +121,7 @@ const PROP_BOARDS = [
 // and a tenth of a TE split carries into the next game), so the raw "allowed" figure stays only as
 // context. Line is the books' main line; vs line is the board's projection minus it.
 function propBoards(games) {
-  if (!BOARD) return `<div class="empty-note">The value board's projections aren't available right now, so the prop tables are hidden. They come back once its feed for Week ${escapeHtml(String(LIVE_WEEK))} loads.</div>`;
+  if (!BOARD) return `<div class="empty-note">The value board's projections aren't available right now, so the prop tables are hidden. They come back once its feed for ${escapeHtml(weekName(LIVE_WEEK))} loads.</div>`;
   const opp = {};  // team name -> { opp team, at }
   for (const g of games) {
     opp[g.away] = { t: DATA.teams[g.home], at: !g.neutral };

@@ -129,7 +129,8 @@ neither loads, the tables show no tags. The daily build doesn't download the nfl
 and opens his game log and prop check.
 
 **Week strip.** Just left of the search box, the top bar lists every week of the season
-(1 to 18), right-aligned so the last week sits beside the search. The current week is
+(1 to 18, then the playoff rounds WC, DIV, CONF and SB once the schedule reaches Week 18),
+right-aligned so the last week sits beside the search. The current week is
 outlined and the week on screen is filled in. A finished week (`index.html?week=N`) shows
 that week's games with final scores and each team's record going into it; a row opens
 `matchup.html?game=<id>` with the game header and the full box score from ESPN, and

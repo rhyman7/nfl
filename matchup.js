@@ -20,7 +20,7 @@ async function init() {
   if (mode !== "current") {
     const back = document.querySelector(".back-link");
     back.href = weekHref(VIEW_WEEK);
-    back.textContent = `Week ${VIEW_WEEK} games`;
+    back.textContent = `${weekName(VIEW_WEEK)} games`;
     document.querySelector(".bar-actions").hidden = true;   // printing is for this week's matchups
     document.body.classList.remove("mprint");
   }
@@ -34,13 +34,13 @@ async function init() {
   // the page title names the game by the teams' nicknames (the header under it has the full names)
   const nick = t => String(t.team || t.abbr).split(" ").pop();
   const pageTitle = document.getElementById("pageTitle");
-  if (pageTitle) pageTitle.textContent = `${nick(away)} ${g.neutral ? "vs" : "at"} ${nick(home)}, Week ${VIEW_WEEK}`;
+  if (pageTitle) pageTitle.textContent = `${nick(away)} ${g.neutral ? "vs" : "at"} ${nick(home)}, ${weekName(VIEW_WEEK)}`;
 
   if (mode !== "current") {
     // another week: the game header, then the box score (finished) or a pointer back (not played yet)
     gameHeader.innerHTML = renderHero(g, away, home);
     document.getElementById("edges").innerHTML = mode === "past" ? ""
-      : `<div class="empty-note">The full matchup opens when Week ${VIEW_WEEK} is the current week.</div>`;
+      : `<div class="empty-note">The full matchup opens when ${weekName(VIEW_WEEK)} is the current week.</div>`;
     if (mode === "past" && typeof startLiveMatchup === "function") startLiveMatchup(g);
     return;
   }

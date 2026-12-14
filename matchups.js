@@ -18,21 +18,23 @@ async function init() {
   const games = (sched && sched.games) || [];
   const mode = weekMode();
   if (mode !== "current") {
-    document.getElementById("weekTitle").textContent = `NFL matchups, Week ${sched.week}`;
-    document.title = `NFL matchups, Week ${sched.week} · +EDGE`;
+    document.getElementById("weekTitle").textContent = `NFL matchups, ${weekName(sched.week)}`;
+    document.title = `NFL matchups, ${weekName(sched.week)} · +EDGE`;
   }
   if (!games.length) {
     gameList.innerHTML = mode === "current"
       ? `<div class="empty-note">This week's schedule shows up after the next weekly update.</div>`
-      : `<div class="empty-note">Week ${sched.week} isn't available right now. <a href="index.html">See this week's matchups</a>.</div>`;
+      : PLAYOFF_NAMES[sched.week] && !WEEK_MISSING
+      ? `<div class="empty-note">The ${weekName(sched.week)} matchups are set after ${playoffWaitText(sched.week)}. <a href="index.html">See this week's matchups</a>.</div>`
+      : `<div class="empty-note">${weekName(sched.week)} isn't available right now. <a href="index.html">See this week's matchups</a>.</div>`;
     return;
   }
 
   const count = `${games.length} game${games.length === 1 ? "" : "s"}`;
-  document.getElementById("weekTitle").textContent = `NFL matchups, Week ${sched.week}`;
+  document.getElementById("weekTitle").textContent = `NFL matchups, ${weekName(sched.week)}`;
   document.getElementById("weekSub").textContent =
     mode === "past" ? `${count}, final scores. Pick a game for its box score.`
-    : mode === "upcoming" ? `${count} on the schedule. Full matchups open when Week ${sched.week} is the current week.`
+    : mode === "upcoming" ? `${count} on the schedule. Full matchups open when ${weekName(sched.week)} is the current week.`
     : `${count}. Pick a game to see both teams' stats, injuries and the betting line. Stats run through Week ${DATA.throughWeek}.`;
 
   const confSel = document.getElementById("confFilter");

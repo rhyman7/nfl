@@ -521,6 +521,18 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
 
 ## Data
 
+- **The playoffs (Dec 14, 2026).** The stats are regular season only, but the schedule also has
+  the playoff games nflverse lists (games.csv `game_type` WC, DIV, CON, SB), as **weeks 19–22**,
+  the numbers the value board uses too. Each schedule game has `round` ("Wild Card",
+  "Divisional", "Conference", "Super Bowl"; null in the regular season). A playoff week lists no
+  byes, and its records are each team's final regular-season record. Once the schedule reaches
+  Week 18, rounds not yet listed go in `data/season.json` with 0 games (and an empty week file),
+  so the strip shows them and the slate says "The Divisional matchups are set after the Wild Card
+  round". Pages name the week with `weekName()` ("Wild Card" … or "Week N"); the strip shows WC,
+  DIV, CONF, SB (`weekTab()`); the report uses `week_label()` in `scripts/build_report.py`. Live
+  scores ask ESPN for season type 3, weeks 1, 2, 3 and 5 (week 4 is the Pro Bowl). Code:
+  `PLAYOFF_ROUNDS`/`sched_games` in `scripts/build_from_nflverse.py`, `PLAYOFF_NAMES` in
+  `common.js`, `weekScoreboard()` in `live.js`.
 - **Sources:** nflverse (player and team stats, schedule, play-by-play, snap
   counts, advanced stats) and **Pro-Football-Reference.com** (standings, SoS / SRS / OSRS / DSRS,
   and pressure rate via nflverse advanced stats). When the PFR page can't be fetched, leave

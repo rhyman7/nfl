@@ -75,7 +75,10 @@ function setLiveNote(text) {
 }
 
 function weekScoreboard() {
-  return espnJson(`scoreboard?seasontype=2&week=${DATA.schedule.week}&dates=${DATA.season}`);
+  // ESPN's postseason is season type 3: Wild Card week 1, Divisional 2, Conference 3, Super Bowl 5
+  // (week 4 is the Pro Bowl); this site's weeks 19-22
+  const w = DATA.schedule.week, post = { 19: 1, 20: 2, 21: 3, 22: 5 }[w];
+  return espnJson(post ? `scoreboard?seasontype=3&week=${post}&dates=${DATA.season}` : `scoreboard?seasontype=2&week=${w}&dates=${DATA.season}`);
 }
 
 // Which of our games an ESPN scoreboard event is: by ESPN id when the data has it,

@@ -17,6 +17,17 @@ function weekMode() {
 function weekHref(week) {
   return week === LIVE_WEEK ? "index.html" : `index.html?week=${week}`;
 }
+// The playoffs are weeks 19-22, as nflverse and the value board number them
+// (scripts/build_from_nflverse.py PLAYOFF_WEEKS). weekName gives the round's name, weekTab the
+// short label on the week strip.
+const PLAYOFF_NAMES = { 19: "Wild Card", 20: "Divisional", 21: "Conference", 22: "Super Bowl" };
+const PLAYOFF_TABS = { 19: "WC", 20: "DIV", 21: "CONF", 22: "SB" };
+function weekName(w) { return PLAYOFF_NAMES[w] || `Week ${w}`; }
+function weekTab(w) { return PLAYOFF_TABS[w] ? PLAYOFF_TABS[w] : `<span class="wk-pre">Week </span>${w}`; }
+// The round a playoff week waits on, for an empty week: "the Wild Card round" for the Divisional round
+function playoffWaitText(w) {
+  return w === 19 ? "the regular season" : PLAYOFF_NAMES[w - 1] ? `the ${PLAYOFF_NAMES[w - 1]} round` : "the round before";
+}
 // The week a link asks for: ?week=N on the board, or the week in a game id (2026_03_ATL_GB).
 function wantedWeek() {
   const page = document.body.dataset.page, params = new URLSearchParams(location.search);
@@ -273,16 +284,16 @@ function initWeekPicker(host) {
   const arrow = d => `<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"></path></svg>`;
   const step = (w, label, d) => w == null
     ? `<span class="wp-step off" aria-hidden="true">${arrow(d)}</span>`
-    : `<a class="wp-step" href="${weekHref(w)}" aria-label="${label} week, Week ${w}" title="Week ${w}: ${what(w)}">${arrow(d)}</a>`;
+    : `<a class="wp-step" href="${weekHref(w)}" aria-label="${label} week, ${weekName(w)}" title="${weekName(w)}: ${what(w)}">${arrow(d)}</a>`;
   const box = document.createElement("div");
   box.className = "weekbox no-print";
   box.innerHTML = `<div class="weekpick" role="group" aria-label="Week">${step(prev, "Previous", "M15 5l-7 7 7 7")}<select class="wp-sel" aria-label="Week">${
-    weeks.map(w => `<option value="${w}"${w === cur ? " selected" : ""}>Week ${w}${w === LIVE_WEEK ? " (now)" : ""}</option>`).join("")
+    weeks.map(w => `<option value="${w}"${w === cur ? " selected" : ""}>${weekName(w)}${w === LIVE_WEEK ? " (now)" : ""}</option>`).join("")
   }</select>${step(next, "Next", "M9 5l7 7-7 7")}</div>` +
     `<div class="weeknav" role="navigation" aria-label="Weeks">` + SEASON.weeks.map(w => {
       const state = w.week === LIVE_WEEK ? "now" : w.week < LIVE_WEEK ? "past" : "next";
       const dates = w.from && w.to ? `, ${w.from === w.to ? day(w.from) : day(w.from) + " to " + day(w.to)}` : "";
-      return `<a href="${weekHref(w.week)}" class="wk ${state}${w.week === shown ? " sel" : ""}"${w.week === shown ? ' aria-current="page"' : ""} title="${escapeHtml(`Week ${w.week}${dates}: ${what(w.week)}`)}"><span class="wk-pre">Week </span>${w.week}</a>`;
+      return `<a href="${weekHref(w.week)}" class="wk ${state}${PLAYOFF_TABS[w.week] ? " wk-post" : ""}${w.week === shown ? " sel" : ""}"${w.week === shown ? ' aria-current="page"' : ""} title="${escapeHtml(`${weekName(w.week)}${dates}: ${what(w.week)}`)}">${weekTab(w.week)}</a>`;
     }).join("") + `</div>`;
   // where it goes: the page's own slot, else after the back link, else first in the row
   const slot = host.querySelector(":scope > .week-slot"), back = host.querySelector(":scope > .back-link");
@@ -316,7 +327,7 @@ function initWeekNav() {
     const state = w.week === LIVE_WEEK ? "now" : w.week < LIVE_WEEK ? "past" : "next";
     const what = state === "now" ? "this week" : state === "past" ? "final scores" : "schedule";
     const dates = w.from && w.to ? `, ${w.from === w.to ? day(w.from) : day(w.from) + " to " + day(w.to)}` : "";
-    return `<a href="${weekHref(w.week)}" class="wk ${state}${w.week === shown ? " sel" : ""}"${w.week === shown ? ' aria-current="page"' : ""} title="${escapeHtml(`Week ${w.week}${dates}: ${what}`)}"><span class="wk-pre">Week </span>${w.week}</a>`;
+    return `<a href="${weekHref(w.week)}" class="wk ${state}${PLAYOFF_TABS[w.week] ? " wk-post" : ""}${w.week === shown ? " sel" : ""}"${w.week === shown ? ' aria-current="page"' : ""} title="${escapeHtml(`${weekName(w.week)}${dates}: ${what}`)}">${weekTab(w.week)}</a>`;
   }).join("");
   // the strip and the search box travel together, so the last week stays beside the search
   const tools = document.createElement("div");
@@ -551,7 +562,7 @@ function renderHero(g, away, home) {
   const line = spreadText(g), total = heroTotalText(g), imp = impliedText(g), move = lineMoveText(g);
 
   return `
-  <div class="mh-week">Week ${DATA.schedule.week}</div>
+  <div class="mh-week">${g.round ? (g.round === "Super Bowl" ? "Super Bowl" : `${escapeHtml(g.round)} round`) : `Week ${DATA.schedule.week}`}</div>
   <div class="game-hero">
     ${heroTeam(away, g.neutral ? "Team 1" : "Away", final ? g.awayScore : null, final ? g.homeScore : null, "away", heroQb(g, g.away, g.awayQb), g.awayRecord)}
     <div class="hero-mid">

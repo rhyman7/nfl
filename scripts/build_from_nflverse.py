@@ -21,7 +21,7 @@ Inputs (downloaded each week into a working folder, not committed):
 Usage:
     python scripts/build_from_nflverse.py --season 2026 --src <folder> [--out data/data.json]
 
-Only the given season's regular-season games are used, with two exceptions: referee
+Only the given season's regular-season games feed the stats, with two exceptions: referee
 tendencies (over/under record, points per game) use the given season plus the three
 before it, because a single season gives each crew only a handful of games. The site
 labels them that way; and the Coming Off a Bye records (data.json's byeTrends,
@@ -30,7 +30,9 @@ the file already at --out when it covers the same week, so line movement is meas
 from the first update of the week.
 
 Next to data.json the build also writes the files behind the site's week strip:
-    data/season.json      every week of the season: game count and first/last game day
+    data/season.json      every week of the season: game count and first/last game day; the
+                          playoffs are weeks 19-22 (Wild Card, Divisional, Conference, Super Bowl),
+                          listed empty until nflverse has the round's games
     data/epa.json         opponent-adjusted EPA ratings for the EPA page (scripts/epa_ratings.py),
                           through the same week as data.json
     data/weeks/<N>.json   that week's games, in the same shape as data.json's schedule,
@@ -121,6 +123,15 @@ STADIUMS = {
 }
 
 
+# The playoffs (Dec 14, 2026): nflverse's postseason weeks, as the value board numbers them too
+# (nflmodel/data.py keeps every game type). They are on the schedule and the week strip; the stats
+# stay regular season only. nflverse lists a round's games once its teams are set.
+PLAYOFF_ROUNDS = {"WC": "Wild Card", "DIV": "Divisional", "CON": "Conference", "SB": "Super Bowl"}
+PLAYOFF_WEEKS = {19: "WC", 20: "DIV", 21: "CON", 22: "SB"}
+GAME_TYPES = ("REG",) + tuple(PLAYOFF_ROUNDS)
+LAST_REG_WEEK = 18
+
+
 def schedule_extras(g):
     """ESPN id, UTC kickoff, neutral site and venue location for one games.csv row."""
     out = {"espnId": None if pd.isna(g.espn) else str(int(g.espn)),
@@ -169,10 +180,14 @@ def schedule_week(games, week):
             "awayQb": txt(g.away_qb_name), "homeQb": txt(g.home_qb_name),
             "referee": txt(g.referee), "awayRest": None if pd.isna(g.away_rest) else int(g.away_rest),
             "homeRest": None if pd.isna(g.home_rest) else int(g.home_rest),
+            # null in the regular season; "Wild Card", "Divisional", "Conference" or "Super Bowl"
+            "round": PLAYOFF_ROUNDS.get(str(g.game_type)),
             **schedule_extras(g),
         })
     playing = {x for g in rows for x in (g["away"], g["home"])}
-    return {"week": int(week), "games": rows, "byes": sorted(n for n in TEAM_NAMES.values() if n not in playing)}
+    # a playoff week has no byes in the usual sense (most teams are out), so none are listed
+    byes = [] if int(week) > LAST_REG_WEEK else sorted(n for n in TEAM_NAMES.values() if n not in playing)
+    return {"week": int(week), "games": rows, "byes": byes}
 
 
 def records_before(games, week):
@@ -204,15 +219,28 @@ def write_if_changed(path, data, **dump):
     return True
 
 
-def write_weeks(games, season, data, out):
+def write_weeks(games, season, data, out, reg=None):
     """data/season.json and data/weeks/<N>.json for the site's week strip. This week's file
-    is data.json's own schedule (so it keeps lineOpen); the others are built from games.csv."""
+    is data.json's own schedule (so it keeps lineOpen); the others are built from games.csv.
+    `games` has the playoffs too; records come from `reg` (the regular season), so a playoff
+    week shows each team's final regular-season record. Once the schedule reaches Week 18, the
+    playoff rounds nflverse hasn't listed yet are added as empty weeks, so the strip shows them."""
+    reg = games if reg is None else reg
     cur, weeks, wrote = data["schedule"]["week"], [], []
-    for week, grp in games.groupby("week"):
+    listed = {int(w) for w in games.week.unique()}
+    empty = [w for w in PLAYOFF_WEEKS if w not in listed] if cur >= LAST_REG_WEEK else []
+    for week, grp in list(games.groupby("week")) + [(w, games.iloc[0:0]) for w in empty]:
         week = int(week)
+        if grp.empty:
+            weeks.append({"week": week, "games": 0, "from": None, "to": None})
+            doc = {"season": season, "week": week, "generatedAt": data["generatedAt"],
+                   "schedule": {"week": week, "games": [], "byes": []}}
+            if write_if_changed(out.parent / "weeks" / f"{week}.json", doc, separators=(",", ":")):
+                wrote.append(week)
+            continue
         weeks.append({"week": week, "games": int(len(grp)), "from": str(grp.gameday.min()), "to": str(grp.gameday.max())})
         sched = copy.deepcopy(data["schedule"]) if week == cur else schedule_week(games, week)
-        before = records_before(games, week)
+        before = records_before(reg, week)
         for g in sched["games"]:
             g["awayRecord"], g["homeRecord"] = before[g["away"]], before[g["home"]]
         doc = {"season": season, "week": week, "generatedAt": data["generatedAt"], "schedule": sched}
@@ -398,6 +426,9 @@ def main():
     else:
         notes.append(f"no {ofile.name}; referees come from nflverse only")
     games = all_games[(all_games.season == season) & (all_games.game_type == "REG")].copy()
+    # the schedule (this week, the week strip): the regular season plus the playoff games listed so far
+    sched_games = all_games[(all_games.season == season) & all_games.game_type.isin(GAME_TYPES)].copy()
+    sched_done = sched_games.groupby("week").apply(lambda g: g.home_score.notna().all())
     done = games.dropna(subset=["home_score", "away_score"])
     if done.empty:
         sys.exit("No completed regular-season games for this season yet.")
@@ -530,11 +561,11 @@ def main():
     # ---- injury report: latest report for the schedule week (or the latest before it) ----
     injuries, injury_week = {}, None
     ifile = src / f"injuries_{season}.csv"
-    remaining_weeks = [int(w) for w, ok in week_done.items() if not ok]
-    sched_week_guess = min(remaining_weeks) if remaining_weeks else through_week
+    remaining_weeks = [int(w) for w, ok in sched_done.items() if not ok]
+    sched_week_guess = min(remaining_weeks) if remaining_weeks else int(sched_games.week.max())
     if ifile.exists():
         inj = pd.read_csv(ifile)
-        inj = inj[(inj.season == season) & (inj.season_type == "REG") & (inj.week <= sched_week_guess)]
+        inj = inj[(inj.season == season) & inj.season_type.isin(["REG", "POST"]) & (inj.week <= sched_week_guess)]
         if not inj.empty:
             injury_week = int(inj.week.max())
             REPORT = {"Out": "O", "Doubtful": "D", "Questionable": "Q"}
@@ -759,10 +790,11 @@ def main():
             if x:
                 r["cs"] = x["cs"]
 
-    # ---- this week's schedule: the first week that isn't finished ----
-    remaining = [int(w) for w, ok in week_done.items() if not ok]
-    sched_week = min(remaining) if remaining else through_week
-    schedule_games = schedule_week(games, sched_week)["games"]
+    # ---- this week's schedule: the first week that isn't finished (a playoff week once the
+    # regular season is over and nflverse has listed the round's games) ----
+    remaining = [int(w) for w, ok in sched_done.items() if not ok]
+    sched_week = min(remaining) if remaining else int(sched_games.week.max())
+    schedule_games = schedule_week(sched_games, sched_week)["games"]
     # Line movement baseline: the line from this week's first update, kept across rebuilds of the same week.
     prev_open = {}
     try:
@@ -780,7 +812,7 @@ def main():
             notes.append(f"{g['id']}: stadium not in STADIUMS, so no forecast; add a row for it")
         if not g["espnId"]:
             notes.append(f"{g['id']}: no ESPN id in games.csv; live scores will match it by team")
-    byes = sorted(n for n in teams_out if n not in playing)
+    byes = [] if sched_week > LAST_REG_WEEK else sorted(n for n in teams_out if n not in playing)
 
     # Where the strength ratings and referees came from, for the status page and the run log
     fin = games[games.home_score.notna()]
@@ -827,7 +859,7 @@ def main():
     Path(args.out).write_text(json.dumps(data, indent=2))
     print(f"Wrote {args.out}: season {season}, through Week {through_week}, schedule Week {sched_week} "
           f"({len(schedule_games)} games, {len(byes)} byes)")
-    wrote = write_weeks(games, season, data, Path(args.out))
+    wrote = write_weeks(sched_games, season, data, Path(args.out), reg=games)
     print("Week files (data/season.json, data/weeks/): "
           + ("updated " + ", ".join(f"Week {w}" for w in wrote) if wrote else "no changes"))
     if pfile.exists():
