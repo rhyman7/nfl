@@ -4,12 +4,11 @@
  "league": "nfl",
  "title": "NFL Week 14 Matchup Report",
  "dataGeneratedAt": "2026-12-14T15:52:18.051499+00:00",
- "generatedAt": "2026-12-14T16:22:37Z",
+ "generatedAt": "2026-12-15T10:21:46Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
-  "epa": "epa.pdf",
-  "value": "value-board.pdf"
+  "epa": "epa.pdf"
  },
  "parts": [
   "Matchup Report",
@@ -27,10 +26,6 @@
    6,
    7,
    8
-  ],
-  "floors": [
-   9,
-   10
   ]
  },
  "games": [
@@ -48,12 +43,11 @@
     ],
     "epa": [
      14
-    ],
-    "value": [
-     1
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   }
  ]
 }
