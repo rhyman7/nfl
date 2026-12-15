@@ -560,7 +560,7 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   `data/season.json` and the `data/weeks/<N>.json` that changed. `scripts/situational.py`
   is called from it.
 - **Injury tags** come only from ESPN: the **Fetch injuries** Action writes
-  `data/injuries.json` from ESPN's per-team injury lists every 3 hours, plus game-day runs just after inactives post (Sunday ~11:40 am, 2:55 and 6:55 pm ET; Monday and Thursday ~6:55 pm ET; Dec 9, 2026) (`scripts/fetch_espn_injuries.py`);
+  `data/injuries.json` from ESPN's per-team injury lists every 3 hours, plus game-day runs just after inactives post (Sunday ~11:40 am, 2:55 and 6:55 pm ET; Monday and Thursday ~6:55 pm ET; Dec 9, 2026). GitHub drops most of these scheduled runs (Dec 9-15, 2026: 1-3 runs a day; none of the Dec 13 game-day runs fired), so two Claude scheduled tasks back them up (Dec 15, 2026, open item D6): "NFL injuries backup (Sunday game days)" at 11:50 am, 2:50 and 6:50 pm ET and "NFL injuries backup (Monday and Thursday nights)" at 6:50 pm ET, September to February. Each starts Fetch injuries by hand only if no run is in progress or succeeded in the last 15 minutes; they never edit files or spend credits (`scripts/fetch_espn_injuries.py`);
   the pages fall back to ESPN's league feed in the browser when that file is missing or over
   2 days old. The data update never builds injury data (no nflverse injury file, no `inj` keys).
   **Hand overrides: `data/injury_overrides.json`** (Nov 12, 2026). When ESPN is behind the news (a
