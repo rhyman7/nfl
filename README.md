@@ -196,7 +196,8 @@ tags in every HTML page so browsers pick up the new version.
 
 ## Weekly update (current)
 
-A Claude scheduled task runs every day at 10:50 AM ET during the season (a new-week
+A Claude scheduled task runs every day at 10:50 AM ET, September through February so it covers the playoffs
+through the Super Bowl (a new-week
 update after the week's last game, otherwise a refresh of referees and lines). Its
 instructions are `scripts/tasks/daily_update.md`. It
 downloads the current season's nflverse data, gets standings/SRS from
