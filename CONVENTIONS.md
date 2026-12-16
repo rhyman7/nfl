@@ -613,17 +613,23 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   CFB site gets them later. The account (and the key) is shared with rhyman7/fb-value-board:
   5,000,000 credits a month from Nov 29, 2026 (the 5M plan; 20,000 before), also shared with
   Prop Ladder. This site's pull is small (about 105 credits a week).
-- `scripts/fetch_props.py` runs in the **Fetch player props** Action (Thursdays 15:07 UTC, or
-  by hand). The key is the `ODDS_API_KEY` repository secret; never put it in a file or a page.
-- About 105 credits a week (7 markets × ~15 games); the script skips games already under way
+- `scripts/fetch_props.py` runs in the **Fetch player props** Action, **by hand only**. Its Thursday
+  schedule was removed in Nov 2026 (last scheduled run Oct 29, 2026; confirmed Dec 15, 2026, open
+  item A5, Ryan's call to keep it off): the value board (rhyman7/fb-value-board) pulls the same props
+  many times a week, and this site's only use of the file was naming the header QB. So
+  `data/props.json` stays on the last week pulled (week 8) and pages ignore it. The key is the
+  `ODDS_API_KEY` repository secret; never put it in a file or a page.
+- A run costs about 105 credits (7 markets × ~15 games); the script skips games already under way
   and stops before the last 25 credits. Check the credit math before adding markets, books
   or runs. `--dry-run` shows the cost without spending credits.
 - DraftKings and FanDuel only. The lines aren't displayed on any page (no book buttons, no
-  prop-line columns); `data/props.json` is only read for the header QB below. Without it for
-  this week, pages fall back to nflverse.
-- The matchup header's "X at QB" before kickoff is the team's player with the highest
-  passing-yards prop (`heroQb()` in `common.js`); without QB props, and once the game is
-  final, it is nflverse's starter.
+  prop-line columns); `data/props.json` is only read for the header QB below, and only when it is
+  for the current week.
+- The matchup header's "X at QB" before kickoff (`heroQb()` in `common.js`) is, in order: the team's
+  player with the highest passing-yards prop in this week's `data/props.json` (none now, with the
+  schedule off), else the value board's projected starter (its feed's QB with the most projected
+  pass attempts, `boardQb()`); once the game is final, and when neither has one, it is nflverse's
+  starter.
 
 ## Typical (Nov 18, 2026)
 
