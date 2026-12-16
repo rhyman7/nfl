@@ -4,6 +4,14 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-16 (10:50 AM ET) — daily refresh, Week 15
+- Commit "Week 15 daily refresh (2026-12-16)". Through Week 14, schedule Week 15 (16 games, no byes; none played yet). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list)
+- Lines moved vs yesterday's publish (home spread / total): CHI@BUF spread 2.5 → 3.0; BAL@PIT total 38.5 → 39.5; CLE@NYG total 39.5 → 41.5; IND@TEN total 48.5 → 47.5; JAX@HOU 3.5/43.5 → 3.0/42.5; MIA@GB total 43.5 → 42.5; NYJ@ARI spread -3.5 → -4.5; DEN@LV -6.5/44.5 → -7.0/45.5; DET@MIN spread 3.5 → 4.5; NE@KC total 38.5 → 37.5. Unchanged: SF@LAC, SEA@PHI, ATL@WAS, CIN@CAR, NO@TB, DAL@LA.
+- Referees: 0 of 16 Week 15 games assigned (early in the week). Finished 2026 games with a referee: 179 of 208 (114 from ESPN).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-15). All data checks passed (32 teams, ranks 1–32, ATS 201-201, PIT@JAX ATS/O-U by hand: JAX W, Under 36 vs 37.5; SF 30.5 and KC 24.5 PF/G and records match games.csv; Mike Evans and Tyquan Thornton game logs and PPR points match nflverse; epa.json 32 teams through Week 14 / week 15; Week 14 file all final; no injury keys). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 12 of 12 games", top-bar search, EPA Print all and 32-team table, week strip pages for Weeks 12 and 17).
+
 ## 2026-12-15 (10:50 AM ET) — new-week update, Week 15
 - Commit "Week 15 data update (through Week 14, 2026)". Through Week 14 (PIT 9 at JAX 27 final Monday night), schedule Week 15 (16 games, no byes). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned a stale standings page through Week 12, every team at 12 games, on both tries; WebFetch not in this run's tool list)
