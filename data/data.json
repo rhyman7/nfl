@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:52:37.988103+00:00",
+  "generatedAt": "2026-12-17T15:52:03.383542+00:00",
   "season": 2026,
   "throughWeek": 14,
   "schedule": {
@@ -48,7 +48,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": -11.5,
-        "total": 39.5,
+        "total": 38.5,
         "stadium": "Lincoln Financial Field",
         "roof": "outdoors",
         "divisional": false,
@@ -245,8 +245,8 @@
         "home": "Tennessee Titans",
         "awayScore": null,
         "homeScore": null,
-        "spread": 1.5,
-        "total": 47.5,
+        "spread": -1.5,
+        "total": 48.5,
         "stadium": "Nissan Stadium",
         "roof": "outdoors",
         "divisional": true,
@@ -377,7 +377,7 @@
         "home": "Arizona Cardinals",
         "awayScore": null,
         "homeScore": null,
-        "spread": -4.5,
+        "spread": -5.5,
         "total": 43.5,
         "stadium": "State Farm Stadium",
         "roof": null,
@@ -477,7 +477,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": 4.5,
-        "total": 45.5,
+        "total": 44.5,
         "stadium": "U.S. Bank Stadium",
         "roof": "dome",
         "divisional": true,
@@ -7343,7 +7343,7 @@
           },
           "pressureRate": {
             "v": 23.6,
-            "rank": 17
+            "rank": 18
           }
         },
         "rzTrips": 51,
@@ -11855,7 +11855,7 @@
           },
           "pressureRate": {
             "v": 23.4,
-            "rank": 18
+            "rank": 19
           }
         },
         "rzTrips": 60,
@@ -14080,7 +14080,7 @@
           },
           "pressureRate": {
             "v": 19.4,
-            "rank": 8
+            "rank": 6
           }
         },
         "def": {
@@ -14118,7 +14118,7 @@
           },
           "pressureRate": {
             "v": 24.2,
-            "rank": 13
+            "rank": 14
           }
         },
         "rzTrips": 67,
@@ -18660,7 +18660,7 @@
           },
           "pressureRate": {
             "v": 24.1,
-            "rank": 14
+            "rank": 15
           }
         },
         "rzTrips": 47,
@@ -23198,7 +23198,7 @@
           },
           "pressureRate": {
             "v": 19.4,
-            "rank": 9
+            "rank": 7
           }
         },
         "def": {
@@ -25525,7 +25525,7 @@
           },
           "pressureRate": {
             "v": 18.7,
-            "rank": 6
+            "rank": 5
           }
         },
         "def": {
@@ -25563,7 +25563,7 @@
           },
           "pressureRate": {
             "v": 23.7,
-            "rank": 16
+            "rank": 17
           }
         },
         "rzTrips": 62,
@@ -32544,7 +32544,7 @@
           },
           "pressureRate": {
             "v": 22.8,
-            "rank": 21
+            "rank": 22
           }
         },
         "rzTrips": 41,
@@ -34883,8 +34883,8 @@
             "rank": 5
           },
           "pressureRate": {
-            "v": 19.0,
-            "rank": 7
+            "v": 19.9,
+            "rank": 8
           }
         },
         "def": {
@@ -34921,8 +34921,8 @@
             "rank": 28
           },
           "pressureRate": {
-            "v": 22.3,
-            "rank": 23
+            "v": 24.3,
+            "rank": 13
           }
         },
         "rzTrips": 60,
@@ -37159,7 +37159,7 @@
           },
           "pressureRate": {
             "v": 19.9,
-            "rank": 11
+            "rank": 10
           }
         },
         "def": {
@@ -46468,7 +46468,7 @@
           },
           "pressureRate": {
             "v": 23.8,
-            "rank": 15
+            "rank": 16
           }
         },
         "rzTrips": 37,
@@ -51084,7 +51084,7 @@
           },
           "pressureRate": {
             "v": 22.3,
-            "rank": 22
+            "rank": 23
           }
         },
         "rzTrips": 50,
@@ -53335,7 +53335,7 @@
           },
           "pressureRate": {
             "v": 23.0,
-            "rank": 19
+            "rank": 20
           }
         },
         "rzTrips": 48,
@@ -62420,8 +62420,8 @@
             "rank": 22
           },
           "pressureRate": {
-            "v": 18.0,
-            "rank": 4
+            "v": 20.1,
+            "rank": 11
           }
         },
         "def": {
@@ -62458,7 +62458,7 @@
             "rank": 14
           },
           "pressureRate": {
-            "v": 16.6,
+            "v": 17.6,
             "rank": 32
           }
         },
@@ -67129,7 +67129,7 @@
           },
           "pressureRate": {
             "v": 18.4,
-            "rank": 5
+            "rank": 4
           }
         },
         "def": {
@@ -69374,7 +69374,7 @@
           },
           "pressureRate": {
             "v": 19.9,
-            "rank": 10
+            "rank": 9
           }
         },
         "def": {
@@ -71811,7 +71811,7 @@
           },
           "pressureRate": {
             "v": 22.9,
-            "rank": 20
+            "rank": 21
           }
         },
         "rzTrips": 45,

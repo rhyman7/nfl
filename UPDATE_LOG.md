@@ -4,6 +4,14 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-17 (10:50 AM ET) — daily refresh, Week 15
+- Commit "Week 15 daily refresh (2026-12-17)". Through Week 14, schedule Week 15 (16 games, no byes; none played yet, SF@LAC is Thursday night tonight). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list)
+- Lines moved vs yesterday's publish (home spread / total): IND@TEN spread 1.5 → -1.5 (favorite flipped from TEN to IND, flagged); NYJ@ARI spread -4.5 → -5.5; SEA@PHI total 39.5 → 38.5; DET@MIN total 45.5 → 44.5. The other 12 games unchanged.
+- Referees: 0 of 16 Week 15 games assigned (Thursday; not yet flagged). Finished 2026 games with a referee: 179 of 208 (114 from ESPN).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-15). All data checks passed (32 teams, ranks 1–32, ATS 201-201, MIN@NE ATS/O-U by hand: NE W at +4.5, Under 19 vs 39.5; DEN 23.5 and GB 23.8 PF/G and records match games.csv; Jahmyr Gibbs and Jaxon Smith-Njigba game logs and PPR points match nflverse; epa.json 32 teams through Week 14 / week 15; Week 14 file all final; no injury keys). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 13 of 13 games", top-bar search, EPA Print all and 32-team table, week strip pages for Weeks 12 and 17), no page errors.
+
 ## 2026-12-16 (10:50 AM ET) — daily refresh, Week 15
 - Commit "Week 15 daily refresh (2026-12-16)". Through Week 14, schedule Week 15 (16 games, no byes; none played yet). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list)
