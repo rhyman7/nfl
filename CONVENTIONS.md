@@ -578,7 +578,7 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   conferences' Game Day availability reports.
 - **The data update is manual and done together**, not fully automated: a scheduled task
   runs daily at 10:50 AM ET, September through February (widened from September–January on
-  Dec 15, 2026 so it covers the playoffs through the Super Bowl, Feb 7) (new-week update after the week's last game, otherwise a refresh
+  Dec 15, 2026 so it covers the playoffs through the Super Bowl, Sun Feb 14, 2027) (new-week update after the week's last game, otherwise a refresh
   of referees and lines). The README's "Weekly update (current)" section has the steps.
 - **The daily task's instructions are `scripts/tasks/daily_update.md`** (Nov 25, 2026). The
   scheduled task's own prompt is a few lines: attach the repo, read that file, follow it. So a
