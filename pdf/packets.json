@@ -3,8 +3,8 @@
  "week": 15,
  "league": "nfl",
  "title": "NFL Week 15 Matchup Report",
- "dataGeneratedAt": "2026-12-17T15:52:03.383542+00:00",
- "generatedAt": "2026-12-18T09:33:37Z",
+ "dataGeneratedAt": "2026-12-18T15:51:26.962590+00:00",
+ "generatedAt": "2026-12-18T15:55:29Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,53 +19,32 @@
  ],
  "slate": {
   "best": [
+   17,
    18,
    19,
-   20,
-   21
+   20
   ],
   "td": [
-   22,
-   23
+   21,
+   22
   ],
   "floors": [
-   24,
-   25
+   23,
+   24
   ],
   "bye": [
-   26,
-   27
+   25,
+   26
   ]
  },
  "games": [
-  {
-   "id": "2026_15_SF_LAC",
-   "label": "SF @ LAC",
-   "file": "NFL_Week15_SF-LAC_packet",
-   "pages": {
-    "report": [
-     2
-    ],
-    "matchup": [
-     0,
-     1
-    ],
-    "epa": [
-     0
-    ],
-    "value": [
-     0
-    ]
-   },
-   "missing": []
-  },
   {
    "id": "2026_15_SEA_PHI",
    "label": "SEA @ PHI",
    "file": "NFL_Week15_SEA-PHI_packet",
    "pages": {
     "report": [
-     3
+     2
     ],
     "matchup": [
      2,
@@ -75,7 +54,7 @@
      1
     ],
     "value": [
-     1
+     0
     ]
    },
    "missing": []
@@ -86,7 +65,7 @@
    "file": "NFL_Week15_CHI-BUF_packet",
    "pages": {
     "report": [
-     4
+     3
     ],
     "matchup": [
      4,
@@ -96,7 +75,7 @@
      2
     ],
     "value": [
-     2
+     1
     ]
    },
    "missing": []
@@ -107,7 +86,7 @@
    "file": "NFL_Week15_ATL-WAS_packet",
    "pages": {
     "report": [
-     5
+     4
     ],
     "matchup": [
      6,
@@ -117,7 +96,7 @@
      3
     ],
     "value": [
-     3
+     2
     ]
    },
    "missing": []
@@ -128,7 +107,7 @@
    "file": "NFL_Week15_BAL-PIT_packet",
    "pages": {
     "report": [
-     6
+     5
     ],
     "matchup": [
      8,
@@ -138,7 +117,7 @@
      4
     ],
     "value": [
-     4
+     3
     ]
    },
    "missing": []
@@ -149,7 +128,7 @@
    "file": "NFL_Week15_CIN-CAR_packet",
    "pages": {
     "report": [
-     7
+     6
     ],
     "matchup": [
      10,
@@ -159,7 +138,7 @@
      5
     ],
     "value": [
-     5
+     4
     ]
    },
    "missing": []
@@ -170,7 +149,7 @@
    "file": "NFL_Week15_CLE-NYG_packet",
    "pages": {
     "report": [
-     8
+     7
     ],
     "matchup": [
      12,
@@ -180,7 +159,7 @@
      6
     ],
     "value": [
-     6
+     5
     ]
    },
    "missing": []
@@ -191,7 +170,7 @@
    "file": "NFL_Week15_IND-TEN_packet",
    "pages": {
     "report": [
-     9
+     8
     ],
     "matchup": [
      14,
@@ -201,7 +180,7 @@
      7
     ],
     "value": [
-     7
+     6
     ]
    },
    "missing": []
@@ -212,7 +191,7 @@
    "file": "NFL_Week15_JAX-HOU_packet",
    "pages": {
     "report": [
-     10
+     9
     ],
     "matchup": [
      16,
@@ -222,7 +201,7 @@
      8
     ],
     "value": [
-     8
+     7
     ]
    },
    "missing": []
@@ -233,7 +212,7 @@
    "file": "NFL_Week15_MIA-GB_packet",
    "pages": {
     "report": [
-     11
+     10
     ],
     "matchup": [
      18,
@@ -243,7 +222,7 @@
      9
     ],
     "value": [
-     9
+     8
     ]
    },
    "missing": []
@@ -254,7 +233,7 @@
    "file": "NFL_Week15_NO-TB_packet",
    "pages": {
     "report": [
-     12
+     11
     ],
     "matchup": [
      20,
@@ -264,7 +243,7 @@
      10
     ],
     "value": [
-     10
+     9
     ]
    },
    "missing": []
@@ -275,7 +254,7 @@
    "file": "NFL_Week15_NYJ-ARI_packet",
    "pages": {
     "report": [
-     13
+     12
     ],
     "matchup": [
      22,
@@ -285,7 +264,7 @@
      11
     ],
     "value": [
-     11
+     10
     ]
    },
    "missing": []
@@ -296,7 +275,7 @@
    "file": "NFL_Week15_DAL-LA_packet",
    "pages": {
     "report": [
-     14
+     13
     ],
     "matchup": [
      24,
@@ -306,7 +285,7 @@
      12
     ],
     "value": [
-     12
+     11
     ]
    },
    "missing": []
@@ -317,7 +296,7 @@
    "file": "NFL_Week15_DEN-LV_packet",
    "pages": {
     "report": [
-     15
+     14
     ],
     "matchup": [
      26,
@@ -327,7 +306,7 @@
      13
     ],
     "value": [
-     13
+     12
     ]
    },
    "missing": []
@@ -338,7 +317,7 @@
    "file": "NFL_Week15_DET-MIN_packet",
    "pages": {
     "report": [
-     16
+     15
     ],
     "matchup": [
      28,
@@ -348,7 +327,7 @@
      14
     ],
     "value": [
-     14
+     13
     ]
    },
    "missing": []
@@ -359,7 +338,7 @@
    "file": "NFL_Week15_NE-KC_packet",
    "pages": {
     "report": [
-     17
+     16
     ],
     "matchup": [
      30,
@@ -369,7 +348,7 @@
      15
     ],
     "value": [
-     15
+     14
     ]
    },
    "missing": []
