@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:52:03.383542+00:00",
+  "generatedAt": "2026-12-18T15:51:26.962590+00:00",
   "season": 2026,
   "throughWeek": 14,
   "schedule": {
@@ -12,9 +12,9 @@
         "gametime": "20:15",
         "away": "San Francisco 49ers",
         "home": "Los Angeles Chargers",
-        "awayScore": null,
-        "homeScore": null,
-        "spread": -10.5,
+        "awayScore": 31,
+        "homeScore": 21,
+        "spread": -9.5,
         "total": 50.5,
         "stadium": "SoFi Stadium",
         "roof": "dome",
@@ -278,8 +278,8 @@
         "home": "Houston Texans",
         "awayScore": null,
         "homeScore": null,
-        "spread": 3.0,
-        "total": 42.5,
+        "spread": 3.5,
+        "total": 41.5,
         "stadium": "Reliant Stadium",
         "roof": null,
         "divisional": true,
@@ -117403,12 +117403,12 @@
     "ratings": "computed",
     "ratingsThroughWeek": 14,
     "referees": {
-      "finishedGames": 208,
+      "finishedGames": 209,
       "finishedWithReferee": 179,
       "fromEspn": 114,
       "weekGames": 16,
       "weekAssigned": 0,
-      "weekStarted": 0,
+      "weekStarted": 1,
       "weekStartedAssigned": 0
     }
   },

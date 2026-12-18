@@ -4,6 +4,14 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-18 (10:50 AM ET) — daily refresh, Week 15
+- Commit "Week 15 daily refresh (2026-12-18)". Through Week 14, schedule Week 15 (16 games, no byes; SF 31 at LAC 21 final Thursday night, the other 15 not played yet). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list)
+- Lines moved vs yesterday's publish (home spread / total): SF@LAC spread -10.5 → -9.5 (closing line, game final); JAX@HOU 3.0/42.5 → 3.5/41.5. The other 14 games unchanged.
+- Referees: 0 of 16 Week 15 games assigned on Friday, including the finished SF@LAC (flagged). Fetch officials Action's latest run (2026-12-18 02:31 UTC) succeeded, but data/officials.json hasn't changed since 2026-12-14. Finished 2026 games with a referee: 179 of 209 (114 from ESPN).
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-15). All data checks passed (32 teams, ranks 1–32, ATS 201-201, NO@CAR ATS/O-U by hand: CAR W at -6.0, Over 87 vs 45.5; BUF 30.0 and LV 23.8 PF/G and records match games.csv; Josh Allen and Brock Bowers game logs and PPR points match nflverse; epa.json 32 teams through Week 14 / week 15; Week 14 file all final; Week 15 file matches data.json; no injury keys). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, matchup EPA / Success rows, Betting trends, hover popup, prop check "Over 20.5: 4 of 4 games", top-bar search, Weekly Edges game board and five prop tables with the value board's Week 15 feed, EPA Print all and 32-team table, week strip pages for Weeks 12 and 17), no page errors.
+
 ## 2026-12-17 (10:50 AM ET) — daily refresh, Week 15
 - Commit "Week 15 daily refresh (2026-12-17)". Through Week 14, schedule Week 15 (16 games, no byes; none played yet, SF@LAC is Thursday night tonight). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list)
