@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 15 Matchup Report",
  "dataGeneratedAt": "2026-12-17T15:52:03.383542+00:00",
- "generatedAt": "2026-12-17T23:52:34Z",
+ "generatedAt": "2026-12-18T00:33:22Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -28,13 +28,9 @@
    22,
    23
   ],
-  "floors": [
+  "bye": [
    24,
    25
-  ],
-  "bye": [
-   26,
-   27
   ]
  },
  "games": [
