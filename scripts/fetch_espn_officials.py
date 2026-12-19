@@ -97,7 +97,10 @@ def main():
 
     out_path = Path(args.out)
     old = json.loads(out_path.read_text()) if out_path.exists() else {}
-    known = old.get("games", {}) if old.get("season") == season else {}
+    # a copy: `known` gains this run's referees, and the "no change" check below compares it with
+    # the file as read. Until Dec 19, 2026 (review item B19) it was the same dict as old["games"], so
+    # the check always matched and nothing found after the first run (Dec 4) was ever saved.
+    known = dict(old.get("games", {})) if old.get("season") == season else {}
 
     want = []
     for r in rows:

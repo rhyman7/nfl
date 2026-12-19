@@ -588,7 +588,11 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   (entries are only added or corrected, never dropped). The build fills blank referees from
   that file, in nflverse's spelling of the name; nflverse wins wherever it has one. Counts are
   in `data.json`'s `sources.referees` and the build's `referees:` NOTE; the status page shows
-  them. Only the Action writes `data/officials.json`.
+  them. Only the Action writes `data/officials.json`. **Save fix (Dec 19, 2026, review item B19):**
+  from Dec 4 to Dec 19 the script found referees (29 on the Dec 19 run) but never wrote them: its
+  "no change" check compared the file's games with themselves, because `known` was the same dict.
+  It now copies the dict; `tests/test_officials_save.py` holds it. The first Fetch officials run after
+  the merge writes the missing referees, and the next daily update shows them.
 - **Build:** `python scripts/build_from_nflverse.py --season 2026 --src <download folder>`
   writes `data/data.json`, `data/epa.json` (via `scripts/epa_ratings.py`),
   `data/season.json` and the `data/weeks/<N>.json` that changed. `scripts/situational.py`
