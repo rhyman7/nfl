@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:51:26.962590+00:00",
+  "generatedAt": "2026-12-19T15:51:48.186313+00:00",
   "season": 2026,
   "throughWeek": 14,
   "schedule": {
@@ -48,7 +48,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": -11.5,
-        "total": 38.5,
+        "total": 39.5,
         "stadium": "Lincoln Financial Field",
         "roof": "outdoors",
         "divisional": false,
@@ -279,7 +279,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": 3.5,
-        "total": 41.5,
+        "total": 40.5,
         "stadium": "Reliant Stadium",
         "roof": null,
         "divisional": true,
@@ -311,7 +311,7 @@
         "home": "Green Bay Packers",
         "awayScore": null,
         "homeScore": null,
-        "spread": 13.5,
+        "spread": 14.0,
         "total": 42.5,
         "stadium": "Lambeau Field",
         "roof": "outdoors",
