@@ -3,8 +3,8 @@
  "week": 15,
  "league": "nfl",
  "title": "NFL Week 15 Matchup Report",
- "dataGeneratedAt": "2026-12-19T15:51:48.186313+00:00",
- "generatedAt": "2026-12-20T12:11:07Z",
+ "dataGeneratedAt": "2026-12-20T15:51:42.101184+00:00",
+ "generatedAt": "2026-12-20T15:55:18Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,72 +19,32 @@
  ],
  "slate": {
   "best": [
+   15,
+   16,
    17,
-   18,
+   18
+  ],
+  "td": [
    19,
    20
   ],
-  "td": [
+  "floors": [
    21,
    22
   ],
-  "floors": [
+  "bye": [
    23,
    24
-  ],
-  "bye": [
-   25,
-   26
   ]
  },
  "games": [
-  {
-   "id": "2026_15_SEA_PHI",
-   "label": "SEA @ PHI",
-   "file": "NFL_Week15_SEA-PHI_packet",
-   "pages": {
-    "report": [
-     2
-    ],
-    "matchup": [
-     2,
-     3
-    ],
-    "epa": [
-     1
-    ]
-   },
-   "missing": [
-    "Value board"
-   ]
-  },
-  {
-   "id": "2026_15_CHI_BUF",
-   "label": "CHI @ BUF",
-   "file": "NFL_Week15_CHI-BUF_packet",
-   "pages": {
-    "report": [
-     3
-    ],
-    "matchup": [
-     4,
-     5
-    ],
-    "epa": [
-     2
-    ]
-   },
-   "missing": [
-    "Value board"
-   ]
-  },
   {
    "id": "2026_15_ATL_WAS",
    "label": "ATL @ WAS",
    "file": "NFL_Week15_ATL-WAS_packet",
    "pages": {
     "report": [
-     4
+     2
     ],
     "matchup": [
      6,
@@ -105,7 +65,7 @@
    "file": "NFL_Week15_BAL-PIT_packet",
    "pages": {
     "report": [
-     5
+     3
     ],
     "matchup": [
      8,
@@ -126,7 +86,7 @@
    "file": "NFL_Week15_CIN-CAR_packet",
    "pages": {
     "report": [
-     6
+     4
     ],
     "matchup": [
      10,
@@ -147,7 +107,7 @@
    "file": "NFL_Week15_CLE-NYG_packet",
    "pages": {
     "report": [
-     7
+     5
     ],
     "matchup": [
      12,
@@ -168,7 +128,7 @@
    "file": "NFL_Week15_IND-TEN_packet",
    "pages": {
     "report": [
-     8
+     6
     ],
     "matchup": [
      14,
@@ -189,7 +149,7 @@
    "file": "NFL_Week15_JAX-HOU_packet",
    "pages": {
     "report": [
-     9
+     7
     ],
     "matchup": [
      16,
@@ -210,7 +170,7 @@
    "file": "NFL_Week15_MIA-GB_packet",
    "pages": {
     "report": [
-     10
+     8
     ],
     "matchup": [
      18,
@@ -231,7 +191,7 @@
    "file": "NFL_Week15_NO-TB_packet",
    "pages": {
     "report": [
-     11
+     9
     ],
     "matchup": [
      20,
@@ -252,7 +212,7 @@
    "file": "NFL_Week15_NYJ-ARI_packet",
    "pages": {
     "report": [
-     12
+     10
     ],
     "matchup": [
      22,
@@ -273,7 +233,7 @@
    "file": "NFL_Week15_DAL-LA_packet",
    "pages": {
     "report": [
-     13
+     11
     ],
     "matchup": [
      24,
@@ -294,7 +254,7 @@
    "file": "NFL_Week15_DEN-LV_packet",
    "pages": {
     "report": [
-     14
+     12
     ],
     "matchup": [
      26,
@@ -315,7 +275,7 @@
    "file": "NFL_Week15_DET-MIN_packet",
    "pages": {
     "report": [
-     15
+     13
     ],
     "matchup": [
      28,
@@ -336,7 +296,7 @@
    "file": "NFL_Week15_NE-KC_packet",
    "pages": {
     "report": [
-     16
+     14
     ],
     "matchup": [
      30,
