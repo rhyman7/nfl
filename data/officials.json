@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:43:19+00:00",
+ "generatedAt": "2026-12-20T01:02:42+00:00",
  "source": "ESPN game officials (site summary API, core API as backup); only games nflverse leaves blank",
  "season": 2026,
  "games": {
@@ -681,16 +681,202 @@
    "week": 12,
    "gameday": "2026-11-29"
   },
+  "2026_13_BUF_NE": {
+   "espnId": "401873105",
+   "referee": "Alan Eck",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_13_CAR_MIN": {
+   "espnId": "401873106",
+   "referee": "Ronald Torbert",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_13_CIN_CLE": {
+   "espnId": "401873097",
+   "referee": "Alex Moore",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_13_DAL_SEA": {
+   "espnId": "401873108",
+   "referee": "Brad Rogers",
+   "week": 13,
+   "gameday": "2026-12-07"
+  },
+  "2026_13_DET_ATL": {
+   "espnId": "401873098",
+   "referee": "Bill Vinovich",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_13_GB_NO": {
+   "espnId": "401873099",
+   "referee": "Craig Wrolstad",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_13_HOU_PIT": {
+   "espnId": "401873107",
+   "referee": "Scott Novak",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_13_JAX_CHI": {
+   "espnId": "401873100",
+   "referee": "Alex Kemp",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
   "2026_13_KC_LA": {
    "espnId": "401873096",
    "referee": "Carl Cheffers",
    "week": 13,
    "gameday": "2026-12-03"
+  },
+  "2026_13_LAC_TB": {
+   "espnId": "401873101",
+   "referee": "Clay Martin",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_13_MIA_DEN": {
+   "espnId": "401873103",
+   "referee": "Shawn Smith",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_13_PHI_ARI": {
+   "espnId": "401873104",
+   "referee": "John Hussey",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_13_SF_NYG": {
+   "espnId": "401873095",
+   "referee": "Land Clark",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_13_WAS_TEN": {
+   "espnId": "401873102",
+   "referee": "Shawn Hochuli",
+   "week": 13,
+   "gameday": "2026-12-06"
+  },
+  "2026_14_ATL_CLE": {
+   "espnId": "401873110",
+   "referee": "John Hussey",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_BUF_GB": {
+   "espnId": "401873122",
+   "referee": "Adrian Hill",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_CHI_MIA": {
+   "espnId": "401873111",
+   "referee": "Clete Blakeman",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_DEN_NYJ": {
+   "espnId": "401873112",
+   "referee": "Alex Moore",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_HOU_WAS": {
+   "espnId": "401873113",
+   "referee": "Alex Kemp",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_IND_PHI": {
+   "espnId": "401873114",
+   "referee": "Brad Rogers",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_KC_CIN": {
+   "espnId": "401873119",
+   "referee": "Craig Wrolstad",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_LAC_LV": {
+   "espnId": "401873118",
+   "referee": "Alan Eck",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_LA_SF": {
+   "espnId": "401873120",
+   "referee": "Brad Allen",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_MIN_NE": {
+   "espnId": "401873109",
+   "referee": "Bill Vinovich",
+   "week": 14,
+   "gameday": "2026-12-10"
+  },
+  "2026_14_NO_CAR": {
+   "espnId": "401873115",
+   "referee": "Land Clark",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_NYG_SEA": {
+   "espnId": "401873121",
+   "referee": "Clay Martin",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_PIT_JAX": {
+   "espnId": "401873123",
+   "referee": "Ronald Torbert",
+   "week": 14,
+   "gameday": "2026-12-14"
+  },
+  "2026_14_TB_BAL": {
+   "espnId": "401873116",
+   "referee": "Scott Novak",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_14_TEN_DET": {
+   "espnId": "401873117",
+   "referee": "Shawn Smith",
+   "week": 14,
+   "gameday": "2026-12-13"
+  },
+  "2026_15_CHI_BUF": {
+   "espnId": "401873126",
+   "referee": "Carl Cheffers",
+   "week": 15,
+   "gameday": "2026-12-19"
+  },
+  "2026_15_SEA_PHI": {
+   "espnId": "401873125",
+   "referee": "Brad Allen",
+   "week": 15,
+   "gameday": "2026-12-19"
+  },
+  "2026_15_SF_LAC": {
+   "espnId": "401873124",
+   "referee": "Adrian Hill",
+   "week": 15,
+   "gameday": "2026-12-17"
   }
  },
  "lastRun": {
-  "asked": 129,
-  "found": 114,
+  "asked": 60,
+  "found": 31,
   "failed": []
  }
 }
