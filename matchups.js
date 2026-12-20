@@ -85,8 +85,12 @@ function renderWeek(allGames) {
   const groups = [];
   const live = games.filter(g => (liveFor(g) || {}).state === "in");
   if (live.length) groups.push({ label: "Live now", live: true, games: live });
+  // finished games go to a Final group at the bottom, so the next games are on top
+  // (not when every game is over: then the week keeps its day and time groups)
+  let finals = games.filter(g => !live.includes(g) && (isFinal(g) || (liveFor(g) || {}).state === "post"));
+  if (finals.length === games.length - live.length) finals = [];
   const fmtTime = d => d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
-  games.filter(g => !live.includes(g))
+  games.filter(g => !live.includes(g) && !finals.includes(g))
     .slice().sort((a, b) => gameStart(a) - gameStart(b))
     .forEach(g => {
       const d = gameStart(g);
@@ -104,15 +108,16 @@ function renderWeek(allGames) {
     grp.exact = same;   // every game kicks off at the time in the label
     grp.label = `${grp.day}, ${fmtTime(same ? starts[0] : hour)}`;
   });
+  if (finals.length) groups.push({ label: "Final", final: true, games: finals.slice().sort((a, b) => gameStart(a) - gameStart(b)) });
 
   if (typeof EDGE !== "undefined" && EDGE && typeof egGameCard === "function") {
     // the +EDGE look (edge.js): one card per game, in the same day and time groups
-    // one group per day (each card shows its own kickoff time), live games still first
+    // one group per day (each card shows its own kickoff time), live games still first, finals last
     const days = [];
     groups.forEach(grp => {
       const last = days[days.length - 1];
-      if (!grp.live && last && !last.live && last.day === grp.day) last.games = last.games.concat(grp.games);
-      else days.push({ live: grp.live, day: grp.day, label: grp.live ? grp.label : grp.day, games: grp.games.slice() });
+      if (!grp.live && !grp.final && last && !last.live && !last.final && last.day === grp.day) last.games = last.games.concat(grp.games);
+      else days.push({ live: grp.live, final: grp.final, day: grp.day, label: grp.live || grp.final ? grp.label : grp.day, games: grp.games.slice() });
     });
     // the cards are screen only; the old rows below still print, so paper is unchanged
     gameList.innerHTML = `<div class="eg-cards-wrap">` + days.map(grp => `
