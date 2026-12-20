@@ -7,6 +7,8 @@
     {"team": "PHI", "name": "Jonathan Jones", "status": "Active", "until": "2026-12-19", "source": "PhillyVoice inactives Dec 19 3:35 ET (auto, news)"},
     {"team": "PHI", "name": "Mac McWilliams", "status": "Active", "until": "2026-12-19", "source": "PhillyVoice inactives Dec 19 3:35 ET (auto, news)"},
     {"team": "SEA", "name": "Jarran Reed", "status": "Active", "until": "2026-12-19", "source": "Seattle Sports (mynorthwest) inactives Dec 19 3:40 ET (auto, news)"},
-    {"team": "SEA", "name": "Zach Charbonnet", "status": "Active", "until": "2026-12-19", "source": "Seattle Sports (mynorthwest) inactives Dec 19 3:40 ET (auto, news)"}
+    {"team": "SEA", "name": "Zach Charbonnet", "status": "Active", "until": "2026-12-19", "source": "Seattle Sports (mynorthwest) inactives Dec 19 3:40 ET (auto, news)"},
+    {"team": "BUF", "name": "Greg Rousseau", "status": "Inactive", "until": "2026-12-19", "source": "buffalobills.com inactives Dec 19 6:48 ET (auto, news)"},
+    {"team": "CHI", "name": "Hayden Large", "status": "Active", "until": "2026-12-19", "source": "SI.com (Bears On SI) inactives Dec 19 6:55 ET (auto, news)"}
   ]
 }
