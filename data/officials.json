@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T01:02:42+00:00",
+ "generatedAt": "2026-12-20T17:51:16+00:00",
  "source": "ESPN game officials (site summary API, core API as backup); only games nflverse leaves blank",
  "season": 2026,
  "games": {
@@ -855,11 +855,59 @@
    "week": 14,
    "gameday": "2026-12-13"
   },
+  "2026_15_ATL_WAS": {
+   "espnId": "401873127",
+   "referee": "Craig Wrolstad",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
+  "2026_15_BAL_PIT": {
+   "espnId": "401873128",
+   "referee": "Alex Moore",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
   "2026_15_CHI_BUF": {
    "espnId": "401873126",
    "referee": "Carl Cheffers",
    "week": 15,
    "gameday": "2026-12-19"
+  },
+  "2026_15_CIN_CAR": {
+   "espnId": "401873129",
+   "referee": "John Hussey",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
+  "2026_15_CLE_NYG": {
+   "espnId": "401873130",
+   "referee": "Clete Blakeman",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
+  "2026_15_IND_TEN": {
+   "espnId": "401873131",
+   "referee": "Alan Eck",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
+  "2026_15_JAX_HOU": {
+   "espnId": "401873132",
+   "referee": "Clay Martin",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
+  "2026_15_MIA_GB": {
+   "espnId": "401873133",
+   "referee": "Ronald Torbert",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
+  "2026_15_NO_TB": {
+   "espnId": "401873134",
+   "referee": "Shawn Hochuli",
+   "week": 15,
+   "gameday": "2026-12-20"
   },
   "2026_15_SEA_PHI": {
    "espnId": "401873125",
@@ -875,8 +923,8 @@
   }
  },
  "lastRun": {
-  "asked": 60,
-  "found": 31,
+  "asked": 30,
+  "found": 8,
   "failed": []
  }
 }
