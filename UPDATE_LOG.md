@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-20 (10:50 AM ET) — daily refresh, Week 15
+- Commit "Week 15 daily refresh (2026-12-20)". Through Week 14, schedule Week 15 (16 games, no byes; final: SF 31 at LAC 21 Thursday, SEA 25 at PHI 17 and CHI 28 at BUF 34 Saturday; 12 games today, NE@KC Monday). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list)
+- Lines moved vs yesterday's publish (home spread / total): SEA@PHI total 39.5 → 40.5 (closing, game final); ATL@WAS total 41.5 → 43.5; CIN@CAR -3.5/55.5 → -3.0/56.5; CLE@NYG spread 3.0 → 2.5; MIA@GB 14.0/42.5 → 13.5/44.5; NO@TB total 42.5 → 43.5; NYJ@ARI -5.5/43.5 → -4.5/42.5; DEN@LV -7.0/45.5 → -6.5/44.5; DET@MIN 4.5/44.5 → 3.5/45.5; NE@KC total 37.5 → 36.5. Unchanged: SF@LAC, CHI@BUF, BAL@PIT, JAX@HOU, DAL@LA.
+- IND@TEN -1.5/48.5 → 1.5/46.5: favorite flipped back from IND to TEN (flagged; same game flipped the other way on Dec 17).
+- Referees: 3 of 16 Week 15 games assigned (the three finished games: Adrian Hill SF@LAC, Brad Allen SEA@PHI, Carl Cheffers CHI@BUF); the 12 Sunday games and NE@KC are still blank on game day (flagged). Fetch officials Action's latest run (2026-12-20 02:00 UTC) succeeded and data/officials.json updated 2026-12-20 01:02 UTC. Finished 2026 games with a referee: 210 of 211 (145 from ESPN), up from 179 of 209 yesterday.
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-15). All data checks passed (32 teams, ranks 1–32, ATS 201-201, PIT@JAX ATS/O-U by hand: JAX W at -5.5, Under 36 vs 37.5; CHI 27.5 and PHI 18.8 PF/G and records match games.csv; Saquon Barkley and Caleb Williams game logs and PPR points match nflverse; epa.json 32 teams through Week 14 / week 15; Week 14 file all final; Week 15 file matches data.json; no injury keys). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, matchup EPA / Success rows, Head to head, Betting trends, hover popup, prop check "Over 200.5: 11 of 13 games", top-bar search, Weekly Edges game board and five prop tables with the value board's feed, EPA 16 game buttons, Print all and 32-team table, week strip pages for Weeks 12 and 17), no page errors.
+
 ## 2026-12-19 (10:50 AM ET) — daily refresh, Week 15
 - Commit "Week 15 daily refresh (2026-12-19)". Through Week 14, schedule Week 15 (16 games, no byes; SF 31 at LAC 21 final Thursday, SEA@PHI and CHI@BUF are Saturday today, the rest Sunday/Monday). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list)

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:51:48.186313+00:00",
+  "generatedAt": "2026-12-20T15:51:42.101184+00:00",
   "season": 2026,
   "throughWeek": 14,
   "schedule": {
@@ -21,7 +21,7 @@
         "divisional": false,
         "awayQb": "Brock Purdy",
         "homeQb": "Justin Herbert",
-        "referee": null,
+        "referee": "Adrian Hill",
         "awayRest": 4,
         "homeRest": 4,
         "round": null,
@@ -45,16 +45,16 @@
         "gametime": "17:00",
         "away": "Seattle Seahawks",
         "home": "Philadelphia Eagles",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 25,
+        "homeScore": 17,
         "spread": -11.5,
-        "total": 39.5,
+        "total": 40.5,
         "stadium": "Lincoln Financial Field",
         "roof": "outdoors",
         "divisional": false,
         "awayQb": "Sam Darnold",
         "homeQb": "Joe Milton III",
-        "referee": null,
+        "referee": "Brad Allen",
         "awayRest": 6,
         "homeRest": 6,
         "round": null,
@@ -78,8 +78,8 @@
         "gametime": "20:20",
         "away": "Chicago Bears",
         "home": "Buffalo Bills",
-        "awayScore": null,
-        "homeScore": null,
+        "awayScore": 28,
+        "homeScore": 34,
         "spread": 3.0,
         "total": 56.5,
         "stadium": "Highmark Stadium",
@@ -87,7 +87,7 @@
         "divisional": false,
         "awayQb": "Caleb Williams",
         "homeQb": "Josh Allen",
-        "referee": null,
+        "referee": "Carl Cheffers",
         "awayRest": 6,
         "homeRest": 6,
         "round": null,
@@ -114,7 +114,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": 5.5,
-        "total": 41.5,
+        "total": 43.5,
         "stadium": "Northwest Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -179,8 +179,8 @@
         "home": "Carolina Panthers",
         "awayScore": null,
         "homeScore": null,
-        "spread": -3.5,
-        "total": 55.5,
+        "spread": -3.0,
+        "total": 56.5,
         "stadium": "Bank of America Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -212,7 +212,7 @@
         "home": "New York Giants",
         "awayScore": null,
         "homeScore": null,
-        "spread": 3.0,
+        "spread": 2.5,
         "total": 41.5,
         "stadium": "MetLife Stadium",
         "roof": "outdoors",
@@ -245,8 +245,8 @@
         "home": "Tennessee Titans",
         "awayScore": null,
         "homeScore": null,
-        "spread": -1.5,
-        "total": 48.5,
+        "spread": 1.5,
+        "total": 46.5,
         "stadium": "Nissan Stadium",
         "roof": "outdoors",
         "divisional": true,
@@ -311,8 +311,8 @@
         "home": "Green Bay Packers",
         "awayScore": null,
         "homeScore": null,
-        "spread": 14.0,
-        "total": 42.5,
+        "spread": 13.5,
+        "total": 44.5,
         "stadium": "Lambeau Field",
         "roof": "outdoors",
         "divisional": false,
@@ -345,7 +345,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": 6.5,
-        "total": 42.5,
+        "total": 43.5,
         "stadium": "Raymond James Stadium",
         "roof": "outdoors",
         "divisional": true,
@@ -377,8 +377,8 @@
         "home": "Arizona Cardinals",
         "awayScore": null,
         "homeScore": null,
-        "spread": -5.5,
-        "total": 43.5,
+        "spread": -4.5,
+        "total": 42.5,
         "stadium": "State Farm Stadium",
         "roof": null,
         "divisional": false,
@@ -443,8 +443,8 @@
         "home": "Las Vegas Raiders",
         "awayScore": null,
         "homeScore": null,
-        "spread": -7.0,
-        "total": 45.5,
+        "spread": -6.5,
+        "total": 44.5,
         "stadium": "Allegiant Stadium",
         "roof": "dome",
         "divisional": true,
@@ -476,8 +476,8 @@
         "home": "Minnesota Vikings",
         "awayScore": null,
         "homeScore": null,
-        "spread": 4.5,
-        "total": 44.5,
+        "spread": 3.5,
+        "total": 45.5,
         "stadium": "U.S. Bank Stadium",
         "roof": "dome",
         "divisional": true,
@@ -510,7 +510,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": 10.5,
-        "total": 37.5,
+        "total": 36.5,
         "stadium": "GEHA Field at Arrowhead Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -117200,40 +117200,40 @@
   "injuryWeek": null,
   "referees": {
     "Adrian Hill": {
-      "g": 57,
-      "ppg": 45.6,
-      "o": 29,
+      "g": 59,
+      "ppg": 46.3,
+      "o": 31,
       "u": 28,
       "p": 0,
-      "homeWinPct": 49.1,
-      "cur": 10
+      "homeWinPct": 47.5,
+      "cur": 12
     },
     "Alan Eck": {
-      "g": 59,
-      "ppg": 43.9,
-      "o": 27,
+      "g": 61,
+      "ppg": 44.2,
+      "o": 29,
       "u": 32,
       "p": 0,
-      "homeWinPct": 67.8,
-      "cur": 10
+      "homeWinPct": 67.2,
+      "cur": 12
     },
     "Alex Kemp": {
-      "g": 59,
-      "ppg": 44.2,
+      "g": 61,
+      "ppg": 44.0,
       "o": 27,
-      "u": 30,
+      "u": 32,
       "p": 2,
-      "homeWinPct": 52.5,
-      "cur": 10
+      "homeWinPct": 54.1,
+      "cur": 12
     },
     "Alex Moore": {
-      "g": 25,
-      "ppg": 48.8,
-      "o": 14,
-      "u": 11,
+      "g": 27,
+      "ppg": 48.2,
+      "o": 15,
+      "u": 12,
       "p": 0,
-      "homeWinPct": 48.0,
-      "cur": 9
+      "homeWinPct": 48.1,
+      "cur": 11
     },
     "Barry Anderson": {
       "g": 1,
@@ -117245,67 +117245,67 @@
       "cur": 1
     },
     "Bill Vinovich": {
-      "g": 59,
-      "ppg": 45.8,
+      "g": 61,
+      "ppg": 45.1,
       "o": 30,
-      "u": 28,
+      "u": 30,
       "p": 1,
-      "homeWinPct": 37.3,
-      "cur": 10
+      "homeWinPct": 36.1,
+      "cur": 12
     },
     "Brad Allen": {
-      "g": 56,
-      "ppg": 45.6,
-      "o": 29,
-      "u": 27,
-      "p": 0,
-      "homeWinPct": 58.9,
-      "cur": 10
-    },
-    "Brad Rogers": {
-      "g": 59,
-      "ppg": 42.9,
-      "o": 28,
-      "u": 31,
-      "p": 0,
-      "homeWinPct": 62.7,
-      "cur": 11
-    },
-    "Carl Cheffers": {
       "g": 58,
-      "ppg": 44.6,
+      "ppg": 45.4,
       "o": 30,
       "u": 28,
       "p": 0,
-      "homeWinPct": 62.1,
-      "cur": 11
+      "homeWinPct": 58.6,
+      "cur": 12
     },
-    "Clay Martin": {
-      "g": 59,
-      "ppg": 45.5,
-      "o": 29,
-      "u": 29,
-      "p": 1,
-      "homeWinPct": 49.2,
-      "cur": 11
-    },
-    "Clete Blakeman": {
-      "g": 59,
-      "ppg": 43.6,
-      "o": 27,
-      "u": 32,
+    "Brad Rogers": {
+      "g": 61,
+      "ppg": 42.7,
+      "o": 28,
+      "u": 33,
       "p": 0,
-      "homeWinPct": 55.9,
-      "cur": 11
+      "homeWinPct": 62.3,
+      "cur": 13
     },
-    "Craig Wrolstad": {
-      "g": 60,
-      "ppg": 45.5,
-      "o": 32,
+    "Carl Cheffers": {
+      "g": 59,
+      "ppg": 44.9,
+      "o": 31,
       "u": 28,
       "p": 0,
-      "homeWinPct": 56.7,
-      "cur": 10
+      "homeWinPct": 62.7,
+      "cur": 12
+    },
+    "Clay Martin": {
+      "g": 61,
+      "ppg": 45.4,
+      "o": 30,
+      "u": 30,
+      "p": 1,
+      "homeWinPct": 50.8,
+      "cur": 13
+    },
+    "Clete Blakeman": {
+      "g": 60,
+      "ppg": 43.8,
+      "o": 28,
+      "u": 32,
+      "p": 0,
+      "homeWinPct": 55.0,
+      "cur": 12
+    },
+    "Craig Wrolstad": {
+      "g": 62,
+      "ppg": 45.7,
+      "o": 34,
+      "u": 28,
+      "p": 0,
+      "homeWinPct": 56.5,
+      "cur": 12
     },
     "Don Willard": {
       "g": 2,
@@ -117326,22 +117326,22 @@
       "cur": 1
     },
     "John Hussey": {
-      "g": 57,
-      "ppg": 47.8,
-      "o": 31,
+      "g": 59,
+      "ppg": 48.2,
+      "o": 33,
       "u": 25,
       "p": 1,
-      "homeWinPct": 64.9,
-      "cur": 9
+      "homeWinPct": 66.1,
+      "cur": 11
     },
     "Land Clark": {
-      "g": 59,
-      "ppg": 45.2,
-      "o": 33,
+      "g": 61,
+      "ppg": 46.0,
+      "o": 35,
       "u": 26,
       "p": 0,
-      "homeWinPct": 30.5,
-      "cur": 11
+      "homeWinPct": 31.1,
+      "cur": 13
     },
     "Ron Torbert": {
       "g": 52,
@@ -117353,40 +117353,40 @@
       "cur": 4
     },
     "Ronald Torbert": {
-      "g": 6,
-      "ppg": 52.2,
-      "o": 4,
-      "u": 2,
+      "g": 8,
+      "ppg": 49.5,
+      "o": 5,
+      "u": 3,
       "p": 0,
-      "homeWinPct": 33.3,
-      "cur": 6
+      "homeWinPct": 50.0,
+      "cur": 8
     },
     "Scott Novak": {
-      "g": 60,
+      "g": 62,
       "ppg": 45.7,
-      "o": 32,
-      "u": 28,
+      "o": 33,
+      "u": 29,
       "p": 0,
-      "homeWinPct": 53.3,
-      "cur": 11
+      "homeWinPct": 53.2,
+      "cur": 13
     },
     "Shawn Hochuli": {
-      "g": 58,
+      "g": 59,
       "ppg": 45.2,
-      "o": 26,
+      "o": 27,
       "u": 32,
       "p": 0,
-      "homeWinPct": 56.9,
-      "cur": 10
+      "homeWinPct": 57.6,
+      "cur": 11
     },
     "Shawn Smith": {
-      "g": 57,
-      "ppg": 46.4,
-      "o": 31,
+      "g": 59,
+      "ppg": 46.6,
+      "o": 33,
       "u": 26,
       "p": 0,
-      "homeWinPct": 54.4,
-      "cur": 11
+      "homeWinPct": 55.9,
+      "cur": 13
     },
     "Tra Blake": {
       "g": 32,
@@ -117403,13 +117403,13 @@
     "ratings": "computed",
     "ratingsThroughWeek": 14,
     "referees": {
-      "finishedGames": 209,
-      "finishedWithReferee": 179,
-      "fromEspn": 114,
+      "finishedGames": 211,
+      "finishedWithReferee": 210,
+      "fromEspn": 145,
       "weekGames": 16,
-      "weekAssigned": 0,
-      "weekStarted": 1,
-      "weekStartedAssigned": 0
+      "weekAssigned": 3,
+      "weekStarted": 3,
+      "weekStartedAssigned": 3
     }
   },
   "leagueAverage": {
