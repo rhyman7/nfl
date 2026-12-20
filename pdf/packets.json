@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 15 Matchup Report",
  "dataGeneratedAt": "2026-12-20T15:51:42.101184+00:00",
- "generatedAt": "2026-12-20T21:36:11Z",
+ "generatedAt": "2026-12-20T22:58:07Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -52,12 +52,11 @@
     ],
     "epa": [
      3
-    ],
-    "value": [
-     0
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_BAL_PIT",
@@ -73,12 +72,11 @@
     ],
     "epa": [
      4
-    ],
-    "value": [
-     1
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_CIN_CAR",
@@ -94,12 +92,11 @@
     ],
     "epa": [
      5
-    ],
-    "value": [
-     2
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_CLE_NYG",
@@ -115,12 +112,11 @@
     ],
     "epa": [
      6
-    ],
-    "value": [
-     3
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_IND_TEN",
@@ -136,12 +132,11 @@
     ],
     "epa": [
      7
-    ],
-    "value": [
-     4
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_JAX_HOU",
@@ -157,12 +152,11 @@
     ],
     "epa": [
      8
-    ],
-    "value": [
-     5
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_MIA_GB",
@@ -178,12 +172,11 @@
     ],
     "epa": [
      9
-    ],
-    "value": [
-     6
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_NO_TB",
@@ -199,12 +192,11 @@
     ],
     "epa": [
      10
-    ],
-    "value": [
-     7
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_NYJ_ARI",
@@ -222,7 +214,7 @@
      11
     ],
     "value": [
-     8
+     0
     ]
    },
    "missing": []
@@ -243,7 +235,7 @@
      12
     ],
     "value": [
-     9
+     1
     ]
    },
    "missing": []
@@ -264,7 +256,7 @@
      13
     ],
     "value": [
-     10
+     2
     ]
    },
    "missing": []
@@ -285,7 +277,7 @@
      14
     ],
     "value": [
-     11
+     3
     ]
    },
    "missing": []
@@ -306,7 +298,7 @@
      15
     ],
     "value": [
-     12
+     4
     ]
    },
    "missing": []
