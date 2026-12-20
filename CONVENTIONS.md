@@ -122,6 +122,16 @@ has its own CONVENTIONS.md; the shared rules below are the same in both files.
   in the same order. A game shows when either team matches. Divisions are the `DIVISIONS` map
   in `matchups.js` (by `abbr`); update it if a team's abbreviation changes.
 
+## Game order: finished games last (Dec 20, 2026)
+
+- This Week's Matchups shows live games first ("Live now"), then the games still to play by
+  kickoff, then a **Final** group with every finished game (by kickoff). A game is finished when
+  ESPN's live feed says so (`state === "post"`) or the data file has its final score. It moves
+  down as soon as the live feed marks it over. When every game shown is over (a past week), there
+  is no Final group and the week keeps its day and time groups. The +EDGE cards and the printed
+  rows use the same order. Ryan's call, Dec 20, 2026. Same rule on the CFB site (its Playoff tab
+  too) and on both basketball sites: change all four together.
+
 ## The shared page frame (Nov 28, 2026)
 
 Step 3 of the one-page-frame plan (CFB/NFL Model project doc `claude/plan-one-page-frame-2026-11-28.md`).
@@ -765,7 +775,7 @@ a time.
   games are being picked for packets (`packets.js` ticks `.game-row`). Check any change by printing
   a matchup and This Week's Matchups to PDF against `main` (they must match pixel for pixel).
 - **This Week's Matchups:** one card per game (`egGameCard()`), grouped by day only (the card has the
-  kickoff time), live games first. A card shows each side's spread or score, then before kickoff
+  kickoff time), live games first, finished games last (see "Game order"). A card shows each side's spread or score, then before kickoff
   the +EDGE win chance (the board's `win.adj`), the +EDGE line (the board's feed, as the old row's
   "Board") and the total, then the stadium, the forecast or Indoors, and Division game.
 - **The matchup page** (this week only; other weeks are as before) gets, under the header and box

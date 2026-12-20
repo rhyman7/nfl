@@ -7,7 +7,7 @@ A static GitHub Pages site. Sister site: the [CFB Matchup Dashboard](https://git
 ## Pages
 
 - **This Week's Matchups** (`index.html`) — a board with one row per game in the current
-  week, grouped by kickoff time. Each row has both teams (a block in the team's color,
+  week, grouped by kickoff time (live games first, finished games last). Each row has both teams (a block in the team's color,
   record and points per game), the spread, the total, implied team totals and the venue,
   in fixed columns so the lines read straight down. A spread or total that has moved
   shows what it opened at underneath. The venue line carries the kickoff forecast
