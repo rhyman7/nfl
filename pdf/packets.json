@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 15 Matchup Report",
  "dataGeneratedAt": "2026-12-20T15:51:42.101184+00:00",
- "generatedAt": "2026-12-20T23:53:30Z",
+ "generatedAt": "2026-12-21T03:01:13Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -212,12 +212,11 @@
     ],
     "epa": [
      11
-    ],
-    "value": [
-     0
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_DAL_LA",
@@ -233,12 +232,11 @@
     ],
     "epa": [
      12
-    ],
-    "value": [
-     1
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_DEN_LV",
@@ -254,12 +252,11 @@
     ],
     "epa": [
      13
-    ],
-    "value": [
-     2
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_DET_MIN",
@@ -277,7 +274,7 @@
      14
     ],
     "value": [
-     3
+     0
     ]
    },
    "missing": []
@@ -298,7 +295,7 @@
      15
     ],
     "value": [
-     4
+     1
     ]
    },
    "missing": []
