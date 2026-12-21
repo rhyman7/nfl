@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 15 Matchup Report",
  "dataGeneratedAt": "2026-12-20T15:51:42.101184+00:00",
- "generatedAt": "2026-12-21T05:37:01Z",
+ "generatedAt": "2026-12-21T15:13:16Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -21,20 +21,19 @@
   "best": [
    15,
    16,
-   17,
-   18
+   17
   ],
   "td": [
-   19,
-   20
+   18,
+   19
   ],
   "floors": [
-   21,
-   22
+   20,
+   21
   ],
   "bye": [
-   23,
-   24
+   22,
+   23
   ]
  },
  "games": [
@@ -272,12 +271,11 @@
     ],
     "epa": [
      14
-    ],
-    "value": [
-     0
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_15_NE_KC",
@@ -295,7 +293,7 @@
      15
     ],
     "value": [
-     1
+     0
     ]
    },
    "missing": []
