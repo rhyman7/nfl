@@ -4,6 +4,14 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-21 (10:50 AM ET) — daily refresh, Week 15
+- Commit "Week 15 daily refresh (2026-12-21)". Through Week 14, schedule Week 15 (16 games, no byes; 15 final, NE@KC is Monday night tonight). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, teams at about 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
+- Lines moved vs yesterday's publish (home spread / total), all closing lines of finished games: CIN@CAR spread -3.0 → -3.5; CLE@NYG total 41.5 → 40.5; IND@TEN total 46.5 → 47.5; MIA@GB total 44.5 → 45.5; NYJ@ARI total 42.5 → 43.5; DAL@LA spread 3.5 → 4.5; DET@MIN total 45.5 → 47.5. Unchanged: SF@LAC, SEA@PHI, CHI@BUF, ATL@WAS, BAL@PIT, JAX@HOU, NO@TB, DEN@LV, and tonight's NE@KC (10.5/36.5).
+- Referees: 15 of 16 Week 15 games assigned (every finished game); tonight's NE@KC is still blank (flagged). Fetch officials Action's latest run (2026-12-21 02:22 UTC) succeeded and updated data/officials.json. Finished 2026 games with a referee: 222 of 223 (157 from ESPN); the one missing is NE@LAC, Week 12.
+- data/capped.json and data/epa.json: only generatedAt changed, not committed.
+- lineOpen unchanged (set 2026-12-15). All data checks passed (32 teams, ranks 1–32, ATS 201-201, KC@CIN ATS/O-U by hand: CIN W at +2.5, Over 50 vs 49.5; every team's record, PPG and ATS match games.csv; every listed player's game count and PPR points match nflverse; epa.json 32 teams through Week 14 / week 15; Week 14 file all final; Week 15 file matches data.json; no injury keys). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, NE@KC matchup EPA / Success rows, Head to head, Betting trends, hover popup, prop check "Over 20.5: 10 of 10 games", top-bar search, Weekly Edges game board and five prop blocks, EPA 16 game buttons, Print all and 32-team table, week strip pages for Weeks 12 and 17), no page errors. Only NE@KC is left to play, so four of the five Weekly Edges prop blocks show their "nobody above his average" note.
+
 ## 2026-12-20 (10:50 AM ET) — daily refresh, Week 15
 - Commit "Week 15 daily refresh (2026-12-20)". Through Week 14, schedule Week 15 (16 games, no byes; final: SF 31 at LAC 21 Thursday, SEA 25 at PHI 17 and CHI 28 at BUF 34 Saturday; 12 games today, NE@KC Monday). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list)
