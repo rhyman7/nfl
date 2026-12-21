@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:51:16+00:00",
+ "generatedAt": "2026-12-21T02:22:22+00:00",
  "source": "ESPN game officials (site summary API, core API as backup); only games nflverse leaves blank",
  "season": 2026,
  "games": {
@@ -885,6 +885,24 @@
    "week": 15,
    "gameday": "2026-12-20"
   },
+  "2026_15_DAL_LA": {
+   "espnId": "401873136",
+   "referee": "Land Clark",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
+  "2026_15_DEN_LV": {
+   "espnId": "401873137",
+   "referee": "Bill Vinovich",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
+  "2026_15_DET_MIN": {
+   "espnId": "401873138",
+   "referee": "Alex Kemp",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
   "2026_15_IND_TEN": {
    "espnId": "401873131",
    "referee": "Alan Eck",
@@ -909,6 +927,12 @@
    "week": 15,
    "gameday": "2026-12-20"
   },
+  "2026_15_NYJ_ARI": {
+   "espnId": "401873135",
+   "referee": "Scott Novak",
+   "week": 15,
+   "gameday": "2026-12-20"
+  },
   "2026_15_SEA_PHI": {
    "espnId": "401873125",
    "referee": "Brad Allen",
@@ -923,8 +947,8 @@
   }
  },
  "lastRun": {
-  "asked": 30,
-  "found": 8,
+  "asked": 22,
+  "found": 4,
   "failed": []
  }
 }
