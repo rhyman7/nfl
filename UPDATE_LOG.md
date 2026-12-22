@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-22 (10:50 AM ET) — new-week update, Week 16
+- Commit "Week 16 data update (through Week 15, 2026)". Through Week 15, schedule Week 16 (16 games, no byes; HOU@PHI Thursday Dec 24, three Christmas games Friday, CIN@IND and WAS@MIN Saturday, nine Sunday, NYG@DET Monday). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
+- Referees: 0 of 16 Week 16 games assigned (normal on Tuesday). Finished 2026 games with a referee: 223 of 224 (158 from ESPN); the one missing is still NE@LAC, Week 12. Week 15's NE@KC now has its referee.
+- PFR passing check (Exa): Burrow 14 G/4016, Love 14/3877, Goff 14/3740, Purdy 13/3476 and Allen 14/3377 match. Mahomes: PFR 13 G/3441 vs nflverse 14 G/3550; PFR hasn't added Monday night's NE@KC yet (published the nflverse values).
+- Weekly Edges prop tables hidden in the headless test: the value board's Week 16 feed isn't published yet (they come back once it is).
+- lineOpen set 2026-12-22 (home spread / total; positive = home favored): HOU@PHI -7.0/36.5; GB@CHI 3.5/49.5; BUF@DEN -3.0/52.5; LA@SEA 3.5/40.5; CIN@IND -7.0/53.5; WAS@MIN 7.0/42.5; ARI@NO 6.0/44.5; CAR@PIT -3.0/42.5; CLE@BAL 3.0/41.5; LAC@MIA -4.5/41.5; NE@NYJ 1.5/40.5; TB@ATL -3.0/42.5; TEN@LV 2.5/51.5; SF@KC -3.0/47.5; JAX@DAL -3.5/54.5; NYG@DET 6.0/49.5.
+- All data checks passed (32 teams, ranks 1–32, ATS 217-217, NE@KC ATS/O-U by hand: KC L at -10.5 (20-23), Over 43 vs 36.5; DET 28.6 and NYJ 21.5 PF/G and records (11-3, 5-9) match games.csv; Jahmyr Gibbs (13 games, 383.1 PPR) and Jaxon Smith-Njigba (14, 354.8) match nflverse; epa.json 32 teams through Week 15 / week 16; Week 15 file all final; Week 16 file matches data.json; no injury keys). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, NYG@DET matchup EPA / Success rows, Head to head, Betting trends, hover popup, prop check "Over 80.5: 9 of 13 games", top-bar search, Weekly Edges game board, EPA 16 game buttons, Print all and 32-team table, week strip pages for Weeks 14 and 17), no page errors.
+
 ## 2026-12-21 (10:50 AM ET) — daily refresh, Week 15
 - Commit "Week 15 daily refresh (2026-12-21)". Through Week 14, schedule Week 15 (16 games, no byes; 15 final, NE@KC is Monday night tonight). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, teams at about 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
