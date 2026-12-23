@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:51:56.225976+00:00",
+  "generatedAt": "2026-12-23T15:51:40.249273+00:00",
   "season": 2026,
   "throughWeek": 15,
   "schedule": {
@@ -48,7 +48,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": 3.5,
-        "total": 49.5,
+        "total": 47.5,
         "stadium": "Soldier Field",
         "roof": "outdoors",
         "divisional": true,
@@ -246,7 +246,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": -3.0,
-        "total": 42.5,
+        "total": 43.5,
         "stadium": "Acrisure Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -279,7 +279,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": 3.0,
-        "total": 41.5,
+        "total": 40.5,
         "stadium": "M&T Bank Stadium",
         "roof": "outdoors",
         "divisional": true,
@@ -383,7 +383,7 @@
         "roof": null,
         "divisional": true,
         "awayQb": "Baker Mayfield",
-        "homeQb": "Andy Dalton",
+        "homeQb": "Daniel Jones",
         "referee": null,
         "awayRest": 7,
         "homeRest": 7,
@@ -444,7 +444,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": -3.0,
-        "total": 47.5,
+        "total": 46.5,
         "stadium": "GEHA Field at Arrowhead Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -509,8 +509,8 @@
         "home": "Detroit Lions",
         "awayScore": null,
         "homeScore": null,
-        "spread": 6.0,
-        "total": 49.5,
+        "spread": 5.5,
+        "total": 50.5,
         "stadium": "Ford Field",
         "roof": "dome",
         "divisional": false,
@@ -2809,8 +2809,8 @@
             "rank": 19
           },
           "pressureRate": {
-            "v": 21.9,
-            "rank": 22
+            "v": 23.7,
+            "rank": 23
           }
         },
         "def": {
@@ -2847,7 +2847,7 @@
             "rank": 22
           },
           "pressureRate": {
-            "v": 18.0,
+            "v": 18.8,
             "rank": 30
           }
         },
@@ -5232,7 +5232,7 @@
             "rank": 9
           },
           "pressureRate": {
-            "v": 14.2,
+            "v": 15.7,
             "rank": 1
           }
         },
@@ -5270,8 +5270,8 @@
             "rank": 27
           },
           "pressureRate": {
-            "v": 24.8,
-            "rank": 10
+            "v": 25.5,
+            "rank": 9
           }
         },
         "rzTrips": 49,
@@ -7756,8 +7756,8 @@
             "rank": 17
           },
           "pressureRate": {
-            "v": 22.4,
-            "rank": 23
+            "v": 23.4,
+            "rank": 21
           }
         },
         "def": {
@@ -7794,7 +7794,7 @@
             "rank": 12
           },
           "pressureRate": {
-            "v": 21.5,
+            "v": 23.4,
             "rank": 19
           }
         },
@@ -10168,7 +10168,7 @@
           },
           "pressureRate": {
             "v": 17.7,
-            "rank": 4
+            "rank": 3
           }
         },
         "def": {
@@ -10206,7 +10206,7 @@
           },
           "pressureRate": {
             "v": 25.5,
-            "rank": 4
+            "rank": 10
           }
         },
         "rzTrips": 70,
@@ -12593,7 +12593,7 @@
             "rank": 21
           },
           "pressureRate": {
-            "v": 27.7,
+            "v": 28.6,
             "rank": 32
           }
         },
@@ -12631,8 +12631,8 @@
             "rank": 29
           },
           "pressureRate": {
-            "v": 21.8,
-            "rank": 18
+            "v": 22.5,
+            "rank": 23
           }
         },
         "rzTrips": 66,
@@ -14981,7 +14981,7 @@
           },
           "pressureRate": {
             "v": 20.1,
-            "rank": 14
+            "rank": 10
           }
         },
         "def": {
@@ -15019,7 +15019,7 @@
           },
           "pressureRate": {
             "v": 25.0,
-            "rank": 8
+            "rank": 12
           }
         },
         "rzTrips": 71,
@@ -17428,8 +17428,8 @@
             "rank": 7
           },
           "pressureRate": {
-            "v": 22.9,
-            "rank": 25
+            "v": 23.8,
+            "rank": 24
           }
         },
         "def": {
@@ -17466,8 +17466,8 @@
             "rank": 15
           },
           "pressureRate": {
-            "v": 25.2,
-            "rank": 6
+            "v": 26.2,
+            "rank": 5
           }
         },
         "rzTrips": 65,
@@ -19809,8 +19809,8 @@
             "rank": 31
           },
           "pressureRate": {
-            "v": 22.6,
-            "rank": 24
+            "v": 24.9,
+            "rank": 26
           }
         },
         "def": {
@@ -19847,8 +19847,8 @@
             "rank": 7
           },
           "pressureRate": {
-            "v": 23.2,
-            "rank": 13
+            "v": 24.7,
+            "rank": 15
           }
         },
         "rzTrips": 50,
@@ -22298,8 +22298,8 @@
             "rank": 3
           },
           "pressureRate": {
-            "v": 20.3,
-            "rank": 16
+            "v": 21.0,
+            "rank": 15
           }
         },
         "def": {
@@ -22336,8 +22336,8 @@
             "rank": 14
           },
           "pressureRate": {
-            "v": 25.3,
-            "rank": 5
+            "v": 25.9,
+            "rank": 7
           }
         },
         "rzTrips": 63,
@@ -24657,8 +24657,8 @@
             "rank": 2
           },
           "pressureRate": {
-            "v": 17.8,
-            "rank": 5
+            "v": 19.6,
+            "rank": 6
           }
         },
         "def": {
@@ -24695,8 +24695,8 @@
             "rank": 8
           },
           "pressureRate": {
-            "v": 25.0,
-            "rank": 9
+            "v": 27.0,
+            "rank": 3
           }
         },
         "rzTrips": 55,
@@ -27140,8 +27140,8 @@
             "rank": 11
           },
           "pressureRate": {
-            "v": 17.7,
-            "rank": 3
+            "v": 19.9,
+            "rank": 9
           }
         },
         "def": {
@@ -27178,8 +27178,8 @@
             "rank": 2
           },
           "pressureRate": {
-            "v": 21.8,
-            "rank": 17
+            "v": 25.0,
+            "rank": 13
           }
         },
         "rzTrips": 66,
@@ -29534,8 +29534,8 @@
             "rank": 12
           },
           "pressureRate": {
-            "v": 19.5,
-            "rank": 13
+            "v": 20.6,
+            "rank": 12
           }
         },
         "def": {
@@ -29572,8 +29572,8 @@
             "rank": 11
           },
           "pressureRate": {
-            "v": 20.9,
-            "rank": 22
+            "v": 23.4,
+            "rank": 18
           }
         },
         "rzTrips": 62,
@@ -32008,8 +32008,8 @@
             "rank": 8
           },
           "pressureRate": {
-            "v": 19.4,
-            "rank": 12
+            "v": 21.7,
+            "rank": 16
           }
         },
         "def": {
@@ -32046,8 +32046,8 @@
             "rank": 4
           },
           "pressureRate": {
-            "v": 25.1,
-            "rank": 7
+            "v": 25.9,
+            "rank": 8
           }
         },
         "rzTrips": 54,
@@ -34484,8 +34484,8 @@
             "rank": 16
           },
           "pressureRate": {
-            "v": 21.8,
-            "rank": 21
+            "v": 23.4,
+            "rank": 22
           }
         },
         "def": {
@@ -34522,8 +34522,8 @@
             "rank": 9
           },
           "pressureRate": {
-            "v": 20.7,
-            "rank": 25
+            "v": 23.3,
+            "rank": 20
           }
         },
         "rzTrips": 44,
@@ -36994,8 +36994,8 @@
             "rank": 5
           },
           "pressureRate": {
-            "v": 18.8,
-            "rank": 9
+            "v": 19.7,
+            "rank": 7
           }
         },
         "def": {
@@ -37032,8 +37032,8 @@
             "rank": 30
           },
           "pressureRate": {
-            "v": 22.1,
-            "rank": 15
+            "v": 24.5,
+            "rank": 16
           }
         },
         "rzTrips": 62,
@@ -37525,11 +37525,11 @@
       },
       "eff": {
         "off": {
-          "epa": 0.09,
-          "sr": 48.1,
+          "epa": 0.089,
+          "sr": 48.0,
           "passEpa": 0.127,
-          "rushEpa": 0.033,
-          "plays": 890,
+          "rushEpa": 0.032,
+          "plays": 889,
           "epaRank": 7,
           "srRank": 7
         },
@@ -39426,7 +39426,7 @@
           },
           "pressureRate": {
             "v": 18.7,
-            "rank": 8
+            "rank": 4
           }
         },
         "def": {
@@ -39464,7 +39464,7 @@
           },
           "pressureRate": {
             "v": 19.3,
-            "rank": 28
+            "rank": 29
           }
         },
         "rzTrips": 60,
@@ -39475,7 +39475,7 @@
       },
       "pace": {
         "ppg": {
-          "v": 63.6,
+          "v": 63.5,
           "rank": 18
         },
         "spp": {
@@ -41843,7 +41843,7 @@
             "rank": 6
           },
           "pressureRate": {
-            "v": 15.9,
+            "v": 16.4,
             "rank": 2
           }
         },
@@ -41881,7 +41881,7 @@
             "rank": 28
           },
           "pressureRate": {
-            "v": 17.7,
+            "v": 18.5,
             "rank": 31
           }
         },
@@ -44301,7 +44301,7 @@
           },
           "pressureRate": {
             "v": 24.6,
-            "rank": 29
+            "rank": 25
           }
         },
         "def": {
@@ -44339,7 +44339,7 @@
           },
           "pressureRate": {
             "v": 20.8,
-            "rank": 24
+            "rank": 27
           }
         },
         "rzTrips": 44,
@@ -46746,8 +46746,8 @@
             "rank": 22
           },
           "pressureRate": {
-            "v": 24.0,
-            "rank": 27
+            "v": 26.0,
+            "rank": 28
           }
         },
         "def": {
@@ -46784,8 +46784,8 @@
             "rank": 21
           },
           "pressureRate": {
-            "v": 24.4,
-            "rank": 11
+            "v": 26.3,
+            "rank": 4
           }
         },
         "rzTrips": 62,
@@ -49285,8 +49285,8 @@
             "rank": 30
           },
           "pressureRate": {
-            "v": 24.3,
-            "rank": 28
+            "v": 26.8,
+            "rank": 30
           }
         },
         "def": {
@@ -49323,8 +49323,8 @@
             "rank": 31
           },
           "pressureRate": {
-            "v": 21.9,
-            "rank": 16
+            "v": 23.2,
+            "rank": 21
           }
         },
         "rzTrips": 38,
@@ -51667,8 +51667,8 @@
             "rank": 23
           },
           "pressureRate": {
-            "v": 19.2,
-            "rank": 11
+            "v": 22.9,
+            "rank": 20
           }
         },
         "def": {
@@ -51698,14 +51698,14 @@
           },
           "expRush": {
             "v": 10.0,
-            "rank": 25
+            "rank": 24
           },
           "sackRate": {
             "v": 10.2,
             "rank": 1
           },
           "pressureRate": {
-            "v": 32.8,
+            "v": 35.4,
             "rank": 1
           }
         },
@@ -52218,12 +52218,12 @@
         },
         "def": {
           "epa": 0.008,
-          "sr": 43.9,
+          "sr": 43.8,
           "passEpa": 0.058,
-          "rushEpa": -0.065,
-          "plays": 891,
+          "rushEpa": -0.066,
+          "plays": 890,
           "epaRank": 14,
-          "srRank": 14
+          "srRank": 13
         }
       },
       "games": [
@@ -54174,7 +54174,7 @@
           },
           "pressureRate": {
             "v": 20.7,
-            "rank": 17
+            "rank": 13
           }
         },
         "def": {
@@ -54212,7 +54212,7 @@
           },
           "pressureRate": {
             "v": 20.9,
-            "rank": 23
+            "rank": 26
           }
         },
         "rzTrips": 53,
@@ -56572,7 +56572,7 @@
             "rank": 20
           },
           "pressureRate": {
-            "v": 21.2,
+            "v": 22.4,
             "rank": 19
           }
         },
@@ -56610,8 +56610,8 @@
             "rank": 10
           },
           "pressureRate": {
-            "v": 21.2,
-            "rank": 21
+            "v": 23.8,
+            "rank": 17
           }
         },
         "rzTrips": 54,
@@ -58993,8 +58993,8 @@
             "rank": 26
           },
           "pressureRate": {
-            "v": 20.8,
-            "rank": 18
+            "v": 22.0,
+            "rank": 17
           }
         },
         "def": {
@@ -59031,8 +59031,8 @@
             "rank": 24
           },
           "pressureRate": {
-            "v": 19.3,
-            "rank": 29
+            "v": 22.1,
+            "rank": 24
           }
         },
         "rzTrips": 51,
@@ -61450,8 +61450,8 @@
             "rank": 25
           },
           "pressureRate": {
-            "v": 21.4,
-            "rank": 20
+            "v": 22.3,
+            "rank": 18
           }
         },
         "def": {
@@ -61488,7 +61488,7 @@
             "rank": 4
           },
           "pressureRate": {
-            "v": 22.7,
+            "v": 24.9,
             "rank": 14
           }
         },
@@ -63871,7 +63871,7 @@
           },
           "pressureRate": {
             "v": 25.0,
-            "rank": 30
+            "rank": 27
           }
         },
         "def": {
@@ -63909,7 +63909,7 @@
           },
           "pressureRate": {
             "v": 20.1,
-            "rank": 26
+            "rank": 28
           }
         },
         "rzTrips": 43,
@@ -66261,8 +66261,8 @@
             "rank": 18
           },
           "pressureRate": {
-            "v": 18.3,
-            "rank": 6
+            "v": 19.8,
+            "rank": 8
           }
         },
         "def": {
@@ -66299,7 +66299,7 @@
             "rank": 13
           },
           "pressureRate": {
-            "v": 16.2,
+            "v": 17.3,
             "rank": 32
           }
         },
@@ -69259,7 +69259,7 @@
           "rushEpa": -0.1,
           "plays": 914,
           "epaRank": 8,
-          "srRank": 13
+          "srRank": 14
         }
       },
       "games": [
@@ -71272,7 +71272,7 @@
           },
           "pressureRate": {
             "v": 19.1,
-            "rank": 10
+            "rank": 5
           }
         },
         "def": {
@@ -71310,7 +71310,7 @@
           },
           "pressureRate": {
             "v": 26.2,
-            "rank": 3
+            "rank": 6
           }
         },
         "rzTrips": 67,
@@ -73679,8 +73679,8 @@
             "rank": 28
           },
           "pressureRate": {
-            "v": 18.4,
-            "rank": 7
+            "v": 20.2,
+            "rank": 11
           }
         },
         "def": {
@@ -73717,8 +73717,8 @@
             "rank": 26
           },
           "pressureRate": {
-            "v": 19.8,
-            "rank": 27
+            "v": 21.6,
+            "rank": 25
           }
         },
         "rzTrips": 56,
@@ -76210,8 +76210,8 @@
             "rank": 13
           },
           "pressureRate": {
-            "v": 23.9,
-            "rank": 26
+            "v": 26.2,
+            "rank": 29
           }
         },
         "def": {
@@ -76248,8 +76248,8 @@
             "rank": 25
           },
           "pressureRate": {
-            "v": 21.4,
-            "rank": 20
+            "v": 22.9,
+            "rank": 22
           }
         },
         "rzTrips": 49,
@@ -78647,8 +78647,8 @@
             "rank": 15
           },
           "pressureRate": {
-            "v": 20.1,
-            "rank": 15
+            "v": 20.9,
+            "rank": 14
           }
         },
         "def": {
@@ -78685,8 +78685,8 @@
             "rank": 32
           },
           "pressureRate": {
-            "v": 23.9,
-            "rank": 12
+            "v": 25.1,
+            "rank": 11
           }
         },
         "rzTrips": 50,

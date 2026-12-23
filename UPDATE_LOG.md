@@ -4,6 +4,16 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-23 (10:50 AM ET) — daily refresh, Week 16
+- Commit "Week 16 daily refresh (2026-12-23)". Through Week 15, schedule Week 16 (16 games, no byes; HOU@PHI Thursday is the first game). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
+- Lines moved vs yesterday's publish (home spread / total): GB@CHI total 49.5 → 47.5; CAR@PIT total 42.5 → 43.5; CLE@BAL total 41.5 → 40.5; SF@KC total 47.5 → 46.5; NYG@DET 6.0/49.5 → 5.5/50.5. The other 11 games unchanged.
+- TB@ATL: ATL's listed starter changed from Andy Dalton to Daniel Jones (nflverse games file).
+- nflverse revised the 2026 play-by-play overnight: every team's pressure rate (situ) moved by up to about 3 points, with rank changes; one NE@KC play dropped (KC off 890 → 889 plays, EPA 0.090 → 0.089; NE def SR 43.9 → 43.8). Published the new values.
+- Referees: 0 of 16 Week 16 games assigned (fine on Wednesday). Finished 2026 games with a referee: 223 of 224 (158 from ESPN); the one missing is still NE@LAC, Week 12.
+- Weekly Edges prop tables still hidden in the headless test: the value board's Week 16 feed isn't published yet.
+- lineOpen unchanged (set 2026-12-22). All data checks passed (32 teams, ranks 1–32, ATS 217-217, every schedule game has espnId/start/city/lat/lon/indoor/lineOpen; records, PPG, betting and game logs identical to yesterday's verified publish; epa.json 32 teams through Week 15 / week 16; Week 15 file all final; Week 16 file matches data.json; no injury keys). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, NYG@DET matchup EPA / Success rows, Head to head, Betting trends, hover popup, prop check "Over 20.5: 9 of 10 games", top-bar search, Weekly Edges game board, EPA Print all and ratings table, week strip pages for Weeks 14 and 17), no page errors.
+
 ## 2026-12-22 (10:50 AM ET) — new-week update, Week 16
 - Commit "Week 16 data update (through Week 15, 2026)". Through Week 15, schedule Week 16 (16 games, no byes; HOU@PHI Thursday Dec 24, three Christmas games Friday, CIN@IND and WAS@MIN Saturday, nine Sunday, NYG@DET Monday). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
