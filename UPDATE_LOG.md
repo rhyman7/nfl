@@ -4,6 +4,16 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-24 (10:50 AM ET) — daily refresh, Week 16
+- Commit "Week 16 daily refresh (2026-12-24)". Through Week 15, schedule Week 16 (16 games, no byes; HOU@PHI tonight is the first game). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
+- Lines moved vs yesterday's publish (home spread / total): HOU@PHI -7.0/36.5 → -6.5/35.5; GB@CHI total 47.5 → 48.5; LA@SEA total 40.5 → 39.5; CIN@IND spread -7.0 → -7.5; ARI@NO spread 6.0 → 6.5; CAR@PIT total 43.5 → 42.5; CLE@BAL total 40.5 → 41.5; NE@NYJ 1.5/40.5 → 3.0/41.5; TEN@LV spread 2.5 → 3.0; SF@KC total 46.5 → 47.5; NYG@DET spread 5.5 → 6.0. Unchanged: BUF@DEN, WAS@MIN, LAC@MIA, TB@ATL, JAX@DAL.
+- nflverse revised the 2026 play-by-play again: pressure rate (situ) moved for 21 teams (e.g. KC off 18.7 → 20.4, rank 4 → 11; KC def 19.3 → 22.4). EPA, success rate, records, PPG, betting and game logs unchanged. Published the new values.
+- Referees: 0 of 16 Week 16 games assigned (Thursday; HOU@PHI kicks off tonight). Finished 2026 games with a referee: 223 of 224 (158 from ESPN); the one missing is still NE@LAC, Week 12.
+- data/epa.json and data/capped.json: only generatedAt changed, not committed.
+- Weekly Edges prop tables still hidden in the headless test: the value board's Week 16 feed isn't published yet.
+- lineOpen unchanged (set 2026-12-22). All data checks passed (32 teams, ATS 217-217, every schedule game has espnId/start/city/lat/lon/indoor/lineOpen; epa.json 32 teams through Week 15 / week 16; season.json 18 weeks; Week 15 file all final; Week 16 file matches data.json; no injury keys, injuryWeek null). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, HOU@PHI matchup EPA / Success rows, Head to head, Betting trends, hover popup, prop check "Over 20.5: 14 of 14 games", top-bar search, Weekly Edges game board, EPA Print all enabled, week strip pages for Weeks 14 and 17), no page errors.
+
 ## 2026-12-23 (10:50 AM ET) — daily refresh, Week 16
 - Commit "Week 16 daily refresh (2026-12-23)". Through Week 15, schedule Week 16 (16 games, no byes; HOU@PHI Thursday is the first game). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
