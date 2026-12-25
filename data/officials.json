@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T03:14:03+00:00",
+ "generatedAt": "2026-12-25T19:22:57+00:00",
  "source": "ESPN game officials (site summary API, core API as backup); only games nflverse leaves blank",
  "season": 2026,
  "games": {
@@ -951,6 +951,18 @@
    "week": 15,
    "gameday": "2026-12-17"
   },
+  "2026_16_BUF_DEN": {
+   "espnId": "401873142",
+   "referee": "Craig Wrolstad",
+   "week": 16,
+   "gameday": "2026-12-25"
+  },
+  "2026_16_GB_CHI": {
+   "espnId": "401873141",
+   "referee": "Clay Martin",
+   "week": 16,
+   "gameday": "2026-12-25"
+  },
   "2026_16_HOU_PHI": {
    "espnId": "401873140",
    "referee": "Carl Cheffers",
@@ -959,8 +971,8 @@
   }
  },
  "lastRun": {
-  "asked": 18,
-  "found": 1,
+  "asked": 19,
+  "found": 2,
   "failed": []
  }
 }
