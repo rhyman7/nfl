@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T03:59:15+00:00",
+ "generatedAt": "2026-12-25T03:14:03+00:00",
  "source": "ESPN game officials (site summary API, core API as backup); only games nflverse leaves blank",
  "season": 2026,
  "games": {
@@ -950,6 +950,12 @@
    "referee": "Adrian Hill",
    "week": 15,
    "gameday": "2026-12-17"
+  },
+  "2026_16_HOU_PHI": {
+   "espnId": "401873140",
+   "referee": "Carl Cheffers",
+   "week": 16,
+   "gameday": "2026-12-24"
   }
  },
  "lastRun": {
