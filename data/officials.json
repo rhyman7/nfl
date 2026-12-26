@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T19:22:57+00:00",
+ "generatedAt": "2026-12-26T03:09:37+00:00",
  "source": "ESPN game officials (site summary API, core API as backup); only games nflverse leaves blank",
  "season": 2026,
  "games": {
@@ -968,11 +968,17 @@
    "referee": "Carl Cheffers",
    "week": 16,
    "gameday": "2026-12-24"
+  },
+  "2026_16_LA_SEA": {
+   "espnId": "401873143",
+   "referee": "Adrian Hill",
+   "week": 16,
+   "gameday": "2026-12-25"
   }
  },
  "lastRun": {
-  "asked": 19,
-  "found": 2,
+  "asked": 17,
+  "found": 1,
   "failed": []
  }
 }
