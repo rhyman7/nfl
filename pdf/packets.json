@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 16 Matchup Report",
  "dataGeneratedAt": "2026-12-25T15:51:46.265135+00:00",
- "generatedAt": "2026-12-26T00:06:03Z",
+ "generatedAt": "2026-12-26T01:10:38Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -49,12 +49,11 @@
     ],
     "epa": [
      1
-    ],
-    "value": [
-     0
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_16_BUF_DEN",
@@ -70,12 +69,11 @@
     ],
     "epa": [
      2
-    ],
-    "value": [
-     1
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_16_LA_SEA",
@@ -93,7 +91,7 @@
      3
     ],
     "value": [
-     2
+     0
     ]
    },
    "missing": []
@@ -114,7 +112,7 @@
      4
     ],
     "value": [
-     3
+     1
     ]
    },
    "missing": []
@@ -135,7 +133,7 @@
      5
     ],
     "value": [
-     4
+     2
     ]
    },
    "missing": []
@@ -156,7 +154,7 @@
      6
     ],
     "value": [
-     5
+     3
     ]
    },
    "missing": []
@@ -177,7 +175,7 @@
      7
     ],
     "value": [
-     6
+     4
     ]
    },
    "missing": []
@@ -198,7 +196,7 @@
      8
     ],
     "value": [
-     7
+     5
     ]
    },
    "missing": []
@@ -219,7 +217,7 @@
      9
     ],
     "value": [
-     8
+     6
     ]
    },
    "missing": []
@@ -240,7 +238,7 @@
      10
     ],
     "value": [
-     9
+     7
     ]
    },
    "missing": []
@@ -261,7 +259,7 @@
      11
     ],
     "value": [
-     10
+     8
     ]
    },
    "missing": []
@@ -282,7 +280,7 @@
      12
     ],
     "value": [
-     11
+     9
     ]
    },
    "missing": []
@@ -303,7 +301,7 @@
      13
     ],
     "value": [
-     12
+     10
     ]
    },
    "missing": []
@@ -324,7 +322,7 @@
      14
     ],
     "value": [
-     13
+     11
     ]
    },
    "missing": []
@@ -345,7 +343,7 @@
      15
     ],
     "value": [
-     14
+     12
     ]
    },
    "missing": []
