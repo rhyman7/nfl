@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 16 Matchup Report",
  "dataGeneratedAt": "2026-12-27T15:52:05.872782+00:00",
- "generatedAt": "2026-12-27T15:55:01Z",
+ "generatedAt": "2026-12-27T16:52:49Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,19 +19,19 @@
  ],
  "slate": {
   "best": [
+   12,
    13,
    14,
-   15,
-   16
+   15
   ],
   "td": [
+   16,
    17,
-   18,
-   19
+   18
   ],
   "floors": [
-   20,
-   21
+   19,
+   20
   ]
  },
  "games": [
@@ -83,7 +83,7 @@
    "file": "NFL_Week16_CLE-BAL_packet",
    "pages": {
     "report": [
-     5
+     4
     ],
     "matchup": [
      16,
@@ -104,7 +104,7 @@
    "file": "NFL_Week16_LAC-MIA_packet",
    "pages": {
     "report": [
-     6
+     5
     ],
     "matchup": [
      18,
@@ -125,7 +125,7 @@
    "file": "NFL_Week16_NE-NYJ_packet",
    "pages": {
     "report": [
-     7
+     6
     ],
     "matchup": [
      20,
@@ -146,7 +146,7 @@
    "file": "NFL_Week16_TB-ATL_packet",
    "pages": {
     "report": [
-     8
+     7
     ],
     "matchup": [
      22,
@@ -167,7 +167,7 @@
    "file": "NFL_Week16_TEN-LV_packet",
    "pages": {
     "report": [
-     9
+     8
     ],
     "matchup": [
      24,
@@ -188,7 +188,7 @@
    "file": "NFL_Week16_SF-KC_packet",
    "pages": {
     "report": [
-     10
+     9
     ],
     "matchup": [
      26,
@@ -209,7 +209,7 @@
    "file": "NFL_Week16_JAX-DAL_packet",
    "pages": {
     "report": [
-     11
+     10
     ],
     "matchup": [
      28,
@@ -230,7 +230,7 @@
    "file": "NFL_Week16_NYG-DET_packet",
    "pages": {
     "report": [
-     12
+     11
     ],
     "matchup": [
      30,
