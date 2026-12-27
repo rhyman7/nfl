@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T03:09:37+00:00",
+ "generatedAt": "2026-12-27T02:41:07+00:00",
  "source": "ESPN game officials (site summary API, core API as backup); only games nflverse leaves blank",
  "season": 2026,
  "games": {
@@ -957,6 +957,12 @@
    "week": 16,
    "gameday": "2026-12-25"
   },
+  "2026_16_CIN_IND": {
+   "espnId": "401873145",
+   "referee": "Alex Kemp",
+   "week": 16,
+   "gameday": "2026-12-26"
+  },
   "2026_16_GB_CHI": {
    "espnId": "401873141",
    "referee": "Clay Martin",
@@ -974,11 +980,17 @@
    "referee": "Adrian Hill",
    "week": 16,
    "gameday": "2026-12-25"
+  },
+  "2026_16_WAS_MIN": {
+   "espnId": "401873147",
+   "referee": "Clete Blakeman",
+   "week": 16,
+   "gameday": "2026-12-26"
   }
  },
  "lastRun": {
-  "asked": 17,
-  "found": 1,
+  "asked": 28,
+  "found": 2,
   "failed": []
  }
 }
