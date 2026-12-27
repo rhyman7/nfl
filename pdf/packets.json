@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 16 Matchup Report",
  "dataGeneratedAt": "2026-12-27T15:52:05.872782+00:00",
- "generatedAt": "2026-12-27T20:59:22Z",
+ "generatedAt": "2026-12-27T23:24:47Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,19 +19,19 @@
  ],
  "slate": {
   "best": [
-   12,
    13,
    14,
-   15
+   15,
+   16
   ],
   "td": [
-   16,
    17,
-   18
+   18,
+   19
   ],
   "floors": [
-   19,
-   20
+   20,
+   21
   ]
  },
  "games": [
@@ -49,12 +49,11 @@
     ],
     "epa": [
      6
-    ],
-    "value": [
-     0
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_16_CAR_PIT",
@@ -70,12 +69,11 @@
     ],
     "epa": [
      7
-    ],
-    "value": [
-     1
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_16_CLE_BAL",
@@ -91,12 +89,11 @@
     ],
     "epa": [
      8
-    ],
-    "value": [
-     2
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_16_LAC_MIA",
@@ -112,12 +109,11 @@
     ],
     "epa": [
      9
-    ],
-    "value": [
-     3
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_16_NE_NYJ",
@@ -133,12 +129,11 @@
     ],
     "epa": [
      10
-    ],
-    "value": [
-     4
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_16_TB_ATL",
@@ -154,12 +149,11 @@
     ],
     "epa": [
      11
-    ],
-    "value": [
-     5
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_16_TEN_LV",
@@ -177,7 +171,7 @@
      12
     ],
     "value": [
-     6
+     0
     ]
    },
    "missing": []
@@ -188,7 +182,7 @@
    "file": "NFL_Week16_SF-KC_packet",
    "pages": {
     "report": [
-     9
+     10
     ],
     "matchup": [
      26,
@@ -198,7 +192,7 @@
      13
     ],
     "value": [
-     7
+     1
     ]
    },
    "missing": []
@@ -209,7 +203,7 @@
    "file": "NFL_Week16_JAX-DAL_packet",
    "pages": {
     "report": [
-     10
+     11
     ],
     "matchup": [
      28,
@@ -219,7 +213,7 @@
      14
     ],
     "value": [
-     8
+     2
     ]
    },
    "missing": []
@@ -230,7 +224,7 @@
    "file": "NFL_Week16_NYG-DET_packet",
    "pages": {
     "report": [
-     11
+     12
     ],
     "matchup": [
      30,
@@ -240,7 +234,7 @@
      15
     ],
     "value": [
-     9
+     3
     ]
    },
    "missing": []
