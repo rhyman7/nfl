@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T02:41:07+00:00",
+ "generatedAt": "2026-12-27T18:31:04+00:00",
  "source": "ESPN game officials (site summary API, core API as backup); only games nflverse leaves blank",
  "season": 2026,
  "games": {
@@ -951,17 +951,35 @@
    "week": 15,
    "gameday": "2026-12-17"
   },
+  "2026_16_ARI_NO": {
+   "espnId": "401873148",
+   "referee": "Brad Rogers",
+   "week": 16,
+   "gameday": "2026-12-27"
+  },
   "2026_16_BUF_DEN": {
    "espnId": "401873142",
    "referee": "Craig Wrolstad",
    "week": 16,
    "gameday": "2026-12-25"
   },
+  "2026_16_CAR_PIT": {
+   "espnId": "401873144",
+   "referee": "Bill Vinovich",
+   "week": 16,
+   "gameday": "2026-12-27"
+  },
   "2026_16_CIN_IND": {
    "espnId": "401873145",
    "referee": "Alex Kemp",
    "week": 16,
    "gameday": "2026-12-26"
+  },
+  "2026_16_CLE_BAL": {
+   "espnId": "401873149",
+   "referee": "Shawn Smith",
+   "week": 16,
+   "gameday": "2026-12-27"
   },
   "2026_16_GB_CHI": {
    "espnId": "401873141",
@@ -975,11 +993,41 @@
    "week": 16,
    "gameday": "2026-12-24"
   },
+  "2026_16_LAC_MIA": {
+   "espnId": "401873150",
+   "referee": "Brad Allen",
+   "week": 16,
+   "gameday": "2026-12-27"
+  },
   "2026_16_LA_SEA": {
    "espnId": "401873143",
    "referee": "Adrian Hill",
    "week": 16,
    "gameday": "2026-12-25"
+  },
+  "2026_16_NE_NYJ": {
+   "espnId": "401873151",
+   "referee": "Shawn Hochuli",
+   "week": 16,
+   "gameday": "2026-12-27"
+  },
+  "2026_16_SF_KC": {
+   "espnId": "401873153",
+   "referee": "Ronald Torbert",
+   "week": 16,
+   "gameday": "2026-12-27"
+  },
+  "2026_16_TB_ATL": {
+   "espnId": "401873146",
+   "referee": "Alex Moore",
+   "week": 16,
+   "gameday": "2026-12-27"
+  },
+  "2026_16_TEN_LV": {
+   "espnId": "401873152",
+   "referee": "John Hussey",
+   "week": 16,
+   "gameday": "2026-12-27"
   },
   "2026_16_WAS_MIN": {
    "espnId": "401873147",
@@ -989,8 +1037,8 @@
   }
  },
  "lastRun": {
-  "asked": 28,
-  "found": 2,
+  "asked": 27,
+  "found": 8,
   "failed": []
  }
 }
