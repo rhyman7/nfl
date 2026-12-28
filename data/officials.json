@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T02:58:34+00:00",
+ "generatedAt": "2026-12-28T23:26:16+00:00",
  "source": "ESPN game officials (site summary API, core API as backup); only games nflverse leaves blank",
  "season": 2026,
  "games": {
@@ -1017,6 +1017,12 @@
    "week": 16,
    "gameday": "2026-12-27"
   },
+  "2026_16_NYG_DET": {
+   "espnId": "401873155",
+   "referee": "Scott Novak",
+   "week": 16,
+   "gameday": "2026-12-28"
+  },
   "2026_16_SF_KC": {
    "espnId": "401873153",
    "referee": "Ronald Torbert",
@@ -1043,7 +1049,7 @@
   }
  },
  "lastRun": {
-  "asked": 19,
+  "asked": 18,
   "found": 1,
   "failed": []
  }
