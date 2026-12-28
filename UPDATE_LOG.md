@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-28 (10:50 AM ET) — daily refresh, Week 16
+- Commit "Week 16 daily refresh (2026-12-28)". Through Week 15, schedule Week 16 (16 games, no byes; 15 games final, NYG@DET tonight on Monday Night Football). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
+- Lines moved vs yesterday's publish (home spread / total): NYG@DET spread 6.0 → 7.0; closing lines updated in nflverse for Sunday's finals: NE@NYJ total 40.5 → 41.5, TB@ATL spread -3.5 → -3.0, TEN@LV 3.0/51.5 → 2.5/52.5, SF@KC spread -2.5 → -1.5, JAX@DAL total 55.5 → 57.5. The other 10 games unchanged.
+- Referees: 15 of 16 Week 16 games assigned (all 15 played; NYG@DET still blank on Monday morning). Fetch officials Action's latest run (2026-12-28 02:58 UTC) succeeded. Finished 2026 games with a referee: 238 of 239 (173 from ESPN); the one missing is still NE@LAC, Week 12.
+- Team stats, EPA, records, betting and game logs identical to yesterday's verified publish (Week 16 stats arrive with Tuesday's new-week update). Week 16, 17 and 18 files updated. data/epa.json and data/capped.json: only generatedAt changed, not committed.
+- Weekly Edges prop tables still hidden in the headless test: the value board's Week 16 feed isn't published yet.
+- lineOpen unchanged (set 2026-12-22). All data checks passed (32 teams, ATS 217-217, every schedule game has espnId/start/city/lat/lon/indoor/lineOpen; epa.json 32 teams through Week 15 / week 16; season.json 18 weeks; no injury keys, injuryWeek null). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, NYG@DET matchup EPA / Success rows, Head to head, Betting trends, hover popup, prop check "Over 20.5: 9 of 10 games", top-bar search, EPA Print all enabled, week strip pages for Weeks 14 and 17), no page errors.
+
 ## 2026-12-27 (10:50 AM ET) — daily refresh, Week 16
 - Commit "Week 16 daily refresh (2026-12-27)". Through Week 15, schedule Week 16 (16 games, no byes; Saturday's games final: CIN@IND 41-23, WAS@MIN 17-10; the other 10 games today and Monday). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
