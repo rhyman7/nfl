@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 16 Matchup Report",
  "dataGeneratedAt": "2026-12-27T15:52:05.872782+00:00",
- "generatedAt": "2026-12-27T23:53:21Z",
+ "generatedAt": "2026-12-28T00:12:46Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,19 +19,19 @@
  ],
  "slate": {
   "best": [
+   12,
    13,
    14,
-   15,
-   16
+   15
   ],
   "td": [
+   16,
    17,
-   18,
-   19
+   18
   ],
   "floors": [
-   20,
-   21
+   19,
+   20
   ]
  },
  "games": [
@@ -182,7 +182,7 @@
    "file": "NFL_Week16_SF-KC_packet",
    "pages": {
     "report": [
-     10
+     9
     ],
     "matchup": [
      26,
@@ -203,7 +203,7 @@
    "file": "NFL_Week16_JAX-DAL_packet",
    "pages": {
     "report": [
-     11
+     10
     ],
     "matchup": [
      28,
@@ -224,7 +224,7 @@
    "file": "NFL_Week16_NYG-DET_packet",
    "pages": {
     "report": [
-     12
+     11
     ],
     "matchup": [
      30,
