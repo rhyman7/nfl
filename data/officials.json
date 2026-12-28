@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T18:31:04+00:00",
+ "generatedAt": "2026-12-28T02:58:34+00:00",
  "source": "ESPN game officials (site summary API, core API as backup); only games nflverse leaves blank",
  "season": 2026,
  "games": {
@@ -993,6 +993,12 @@
    "week": 16,
    "gameday": "2026-12-24"
   },
+  "2026_16_JAX_DAL": {
+   "espnId": "401873154",
+   "referee": "Alan Eck",
+   "week": 16,
+   "gameday": "2026-12-27"
+  },
   "2026_16_LAC_MIA": {
    "espnId": "401873150",
    "referee": "Brad Allen",
@@ -1037,8 +1043,8 @@
   }
  },
  "lastRun": {
-  "asked": 27,
-  "found": 8,
+  "asked": 19,
+  "found": 1,
   "failed": []
  }
 }
