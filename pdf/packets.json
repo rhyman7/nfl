@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 16 Matchup Report",
  "dataGeneratedAt": "2026-12-27T15:52:05.872782+00:00",
- "generatedAt": "2026-12-28T03:49:51Z",
+ "generatedAt": "2026-12-28T11:25:46Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -209,12 +209,11 @@
     ],
     "epa": [
      14
-    ],
-    "value": [
-     0
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_16_NYG_DET",
@@ -232,7 +231,7 @@
      15
     ],
     "value": [
-     1
+     0
     ]
    },
    "missing": []
