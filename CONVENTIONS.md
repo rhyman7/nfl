@@ -679,17 +679,20 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   schedule was removed in Nov 2026 (last scheduled run Oct 29, 2026; confirmed Dec 15, 2026, open
   item A5, Ryan's call to keep it off): the value board (rhyman7/fb-value-board) pulls the same props
   many times a week, and this site's only use of the file was naming the header QB. So
-  `data/props.json` stays on the last week pulled (week 8) and pages ignore it. The key is the
+  `data/props.json` stays on the last week pulled (week 8). **The pages no longer download it
+  (second review F40, Dec 29, 2026):** every page fetched 181 KB and ignored it. A hand run of the
+  Action still writes the file, but nothing reads it; to use the books' QB again, put the fetch
+  back in `loadData()` (`common.js`) in the same change. The key is the
   `ODDS_API_KEY` repository secret; never put it in a file or a page.
 - A run costs about 105 credits (7 markets × ~15 games); the script skips games already under way
   and stops before the last 25 credits. Check the credit math before adding markets, books
   or runs. `--dry-run` shows the cost without spending credits.
 - DraftKings and FanDuel only. The lines aren't displayed on any page (no book buttons, no
-  prop-line columns); `data/props.json` is only read for the header QB below, and only when it is
-  for the current week.
+  prop-line columns); `data/props.json` was only ever read for the header QB below, and is not
+  read at all since F40 (Dec 29, 2026).
 - The matchup header's "X at QB" before kickoff (`heroQb()` in `common.js`) is, in order: the team's
-  player with the highest passing-yards prop in this week's `data/props.json` (none now, with the
-  schedule off), else the value board's projected starter (its feed's QB with the most projected
+  player with the highest passing-yards prop in `PROPS` (always empty since F40, so this step is
+  skipped; `bookQb()` is kept for the day the fetch comes back), else the value board's projected starter (its feed's QB with the most projected
   pass attempts, `boardQb()`); once the game is final, and when neither has one, it is nflverse's
   starter.
 
@@ -720,6 +723,12 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   market line (`mkt_spread`, + = home favored, flipped; `mkt_total`) for the matchup report and the
   packets. A line the data file has is never replaced. The live pages are unchanged (they fill lines
   from ESPN). Tested in `tests/test_report_spread.py`.
+- **One download of `data/data.json` (second review F40, Dec 29, 2026).** The PDF buttons
+  (`packets.js`) need only the week `data.json` is for and whether it has the bye table. They take
+  both from `DATA_READY`, a promise the page's loader (``loadData()` in `common.js``) fills from the copy it has just
+  loaded; until F40 `packets.js` downloaded the whole file a second time on the slate and every
+  matchup page. A script that needs something from `data.json` waits for the loader, it does not
+  fetch the file again. `packets.js` is the same file in rhyman7/nfl and rhyman7/cfb.
 - **Smoke test (added Nov 25, 2026).** `python scripts/smoke.py` loads the pages listed in
   `smoke.json` in headless Chromium, from this checkout, and fails on a script error, a missing
   script or stylesheet, a table with too few rows, or "undefined"/"NaN" showing on a page. The

@@ -348,6 +348,8 @@ It opens on a random game; the Game picker and "Pick another game" switch games,
 
 ### Player prop lines (`data/props.json`)
 
+(Dec 29, 2026: the pages no longer download this file, and the Action has had no schedule since Nov 2026. See CONVENTIONS.md.)
+
 The **Fetch player props** workflow (`.github/workflows/fetch-props.yml`, Thursdays at 15:07 UTC
 and by hand from the Actions tab) runs `scripts/fetch_props.py`, which pulls seven markets for this
 week's games from The Odds API at DraftKings and FanDuel only: pass yds, pass TD, rush yds, rush

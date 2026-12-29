@@ -1,6 +1,12 @@
 // Shared helpers for every page: data loading, lines, forecast, the game header,
 // Head to Head and the team card.
 let DATA = null;
+// What the PDF buttons (packets.js) need from data.json: the week it is for, and whether it has the bye
+// table. loadData() fills it from the copy it has just loaded, so packets.js doesn't download the
+// file a second time (second review F40, Dec 29, 2026). Rejected if data.json can't be loaded.
+let _dataReady, _dataFailed;
+const DATA_READY = new Promise((ok, no) => { _dataReady = ok; _dataFailed = no; });
+DATA_READY.catch(() => {});   // a page with no PDF buttons never reads it
 
 // The week strip. data.json is always this week (stats and schedule). The board and the
 // matchup page can show another week: its games come from data/weeks/<N>.json and replace
@@ -38,14 +44,18 @@ function wantedWeek() {
 }
 
 async function loadData() {
-  const [res, season] = await Promise.all([
-    fetch("data/data.json", { cache: "no-store" }),
-    fetch("data/season.json", { cache: "no-cache" }).then(r => (r.ok ? r.json() : null)).catch(() => null),
-  ]);
-  if (!res.ok) throw new Error("HTTP " + res.status);
-  DATA = await res.json();
+  let res, season;
+  try {
+    [res, season] = await Promise.all([
+      fetch("data/data.json", { cache: "no-store" }),
+      fetch("data/season.json", { cache: "no-cache" }).then(r => (r.ok ? r.json() : null)).catch(() => null),
+    ]);
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    DATA = await res.json();
+  } catch (e) { _dataFailed(e); throw e; }
   SEASON = season && season.season === DATA.season && Array.isArray(season.weeks) ? season : null;
   LIVE_WEEK = VIEW_WEEK = DATA.schedule ? DATA.schedule.week : null;
+  _dataReady({ week: DATA.currentWeek != null ? DATA.currentWeek : LIVE_WEEK, byeTrends: !!DATA.byeTrends });
   DATA.liveSchedule = DATA.schedule;
   const want = wantedWeek();
   if (want != null && want !== LIVE_WEEK && SEASON && SEASON.weeks.some(w => w.week === want)) {
@@ -60,12 +70,9 @@ async function loadData() {
       DATA.schedule = { week: want, games: [], byes: [] };
     }
   }
-  // player prop lines (data/props.json, from The Odds API via the Fetch player props workflow)
-  try {
-    const pr = await fetch("data/props.json", { cache: "no-cache" });
-    const p = pr.ok ? await pr.json() : null;
-    if (p && p.season === DATA.season && p.week === LIVE_WEEK && p.games) PROPS = p;
-  } catch (e) { /* props are optional */ }
+  // data/props.json is no longer downloaded (second review F40, Dec 29, 2026): it has been frozen on
+  // week 8 since Oct 29, 2026, so every page fetched 181 KB and ignored it. PROPS stays null and the
+  // header QB comes from the value board's feed (boardQb), as it has since the schedule was removed.
   await Promise.all([loadBoard(), loadAdjEpa(), loadCapped()]);
   await loadEspnInjuries();
   try { initPlayerSearch(); } catch (e) { /* search is optional */ }
