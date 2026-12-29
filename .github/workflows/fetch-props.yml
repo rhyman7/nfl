@@ -7,7 +7,8 @@ name: Fetch player props
 on:
   # No schedule since Nov 2026: the value board (rhyman7/fb-value-board) pulls the same props many
   # times a week, and this site's only use of data/props.json was naming the header QB, which now
-  # falls back to the board's projected starter. Run by hand if you want the books' QB again.
+  # falls back to the board's projected starter. Since Dec 29, 2026 (second review F40) the pages
+  # no longer download the file, so a hand run writes it but nothing reads it (CONVENTIONS.md).
   workflow_dispatch:
     inputs:
       dry_run:
