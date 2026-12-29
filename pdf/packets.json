@@ -1,10 +1,10 @@
 {
  "season": 2026,
- "week": 16,
+ "week": 17,
  "league": "nfl",
- "title": "NFL Week 16 Matchup Report",
- "dataGeneratedAt": "2026-12-28T15:51:26.975683+00:00",
- "generatedAt": "2026-12-29T07:03:13Z",
+ "title": "NFL Week 17 Matchup Report",
+ "dataGeneratedAt": "2026-12-29T15:51:53.921847+00:00",
+ "generatedAt": "2026-12-29T15:55:31Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,29 +19,344 @@
  ],
  "slate": {
   "best": [
-   3,
-   4,
-   5,
-   6
+   18,
+   19,
+   20,
+   21
   ],
   "td": [
-   7,
-   8,
-   9
+   22,
+   23,
+   24
   ],
   "floors": [
-   10,
-   11
+   25,
+   26
   ]
  },
  "games": [
   {
-   "id": "2026_16_NYG_DET",
-   "label": "NYG @ DET",
-   "file": "NFL_Week16_NYG-DET_packet",
+   "id": "2026_17_BAL_CIN",
+   "label": "BAL @ CIN",
+   "file": "NFL_Week17_BAL-CIN_packet",
    "pages": {
     "report": [
      2
+    ],
+    "matchup": [
+     0,
+     1
+    ],
+    "epa": [
+     0
+    ],
+    "value": [
+     0
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_WAS_JAX",
+   "label": "WAS @ JAX",
+   "file": "NFL_Week17_WAS-JAX_packet",
+   "pages": {
+    "report": [
+     3
+    ],
+    "matchup": [
+     2,
+     3
+    ],
+    "epa": [
+     1
+    ],
+    "value": [
+     1
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_KC_LAC",
+   "label": "KC @ LAC",
+   "file": "NFL_Week17_KC-LAC_packet",
+   "pages": {
+    "report": [
+     4
+    ],
+    "matchup": [
+     4,
+     5
+    ],
+    "epa": [
+     2
+    ],
+    "value": [
+     2
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_BUF_MIA",
+   "label": "BUF @ MIA",
+   "file": "NFL_Week17_BUF-MIA_packet",
+   "pages": {
+    "report": [
+     5
+    ],
+    "matchup": [
+     6,
+     7
+    ],
+    "epa": [
+     3
+    ],
+    "value": [
+     3
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_IND_CLE",
+   "label": "IND @ CLE",
+   "file": "NFL_Week17_IND-CLE_packet",
+   "pages": {
+    "report": [
+     6
+    ],
+    "matchup": [
+     8,
+     9
+    ],
+    "epa": [
+     4
+    ],
+    "value": [
+     4
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_LA_TB",
+   "label": "LA @ TB",
+   "file": "NFL_Week17_LA-TB_packet",
+   "pages": {
+    "report": [
+     7
+    ],
+    "matchup": [
+     10,
+     11
+    ],
+    "epa": [
+     5
+    ],
+    "value": [
+     5
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_MIN_NYJ",
+   "label": "MIN @ NYJ",
+   "file": "NFL_Week17_MIN-NYJ_packet",
+   "pages": {
+    "report": [
+     8
+    ],
+    "matchup": [
+     12,
+     13
+    ],
+    "epa": [
+     6
+    ],
+    "value": [
+     6
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_NO_ATL",
+   "label": "NO @ ATL",
+   "file": "NFL_Week17_NO-ATL_packet",
+   "pages": {
+    "report": [
+     9
+    ],
+    "matchup": [
+     14,
+     15
+    ],
+    "epa": [
+     7
+    ],
+    "value": [
+     7
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_NYG_DAL",
+   "label": "NYG @ DAL",
+   "file": "NFL_Week17_NYG-DAL_packet",
+   "pages": {
+    "report": [
+     10
+    ],
+    "matchup": [
+     16,
+     17
+    ],
+    "epa": [
+     8
+    ],
+    "value": [
+     8
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_PIT_TEN",
+   "label": "PIT @ TEN",
+   "file": "NFL_Week17_PIT-TEN_packet",
+   "pages": {
+    "report": [
+     11
+    ],
+    "matchup": [
+     18,
+     19
+    ],
+    "epa": [
+     9
+    ],
+    "value": [
+     9
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_SEA_CAR",
+   "label": "SEA @ CAR",
+   "file": "NFL_Week17_SEA-CAR_packet",
+   "pages": {
+    "report": [
+     12
+    ],
+    "matchup": [
+     20,
+     21
+    ],
+    "epa": [
+     10
+    ],
+    "value": [
+     10
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_LV_ARI",
+   "label": "LV @ ARI",
+   "file": "NFL_Week17_LV-ARI_packet",
+   "pages": {
+    "report": [
+     13
+    ],
+    "matchup": [
+     22,
+     23
+    ],
+    "epa": [
+     11
+    ],
+    "value": [
+     11
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_DET_CHI",
+   "label": "DET @ CHI",
+   "file": "NFL_Week17_DET-CHI_packet",
+   "pages": {
+    "report": [
+     14
+    ],
+    "matchup": [
+     24,
+     25
+    ],
+    "epa": [
+     12
+    ],
+    "value": [
+     12
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_PHI_SF",
+   "label": "PHI @ SF",
+   "file": "NFL_Week17_PHI-SF_packet",
+   "pages": {
+    "report": [
+     15
+    ],
+    "matchup": [
+     26,
+     27
+    ],
+    "epa": [
+     13
+    ],
+    "value": [
+     13
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_DEN_NE",
+   "label": "DEN @ NE",
+   "file": "NFL_Week17_DEN-NE_packet",
+   "pages": {
+    "report": [
+     16
+    ],
+    "matchup": [
+     28,
+     29
+    ],
+    "epa": [
+     14
+    ],
+    "value": [
+     14
+    ]
+   },
+   "missing": []
+  },
+  {
+   "id": "2026_17_HOU_GB",
+   "label": "HOU @ GB",
+   "file": "NFL_Week17_HOU-GB_packet",
+   "pages": {
+    "report": [
+     17
     ],
     "matchup": [
      30,
@@ -51,7 +366,7 @@
      15
     ],
     "value": [
-     0
+     15
     ]
    },
    "missing": []
