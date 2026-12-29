@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-29 (10:50 AM ET) — new-week update, Week 17
+- Commit "Week 17 data update (through Week 16, 2026)". Through Week 16 (NYG@DET final Monday night, DET 17-10), schedule Week 17 (16 games, no byes; BAL@CIN Thursday Dec 31, WAS@JAX and KC@LAC Saturday Jan 2, HOU@GB Monday Jan 4). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
+- PFR passing page (Exa) was current: yards and games match nflverse for Love 15 G/4147, Burrow 15/4133, Goff 15/4015, Prescott 15/4001, Allen 15/3668 and Purdy 14/3682. No mismatches.
+- Referees: 0 of 16 Week 17 games assigned (normal on a Tuesday). Finished 2026 games with a referee: 239 of 240 (174 from ESPN); the one missing is still NE@LAC, Week 12.
+- Weekly Edges prop tables hidden in the headless test: the value board's Week 17 feed isn't published yet.
+- lineOpen set 2026-12-29 (home spread / total): BAL@CIN 8.5/51.5, WAS@JAX 7.0/45.5, KC@LAC -7.0/43.5, BUF@MIA -17.5/43.5, IND@CLE 4.5/40.5, LA@TB -3.5/40.5, MIN@NYJ -4.5/37.5, NO@ATL -3.0/44.5, NYG@DAL 3.0/53.5, PIT@TEN -1.5/37.5, SEA@CAR -3.0/45.5, LV@ARI -5.5/46.5, DET@CHI 4.5/50.5, PHI@SF 17.5/40.5, DEN@NE -3.0/38.5, HOU@GB 3.5/42.5.
+- All data checks passed (32 teams, ranks 1–32, values in range, ATS 231-231, DET@NYG Week 16 ATS push / under rechecked by hand, DET and NYJ PF/G and records match games.csv, Goff and Burrow game-log counts and PPR points match nflverse, every schedule game has espnId/start/city/lat/lon/indoor/lineOpen; epa.json 32 teams through Week 16 / week 17; season.json 18 weeks; Week 16 file all final; Week 17 file has the same games as data.json; no injury keys, injuryWeek null). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, DEN@NE matchup EPA / Success rows, Head to head, Betting trends, hover popup, prop check "Over 20.5: 15 of 15 games", top-bar search, EPA 16 game buttons and Print all enabled, week strip pages for Weeks 15 and 18), no page errors.
+
 ## 2026-12-28 (10:50 AM ET) — daily refresh, Week 16
 - Commit "Week 16 daily refresh (2026-12-28)". Through Week 15, schedule Week 16 (16 games, no byes; 15 games final, NYG@DET tonight on Monday Night Football). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
