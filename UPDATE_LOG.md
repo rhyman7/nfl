@@ -4,6 +4,15 @@ Written by the **NFL dashboard daily update** scheduled task (10:50 AM ET) at th
 entries first, and committed with the data it describes. Before Nov 5, 2026 this log lived in a Claude
 project doc; those entries were moved here unchanged.
 
+## 2026-12-30 (10:50 AM ET) — daily refresh, Week 17
+- Commit "Week 17 daily refresh (2026-12-30)". Through Week 16, schedule Week 17 (16 games, no byes; none played yet, BAL@CIN Thursday Dec 31). Published.
+- Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
+- Lines moved vs yesterday's publish (home spread / total): BAL@CIN spread 8.5 → 10.5; WAS@JAX 7.0/45.5 → 6.5/43.5; KC@LAC spread -7.0 → -7.5; BUF@MIA spread -17.5 → -16.5; PIT@TEN spread -1.5 → -2.5; SEA@CAR spread -3.0 → -3.5; LV@ARI spread -5.5 → -6.0; DET@CHI 4.5/50.5 → 5.5/49.5; PHI@SF spread 17.5 → 16.5; DEN@NE spread -3.0 → -2.5; HOU@GB total 42.5 → 41.5. The other 5 games unchanged.
+- Referees: 0 of 16 Week 17 games assigned (normal on a Wednesday). Finished 2026 games with a referee: 239 of 240 (174 from ESPN); the one missing is still NE@LAC, Week 12.
+- Team stats, EPA, records, betting and game logs identical to yesterday's verified publish; only the situational pressure rates (situ.off/def.pressureRate) moved, from nflverse's updated play-by-play. Week 17 file updated. data/epa.json and data/capped.json: only generatedAt changed, not committed.
+- Weekly Edges prop tables still hidden in the headless test: the value board's Week 17 feed didn't load.
+- lineOpen unchanged (set 2026-12-29). All data checks passed (32 teams, ATS 231-231, every schedule game has espnId/start/city/lat/lon/indoor/lineOpen; epa.json 32 teams through Week 16 / week 17; season.json 18 weeks; Week 16 file all final; Week 17 file has the same games as data.json; no injury keys, injuryWeek null). scripts/smoke.py all pages ok; headless interaction tests passed (16 game rows, DET@CHI matchup EPA / Success rows, Head to head, Betting trends, hover popup, prop check "Over 20.5: 15 of 15 games", top-bar search, EPA 16 game buttons and Print all enabled, week strip pages for Weeks 16 and 18), no page errors.
+
 ## 2026-12-29 (10:50 AM ET) — new-week update, Week 17
 - Commit "Week 17 data update (through Week 16, 2026)". Through Week 16 (NYG@DET final Monday night, DET 17-10), schedule Week 17 (16 games, no byes; BAL@CIN Thursday Dec 31, WAS@JAX and KC@LAC Saturday Jan 2, HOU@GB Monday Jan 4). Published.
 - Strength ratings: computed from scores (PFR fetch failed: Exa returned the stale standings page again, every team at 12 games; WebFetch not in this run's tool list, only through a subagent, which the instructions rule out)
