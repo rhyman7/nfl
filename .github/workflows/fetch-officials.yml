@@ -3,12 +3,12 @@ name: Fetch officials
 # nflverse's games.csv stopped listing referees after Week 5 of 2026, so this pulls each game's
 # referee from ESPN (scripts/fetch_espn_officials.py) into data/officials.json for every game
 # nflverse leaves blank: finished games, and games in the next 8 days once ESPN has the crew.
-# The daily data update fills blank referees from that file. Twice a day in season (before the
+# The daily data update fills blank referees from that file. Regular season and playoffs. Twice a day in season, September to February (before the
 # 10:50 AM ET update and in the evening, when Thursday-to-Monday crews tend to appear);
 # commits only when a referee was added. Run it by hand from the Actions tab for an immediate refresh.
 on:
   schedule:
-    - cron: "23 13,23 * 9-12,1 *"
+    - cron: "23 13,23 * 9-12,1-2 *"     # through February, so the Super Bowl is covered (F48, Dec 29, 2026)
   workflow_dispatch: {}
 
 permissions:
