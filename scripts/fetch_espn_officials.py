@@ -4,7 +4,7 @@ nflverse's games.csv stopped filling the `referee` column after Week 5 of 2026 (
 games had one on Dec 3), so the dashboard showed no referee and the referee history stopped
 counting this season. ESPN lists each game's officiating crew once it's assigned (usually a few
 days before kickoff) and keeps it after the game. This script asks ESPN for every regular-season
-game of the season that nflverse leaves blank and that is finished or kicks off within the next
+and playoff game (second review F48, Dec 29, 2026; it was regular season only) of the season that nflverse leaves blank and that is finished or kicks off within the next
 8 days, and records the referee (the crew chief). The build (scripts/build_from_nflverse.py) fills
 blank referees from this file; nflverse wins wherever it has a name.
 
@@ -37,6 +37,10 @@ CORE = ("https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/
         "/competitions/{id}/officials")
 AHEAD_DAYS = 8
 
+
+# Regular season and every playoff round (F48): a playoff game shows its referee on the dashboard too.
+# The referee history itself still counts regular-season games only (build_from_nflverse.py).
+GAME_TYPES = ("REG", "WC", "DIV", "CON", "SB")
 
 def get_json(url, tries=3):
     for i in range(tries):
@@ -90,7 +94,7 @@ def main():
     args = ap.parse_args()
 
     text = Path(args.games).read_text() if args.games else urllib.request.urlopen(GAMES_URL, timeout=60).read().decode()
-    rows = [r for r in csv.DictReader(io.StringIO(text)) if r["game_type"] == "REG"]
+    rows = [r for r in csv.DictReader(io.StringIO(text)) if r["game_type"] in GAME_TYPES]
     today = (datetime.now(timezone.utc) - timedelta(hours=5)).date()
     season = args.season or max(int(r["season"]) for r in rows if r["gameday"] and date.fromisoformat(r["gameday"]) <= today)
     rows = [r for r in rows if int(r["season"]) == season]

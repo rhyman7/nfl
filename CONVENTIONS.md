@@ -606,7 +606,7 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
   `sources.ratings` (`pfr` or `computed`); the site status page shows it.
 - **Referees (Dec 3, 2026, fix C6).** nflverse's `games.csv` stopped filling `referee` after
   Week 5 of 2026 (65 of 180 finished games had one on Dec 3). The **Fetch officials** Action
-  (`.github/workflows/fetch-officials.yml`, twice a day Sep–Jan, or by hand) runs
+  (`.github/workflows/fetch-officials.yml`, twice a day Sep–Feb, or by hand; playoff games included and February added on Dec 29, 2026, second review F48) runs
   `scripts/fetch_espn_officials.py`, which asks ESPN for the referee of every game nflverse
   leaves blank (finished, or within the next 8 days) and adds it to `data/officials.json`
   (entries are only added or corrected, never dropped). The build fills blank referees from
@@ -812,7 +812,7 @@ a time.
     league. A tap opens the game log, where `edge.js` adds a bar chart whose line can be dragged;
     the line is the log's own Line box, so the hit rate and rows follow it.
   - **Usage:** target share or carry share donuts, season.
-  - **+EDGE prices:** moneyline, spread and total cards with True prob, Fair odds, the posted price
+  - **+EDGE prices:** moneyline, spread and total cards with Model chance (called "True prob" until Dec 29, 2026; second review F48, the boards' word since B16), Fair odds, the posted price
     and EV per $1, from the board's bet list; other lines from its alternate-line table's
     market-adjusted projection (`*_proj`, which equals the bet list at the posted line). The line
     buttons step through it. The verdict line is the board's bet sheet (its feed), so it always
