@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:52:06.359499+00:00",
+  "generatedAt": "2026-12-31T15:51:45.802413+00:00",
   "season": 2026,
   "throughWeek": 16,
   "schedule": {
@@ -14,7 +14,7 @@
         "home": "Cincinnati Bengals",
         "awayScore": null,
         "homeScore": null,
-        "spread": 10.5,
+        "spread": 11.5,
         "total": 51.5,
         "stadium": "Paycor Stadium",
         "roof": "outdoors",
@@ -113,7 +113,7 @@
         "home": "Miami Dolphins",
         "awayScore": null,
         "homeScore": null,
-        "spread": -16.5,
+        "spread": -15.5,
         "total": 43.5,
         "stadium": "Hard Rock Stadium",
         "roof": "outdoors",
@@ -146,8 +146,8 @@
         "home": "Cleveland Browns",
         "awayScore": null,
         "homeScore": null,
-        "spread": 4.5,
-        "total": 40.5,
+        "spread": 6.5,
+        "total": 41.5,
         "stadium": "Huntington Bank Field",
         "roof": "outdoors",
         "divisional": false,
@@ -213,7 +213,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": -4.5,
-        "total": 37.5,
+        "total": 38.5,
         "stadium": "MetLife Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -245,8 +245,8 @@
         "home": "Atlanta Falcons",
         "awayScore": null,
         "homeScore": null,
-        "spread": -3.0,
-        "total": 44.5,
+        "spread": -2.5,
+        "total": 45.5,
         "stadium": "Mercedes-Benz Stadium",
         "roof": null,
         "divisional": true,
@@ -312,7 +312,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": -2.5,
-        "total": 37.5,
+        "total": 38.5,
         "stadium": "Nissan Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -444,7 +444,7 @@
         "awayScore": null,
         "homeScore": null,
         "spread": 16.5,
-        "total": 40.5,
+        "total": 41.5,
         "stadium": "Levi's Stadium",
         "roof": "outdoors",
         "divisional": false,
@@ -996,7 +996,7 @@
           "epa": 0.112,
           "sr": 46.6,
           "passEpa": 0.254,
-          "rushEpa": -0.051,
+          "rushEpa": -0.052,
           "plays": 948,
           "epaRank": 31,
           "srRank": 26
@@ -2942,7 +2942,7 @@
           },
           "explosive": {
             "v": 6.2,
-            "rank": 32
+            "rank": 31
           },
           "expPass": {
             "v": 5.8,
@@ -2950,15 +2950,15 @@
           },
           "expRush": {
             "v": 6.8,
-            "rank": 28
+            "rank": 27
           },
           "sackRate": {
             "v": 6.8,
             "rank": 18
           },
           "pressureRate": {
-            "v": 22.2,
-            "rank": 19
+            "v": 23.4,
+            "rank": 21
           }
         },
         "def": {
@@ -2995,8 +2995,8 @@
             "rank": 20
           },
           "pressureRate": {
-            "v": 17.6,
-            "rank": 32
+            "v": 19.3,
+            "rank": 30
           }
         },
         "rzTrips": 53,
@@ -3260,7 +3260,7 @@
           "rec": 5.14,
           "pos": "WR",
           "log": "ATL|00-0037238",
-          "ts": 25.1,
+          "ts": 25.2,
           "ts3": 12.4
         },
         {
@@ -3271,7 +3271,7 @@
           "rec": 2.23,
           "pos": "WR",
           "log": "ATL|00-0037741",
-          "ts": 12.4,
+          "ts": 12.6,
           "ts3": 17.1
         },
         {
@@ -5569,13 +5569,13 @@
           },
           "pressureRate": {
             "v": 25.1,
-            "rank": 10
+            "rank": 12
           }
         },
         "rzTrips": 50,
         "fum": {
-          "n": 32,
-          "rec": 19
+          "n": 33,
+          "rec": 20
         }
       },
       "pace": {
@@ -5598,8 +5598,8 @@
             "player": "Drake London",
             "pos": "WR",
             "snap": 85,
-            "ts": 25.1,
-            "as": 33.3,
+            "ts": 25.2,
+            "as": 33.2,
             "ts3": 12.4,
             "log": "ATL|00-0037238"
           },
@@ -5625,7 +5625,7 @@
             "player": "Jahan Dotson",
             "pos": "WR",
             "snap": 76,
-            "ts": 12.4,
+            "ts": 12.6,
             "as": 25.0,
             "ts3": 17.1,
             "log": "ATL|00-0037741"
@@ -8257,7 +8257,7 @@
           },
           "pressureRate": {
             "v": 24.9,
-            "rank": 11
+            "rank": 15
           }
         },
         "rzTrips": 55,
@@ -8760,7 +8760,7 @@
       "eff": {
         "off": {
           "epa": 0.127,
-          "sr": 48.4,
+          "sr": 48.3,
           "passEpa": 0.196,
           "rushEpa": 0.034,
           "plays": 987,
@@ -10770,7 +10770,7 @@
           },
           "pressureRate": {
             "v": 17.9,
-            "rank": 4
+            "rank": 3
           }
         },
         "def": {
@@ -10796,7 +10796,7 @@
           },
           "expPass": {
             "v": 9.2,
-            "rank": 28
+            "rank": 29
           },
           "expRush": {
             "v": 8.5,
@@ -10808,7 +10808,7 @@
           },
           "pressureRate": {
             "v": 24.9,
-            "rank": 12
+            "rank": 17
           }
         },
         "rzTrips": 74,
@@ -13380,7 +13380,7 @@
           },
           "explosive": {
             "v": 8.3,
-            "rank": 16
+            "rank": 17
           },
           "expPass": {
             "v": 6.6,
@@ -13396,7 +13396,7 @@
           },
           "pressureRate": {
             "v": 22.1,
-            "rank": 23
+            "rank": 27
           }
         },
         "rzTrips": 70,
@@ -13674,7 +13674,7 @@
           "rec": 2.79,
           "pos": "RB",
           "log": "CHI|00-0036275",
-          "ts": 9.9,
+          "ts": 10.1,
           "ts3": 7.8
         },
         {
@@ -15868,7 +15868,7 @@
           },
           "pressureRate": {
             "v": 20.7,
-            "rank": 13
+            "rank": 10
           }
         },
         "def": {
@@ -15906,7 +15906,7 @@
           },
           "pressureRate": {
             "v": 25.2,
-            "rank": 8
+            "rank": 10
           }
         },
         "rzTrips": 74,
@@ -15971,7 +15971,7 @@
             "player": "D'Andre Swift",
             "pos": "RB",
             "snap": 60,
-            "ts": 9.9,
+            "ts": 10.1,
             "as": 0.9,
             "ts3": 7.8,
             "log": "CHI|00-0036275"
@@ -18463,7 +18463,7 @@
           },
           "pressureRate": {
             "v": 23.7,
-            "rank": 24
+            "rank": 22
           }
         },
         "def": {
@@ -18501,7 +18501,7 @@
           },
           "pressureRate": {
             "v": 25.5,
-            "rank": 7
+            "rank": 9
           }
         },
         "rzTrips": 71,
@@ -18531,7 +18531,7 @@
             "pos": "WR",
             "snap": 85,
             "ts": 29.2,
-            "as": 39.0,
+            "as": 38.9,
             "ts3": 32.6,
             "log": "CIN|00-0036900"
           },
@@ -18540,7 +18540,7 @@
             "pos": "WR",
             "snap": 79,
             "ts": 17.6,
-            "as": 29.1,
+            "as": 29.0,
             "ts3": 18.0,
             "log": "CIN|00-0036410"
           },
@@ -18747,7 +18747,7 @@
           "rec": 3.0,
           "pos": "WR",
           "log": "CLE|00-0041037",
-          "ts": 16.5,
+          "ts": 16.7,
           "ts3": 14.8
         },
         {
@@ -18758,7 +18758,7 @@
           "rec": 3.56,
           "pos": "RB",
           "log": "CLE|00-0040162",
-          "ts": 9.5,
+          "ts": 9.3,
           "ts3": 15.9
         },
         {
@@ -20968,7 +20968,7 @@
           },
           "expRush": {
             "v": 6.7,
-            "rank": 30
+            "rank": 29
           },
           "sackRate": {
             "v": 9.7,
@@ -20976,7 +20976,7 @@
           },
           "pressureRate": {
             "v": 26.1,
-            "rank": 30
+            "rank": 29
           }
         },
         "def": {
@@ -21061,7 +21061,7 @@
             "player": "Denzel Boston",
             "pos": "WR",
             "snap": 82,
-            "ts": 16.5,
+            "ts": 16.7,
             "as": 31.3,
             "ts3": 14.8,
             "log": "CLE|00-0041037"
@@ -21079,7 +21079,7 @@
             "player": "Dylan Sampson",
             "pos": "RB",
             "snap": 48,
-            "ts": 9.5,
+            "ts": 9.3,
             "as": 0.9,
             "ts3": 15.9,
             "log": "CLE|00-0040162"
@@ -21527,8 +21527,8 @@
         "def": {
           "epa": 0.139,
           "sr": 50.6,
-          "passEpa": 0.197,
-          "rushEpa": 0.062,
+          "passEpa": 0.198,
+          "rushEpa": 0.06,
           "plays": 985,
           "epaRank": 32,
           "srRank": 32
@@ -23620,8 +23620,8 @@
             "rank": 3
           },
           "pressureRate": {
-            "v": 19.5,
-            "rank": 10
+            "v": 21.7,
+            "rank": 14
           }
         },
         "def": {
@@ -23642,15 +23642,15 @@
             "rank": 30
           },
           "explosive": {
-            "v": 9.8,
-            "rank": 29
+            "v": 9.7,
+            "rank": 28
           },
           "expPass": {
-            "v": 9.3,
-            "rank": 30
+            "v": 9.2,
+            "rank": 28
           },
           "expRush": {
-            "v": 10.6,
+            "v": 10.4,
             "rank": 26
           },
           "sackRate": {
@@ -23658,8 +23658,8 @@
             "rank": 14
           },
           "pressureRate": {
-            "v": 24.5,
-            "rank": 13
+            "v": 25.6,
+            "rank": 8
           }
         },
         "rzTrips": 68,
@@ -26104,7 +26104,7 @@
           },
           "expRush": {
             "v": 6.5,
-            "rank": 31
+            "rank": 30
           },
           "sackRate": {
             "v": 3.4,
@@ -26112,7 +26112,7 @@
           },
           "pressureRate": {
             "v": 19.4,
-            "rank": 8
+            "rank": 6
           }
         },
         "def": {
@@ -26142,7 +26142,7 @@
           },
           "expRush": {
             "v": 9.7,
-            "rank": 20
+            "rank": 21
           },
           "sackRate": {
             "v": 7.8,
@@ -26166,7 +26166,7 @@
         },
         "spp": {
           "v": 29.9,
-          "rank": 6
+          "rank": 7
         },
         "proe": {
           "v": 4.3,
@@ -28749,8 +28749,8 @@
             "rank": 10
           },
           "pressureRate": {
-            "v": 18.6,
-            "rank": 6
+            "v": 21.1,
+            "rank": 12
           }
         },
         "def": {
@@ -28787,8 +28787,8 @@
             "rank": 3
           },
           "pressureRate": {
-            "v": 23.7,
-            "rank": 17
+            "v": 25.0,
+            "rank": 14
           }
         },
         "rzTrips": 69,
@@ -31294,7 +31294,7 @@
           },
           "pressureRate": {
             "v": 21.1,
-            "rank": 16
+            "rank": 13
           }
         },
         "def": {
@@ -31332,7 +31332,7 @@
           },
           "pressureRate": {
             "v": 23.8,
-            "rank": 16
+            "rank": 18
           }
         },
         "rzTrips": 67,
@@ -33876,7 +33876,7 @@
           },
           "explosive": {
             "v": 7.9,
-            "rank": 22
+            "rank": 21
           },
           "expPass": {
             "v": 8.1,
@@ -33892,7 +33892,7 @@
           },
           "pressureRate": {
             "v": 22.0,
-            "rank": 18
+            "rank": 16
           }
         },
         "def": {
@@ -33960,7 +33960,7 @@
             "pos": "WR",
             "snap": 80,
             "ts": 18.5,
-            "as": 23.9,
+            "as": 23.8,
             "ts3": 18.4,
             "log": "HOU|00-0036554"
           },
@@ -33969,7 +33969,7 @@
             "pos": "WR",
             "snap": 65,
             "ts": 17.1,
-            "as": 20.4,
+            "as": 20.6,
             "ts3": 19.3,
             "log": "HOU|00-0038618"
           },
@@ -34434,8 +34434,8 @@
         "off": {
           "epa": -0.075,
           "sr": 42.1,
-          "passEpa": -0.136,
-          "rushEpa": 0.007,
+          "passEpa": -0.132,
+          "rushEpa": 0.003,
           "plays": 968,
           "epaRank": 29,
           "srRank": 27
@@ -36546,7 +36546,7 @@
           },
           "explosive": {
             "v": 8.0,
-            "rank": 19
+            "rank": 18
           },
           "expPass": {
             "v": 5.7,
@@ -36561,8 +36561,8 @@
             "rank": 13
           },
           "pressureRate": {
-            "v": 22.9,
-            "rank": 20
+            "v": 22.8,
+            "rank": 19
           }
         },
         "def": {
@@ -36600,7 +36600,7 @@
           },
           "pressureRate": {
             "v": 23.2,
-            "rank": 18
+            "rank": 20
           }
         },
         "rzTrips": 49,
@@ -36824,7 +36824,7 @@
           "rec": 4.17,
           "pos": "WR",
           "log": "JAX|00-0038606",
-          "ts": 21.8,
+          "ts": 21.7,
           "ts3": 20.5
         },
         {
@@ -36835,7 +36835,7 @@
           "rec": 4.07,
           "pos": "WR",
           "log": "JAX|00-0034960",
-          "ts": 22.0,
+          "ts": 21.9,
           "ts3": 28.8
         },
         {
@@ -36890,7 +36890,7 @@
           "rec": 1.21,
           "pos": "WR",
           "log": "JAX|00-0039893",
-          "ts": 9.8,
+          "ts": 10.0,
           "ts3": 13.7
         }
       ],
@@ -39227,7 +39227,7 @@
             "rank": 5
           },
           "pressureRate": {
-            "v": 18.6,
+            "v": 19.4,
             "rank": 5
           }
         },
@@ -39265,8 +39265,8 @@
             "rank": 30
           },
           "pressureRate": {
-            "v": 22.7,
-            "rank": 19
+            "v": 24.9,
+            "rank": 16
           }
         },
         "rzTrips": 65,
@@ -39295,8 +39295,8 @@
             "player": "Jakobi Meyers",
             "pos": "WR",
             "snap": 78,
-            "ts": 22.0,
-            "as": 24.5,
+            "ts": 21.9,
+            "as": 24.4,
             "ts3": 28.8,
             "log": "JAX|00-0034960"
           },
@@ -39304,8 +39304,8 @@
             "player": "Parker Washington",
             "pos": "WR",
             "snap": 74,
-            "ts": 21.8,
-            "as": 30.9,
+            "ts": 21.7,
+            "as": 30.8,
             "ts3": 20.5,
             "log": "JAX|00-0038606"
           },
@@ -39314,7 +39314,7 @@
             "pos": "TE",
             "snap": 74,
             "ts": 12.7,
-            "as": 10.8,
+            "as": 10.7,
             "ts3": 11.0,
             "log": "JAX|00-0038935"
           },
@@ -39331,8 +39331,8 @@
             "player": "Brian Thomas Jr.",
             "pos": "WR",
             "snap": null,
-            "ts": 9.8,
-            "as": 16.4,
+            "ts": 10.0,
+            "as": 16.7,
             "ts3": 13.7,
             "log": "JAX|00-0039893"
           }
@@ -41782,8 +41782,8 @@
             "rank": 1
           },
           "pressureRate": {
-            "v": 19.0,
-            "rank": 7
+            "v": 20.3,
+            "rank": 9
           }
         },
         "def": {
@@ -41820,8 +41820,8 @@
             "rank": 18
           },
           "pressureRate": {
-            "v": 20.9,
-            "rank": 26
+            "v": 22.3,
+            "rank": 25
           }
         },
         "rzTrips": 65,
@@ -44341,7 +44341,7 @@
           },
           "explosive": {
             "v": 7.9,
-            "rank": 20
+            "rank": 19
           },
           "expPass": {
             "v": 6.5,
@@ -44395,7 +44395,7 @@
           },
           "pressureRate": {
             "v": 19.2,
-            "rank": 30
+            "rank": 31
           }
         },
         "rzTrips": 65,
@@ -44917,9 +44917,9 @@
         },
         "def": {
           "epa": 0.041,
-          "sr": 44.1,
-          "passEpa": 0.09,
-          "rushEpa": -0.022,
+          "sr": 44.0,
+          "passEpa": 0.091,
+          "rushEpa": -0.024,
           "plays": 963,
           "epaRank": 25,
           "srRank": 13
@@ -46946,8 +46946,8 @@
             "rank": 31
           },
           "pressureRate": {
-            "v": 23.0,
-            "rank": 22
+            "v": 24.5,
+            "rank": 24
           }
         },
         "def": {
@@ -46984,8 +46984,8 @@
             "rank": 19
           },
           "pressureRate": {
-            "v": 19.4,
-            "rank": 29
+            "v": 21.6,
+            "rank": 28
           }
         },
         "rzTrips": 49,
@@ -47015,7 +47015,7 @@
             "pos": "WR",
             "snap": 66,
             "ts": 15.1,
-            "as": 19.4,
+            "as": 19.3,
             "ts3": 17.5,
             "log": "LAC|00-0039915"
           },
@@ -47024,7 +47024,7 @@
             "pos": "WR",
             "snap": 78,
             "ts": 15.1,
-            "as": 22.0,
+            "as": 22.3,
             "ts3": 24.7,
             "log": "LAC|00-0038544"
           },
@@ -47229,7 +47229,7 @@
           "rec": 6.45,
           "pos": "TE",
           "log": "LV|00-0039338",
-          "ts": 20.0,
+          "ts": 20.1,
           "ts3": 26.8
         },
         {
@@ -47251,7 +47251,7 @@
           "rec": 3.0,
           "pos": "WR",
           "log": "LV|00-0038563",
-          "ts": 16.7,
+          "ts": 16.6,
           "ts3": 11.3
         },
         {
@@ -47273,7 +47273,7 @@
           "rec": 2.71,
           "pos": "WR",
           "log": "LV|00-0040729",
-          "ts": 5.6,
+          "ts": 5.5,
           "ts3": 2.1
         },
         {
@@ -47509,8 +47509,8 @@
         "off": {
           "epa": 0.001,
           "sr": 42.3,
-          "passEpa": 0.074,
-          "rushEpa": -0.124,
+          "passEpa": 0.075,
+          "rushEpa": -0.126,
           "plays": 974,
           "epaRank": 19,
           "srRank": 26
@@ -49500,7 +49500,7 @@
             "rank": 15
           },
           "expRush": {
-            "v": 8.0,
+            "v": 8.1,
             "rank": 20
           },
           "sackRate": {
@@ -49508,8 +49508,8 @@
             "rank": 21
           },
           "pressureRate": {
-            "v": 25.3,
-            "rank": 27
+            "v": 25.2,
+            "rank": 26
           }
         },
         "def": {
@@ -49531,7 +49531,7 @@
           },
           "explosive": {
             "v": 9.8,
-            "rank": 28
+            "rank": 29
           },
           "expPass": {
             "v": 8.9,
@@ -49566,7 +49566,7 @@
           "rank": 17
         },
         "proe": {
-          "v": -3.4,
+          "v": -3.1,
           "rank": 20
         }
       },
@@ -49576,8 +49576,8 @@
             "player": "Brock Bowers",
             "pos": "TE",
             "snap": 76,
-            "ts": 20.0,
-            "as": 22.6,
+            "ts": 20.1,
+            "as": 22.7,
             "ts3": 26.8,
             "log": "LV|00-0039338"
           },
@@ -49594,8 +49594,8 @@
             "player": "Tre Tucker",
             "pos": "WR",
             "snap": 68,
-            "ts": 16.7,
-            "as": 29.9,
+            "ts": 16.6,
+            "as": 29.8,
             "ts3": 11.3,
             "log": "LV|00-0038563"
           },
@@ -49604,7 +49604,7 @@
             "pos": "TE",
             "snap": 79,
             "ts": 14.2,
-            "as": 10.6,
+            "as": 10.7,
             "ts3": 11.3,
             "log": "LV|00-0039066"
           },
@@ -49791,7 +49791,7 @@
           "rec": 3.58,
           "pos": "WR",
           "log": "MIA|00-0041523",
-          "ts": 19.1,
+          "ts": 19.0,
           "ts3": 22.2
         },
         {
@@ -49835,7 +49835,7 @@
           "rec": 1.93,
           "pos": "WR",
           "log": "MIA|00-0041525",
-          "ts": 13.2,
+          "ts": 13.6,
           "ts3": 21.0
         },
         {
@@ -49846,7 +49846,7 @@
           "rec": 1.0,
           "pos": "WR",
           "log": "MIA|00-0037666",
-          "ts": 4.2,
+          "ts": 4.1,
           "ts3": 8.6
         },
         {
@@ -49857,7 +49857,7 @@
           "rec": 1.38,
           "pos": "WR",
           "log": "MIA|00-0041529",
-          "ts": 10.8,
+          "ts": 10.7,
           "ts3": 11.1
         }
       ],
@@ -52187,8 +52187,8 @@
             "rank": 30
           },
           "pressureRate": {
-            "v": 25.0,
-            "rank": 26
+            "v": 27.0,
+            "rank": 30
           }
         },
         "def": {
@@ -52214,7 +52214,7 @@
           },
           "expPass": {
             "v": 9.3,
-            "rank": 29
+            "rank": 30
           },
           "expRush": {
             "v": 9.4,
@@ -52225,8 +52225,8 @@
             "rank": 27
           },
           "pressureRate": {
-            "v": 21.5,
-            "rank": 24
+            "v": 23.2,
+            "rank": 21
           }
         },
         "rzTrips": 41,
@@ -52242,7 +52242,7 @@
         },
         "spp": {
           "v": 31.0,
-          "rank": 19
+          "rank": 21
         },
         "proe": {
           "v": -6.7,
@@ -52255,8 +52255,8 @@
             "player": "Caleb Douglas",
             "pos": "WR",
             "snap": 78,
-            "ts": 19.1,
-            "as": 25.7,
+            "ts": 19.0,
+            "as": 25.6,
             "ts3": 22.2,
             "log": "MIA|00-0041523"
           },
@@ -52274,7 +52274,7 @@
             "pos": "WR",
             "snap": 76,
             "ts": 14.4,
-            "as": 16.0,
+            "as": 15.9,
             "ts3": 0.0,
             "log": "MIA|00-0039880"
           },
@@ -52282,8 +52282,8 @@
             "player": "Chris Bell",
             "pos": "WR",
             "snap": 69,
-            "ts": 13.2,
-            "as": 17.5,
+            "ts": 13.6,
+            "as": 17.8,
             "ts3": 21.0,
             "log": "MIA|00-0041525"
           },
@@ -52291,8 +52291,8 @@
             "player": "Kevin Coleman Jr.",
             "pos": "WR",
             "snap": null,
-            "ts": 10.8,
-            "as": 16.8,
+            "ts": 10.7,
+            "as": 16.7,
             "ts3": 11.1,
             "log": "MIA|00-0041529"
           }
@@ -54690,7 +54690,7 @@
           },
           "expPass": {
             "v": 7.4,
-            "rank": 22
+            "rank": 21
           },
           "expRush": {
             "v": 9.8,
@@ -54702,7 +54702,7 @@
           },
           "pressureRate": {
             "v": 23.2,
-            "rank": 23
+            "rank": 20
           }
         },
         "def": {
@@ -54724,7 +54724,7 @@
           },
           "explosive": {
             "v": 8.2,
-            "rank": 14
+            "rank": 15
           },
           "expPass": {
             "v": 6.6,
@@ -54770,7 +54770,7 @@
             "pos": "WR",
             "snap": 87,
             "ts": 29.8,
-            "as": 36.5,
+            "as": 36.4,
             "ts3": 29.6,
             "log": "MIN|00-0036322"
           },
@@ -54788,7 +54788,7 @@
             "pos": "WR",
             "snap": 85,
             "ts": 13.3,
-            "as": 21.1,
+            "as": 21.2,
             "ts3": 18.3,
             "log": "MIN|00-0038994"
           },
@@ -57371,8 +57371,8 @@
             "rank": 27
           },
           "pressureRate": {
-            "v": 22.9,
-            "rank": 21
+            "v": 23.9,
+            "rank": 23
           }
         },
         "def": {
@@ -57409,8 +57409,8 @@
             "rank": 15
           },
           "pressureRate": {
-            "v": 21.3,
-            "rank": 25
+            "v": 23.0,
+            "rank": 23
           }
         },
         "rzTrips": 53,
@@ -57426,7 +57426,7 @@
         },
         "spp": {
           "v": 31.0,
-          "rank": 20
+          "rank": 19
         },
         "proe": {
           "v": -3.7,
@@ -59902,7 +59902,7 @@
             "rank": 19
           },
           "pressureRate": {
-            "v": 21.3,
+            "v": 22.4,
             "rank": 17
           }
         },
@@ -59940,8 +59940,8 @@
             "rank": 11
           },
           "pressureRate": {
-            "v": 22.1,
-            "rank": 22
+            "v": 23.5,
+            "rank": 19
           }
         },
         "rzTrips": 59,
@@ -59957,7 +59957,7 @@
         },
         "spp": {
           "v": 29.9,
-          "rank": 7
+          "rank": 6
         },
         "proe": {
           "v": 0.2,
@@ -59971,7 +59971,7 @@
             "pos": "WR",
             "snap": 84,
             "ts": 27.4,
-            "as": 46.8,
+            "as": 46.7,
             "ts3": 23.9,
             "log": "NO|00-0037239"
           },
@@ -59980,7 +59980,7 @@
             "pos": "WR",
             "snap": 90,
             "ts": 15.4,
-            "as": 17.3,
+            "as": 17.4,
             "ts3": 6.5,
             "log": "NO|00-0039424"
           },
@@ -60208,7 +60208,7 @@
           "rec": 2.13,
           "pos": "WR",
           "log": "NYG|00-0041042",
-          "ts": 14.8,
+          "ts": 15.0,
           "ts3": 12.7
         },
         {
@@ -60219,7 +60219,7 @@
           "rec": 1.38,
           "pos": "WR",
           "log": "NYG|00-0036309",
-          "ts": 9.2,
+          "ts": 9.0,
           "ts3": 1.3
         },
         {
@@ -60230,19 +60230,19 @@
           "rec": 2.0,
           "pos": "RB",
           "log": "NYG|00-0040715",
-          "ts": 6.2,
+          "ts": 6.0,
           "ts3": 5.1
         },
         {
-          "player": "Chris Manhertz",
+          "player": "Tyrone Tracy Jr.",
           "ydsG": 14.0,
-          "td": 0.0,
-          "yr": 14.0,
-          "rec": 1.0,
-          "pos": "TE",
-          "log": "NYG|00-0031484",
-          "ts": 0.2,
-          "ts3": 0.0
+          "td": 0.17,
+          "yr": 9.3,
+          "rec": 1.5,
+          "pos": "RB",
+          "log": "NYG|00-0039384",
+          "ts": 2.6,
+          "ts3": 6.3
         }
       ],
       "defVsPosition": {
@@ -60455,8 +60455,8 @@
         "off": {
           "epa": 0.019,
           "sr": 42.7,
-          "passEpa": 0.073,
-          "rushEpa": -0.06,
+          "passEpa": 0.074,
+          "rushEpa": -0.062,
           "plays": 967,
           "epaRank": 16,
           "srRank": 22
@@ -62448,24 +62448,24 @@
             "rank": 20
           },
           "explosive": {
-            "v": 8.0,
-            "rank": 18
+            "v": 7.9,
+            "rank": 22
           },
           "expPass": {
-            "v": 8.7,
+            "v": 8.6,
             "rank": 9
           },
           "expRush": {
-            "v": 6.9,
-            "rank": 27
+            "v": 6.7,
+            "rank": 28
           },
           "sackRate": {
             "v": 7.9,
             "rank": 26
           },
           "pressureRate": {
-            "v": 20.6,
-            "rank": 12
+            "v": 21.8,
+            "rank": 15
           }
         },
         "def": {
@@ -62486,24 +62486,24 @@
             "rank": 20
           },
           "explosive": {
-            "v": 8.3,
-            "rank": 17
+            "v": 8.2,
+            "rank": 14
           },
           "expPass": {
             "v": 7.3,
             "rank": 13
           },
           "expRush": {
-            "v": 9.9,
-            "rank": 21
+            "v": 9.6,
+            "rank": 20
           },
           "sackRate": {
             "v": 5.6,
             "rank": 25
           },
           "pressureRate": {
-            "v": 20.6,
-            "rank": 28
+            "v": 23.0,
+            "rank": 22
           }
         },
         "rzTrips": 53,
@@ -62522,7 +62522,7 @@
           "rank": 28
         },
         "proe": {
-          "v": -4.8,
+          "v": -4.5,
           "rank": 25
         }
       },
@@ -62533,7 +62533,7 @@
             "pos": "WR",
             "snap": 76,
             "ts": 28.7,
-            "as": 32.7,
+            "as": 32.8,
             "ts3": 31.6,
             "log": "NYG|00-0039337"
           },
@@ -62550,8 +62550,8 @@
             "player": "Malachi Fields",
             "pos": "WR",
             "snap": 81,
-            "ts": 14.8,
-            "as": 20.9,
+            "ts": 15.0,
+            "as": 20.8,
             "ts3": 12.7,
             "log": "NYG|00-0041042"
           },
@@ -62559,8 +62559,8 @@
             "player": "Darnell Mooney",
             "pos": "WR",
             "snap": 57,
-            "ts": 9.2,
-            "as": 15.5,
+            "ts": 9.0,
+            "as": 15.2,
             "ts3": 1.3,
             "log": "NYG|00-0036309"
           },
@@ -62568,7 +62568,7 @@
             "player": "Cam Skattebo",
             "pos": "RB",
             "snap": 58,
-            "ts": 6.2,
+            "ts": 6.0,
             "as": 1.3,
             "ts3": 5.1,
             "log": "NYG|00-0040715"
@@ -65045,8 +65045,8 @@
             "rank": 25
           },
           "pressureRate": {
-            "v": 20.9,
-            "rank": 14
+            "v": 22.6,
+            "rank": 18
           }
         },
         "def": {
@@ -65083,8 +65083,8 @@
             "rank": 4
           },
           "pressureRate": {
-            "v": 24.1,
-            "rank": 15
+            "v": 25.0,
+            "rank": 13
           }
         },
         "rzTrips": 63,
@@ -65100,7 +65100,7 @@
         },
         "spp": {
           "v": 31.0,
-          "rank": 21
+          "rank": 20
         },
         "proe": {
           "v": -5.9,
@@ -65114,7 +65114,7 @@
             "pos": "WR",
             "snap": 87,
             "ts": 26.1,
-            "as": 34.6,
+            "as": 34.7,
             "ts3": 27.3,
             "log": "NYJ|00-0037740"
           },
@@ -65141,7 +65141,7 @@
             "pos": "TE",
             "snap": 66,
             "ts": 10.6,
-            "as": 10.2,
+            "as": 10.1,
             "ts3": 12.5,
             "log": "NYJ|00-0040736"
           },
@@ -65340,7 +65340,7 @@
           "rec": 3.6,
           "pos": "TE",
           "log": "PHI|00-0034351",
-          "ts": 10.7,
+          "ts": 10.9,
           "ts3": 3.9
         },
         {
@@ -65351,7 +65351,7 @@
           "rec": 3.87,
           "pos": "WR",
           "log": "PHI|00-0040867",
-          "ts": 19.2,
+          "ts": 19.1,
           "ts3": 22.4
         },
         {
@@ -67581,24 +67581,24 @@
             "rank": 30
           },
           "explosive": {
-            "v": 6.2,
-            "rank": 31
+            "v": 6.1,
+            "rank": 32
           },
           "expPass": {
             "v": 6.0,
             "rank": 28
           },
           "expRush": {
-            "v": 6.7,
-            "rank": 29
+            "v": 6.5,
+            "rank": 31
           },
           "sackRate": {
             "v": 9.2,
             "rank": 29
           },
           "pressureRate": {
-            "v": 25.7,
-            "rank": 28
+            "v": 25.6,
+            "rank": 27
           }
         },
         "def": {
@@ -67620,7 +67620,7 @@
           },
           "explosive": {
             "v": 8.3,
-            "rank": 15
+            "rank": 16
           },
           "expPass": {
             "v": 7.8,
@@ -67636,7 +67636,7 @@
           },
           "pressureRate": {
             "v": 20.7,
-            "rank": 27
+            "rank": 29
           }
         },
         "rzTrips": 46,
@@ -67666,7 +67666,7 @@
             "pos": "WR",
             "snap": 86,
             "ts": 21.2,
-            "as": 31.9,
+            "as": 32.1,
             "ts3": 23.7,
             "log": "PHI|00-0036912"
           },
@@ -67674,7 +67674,7 @@
             "player": "Makai Lemon",
             "pos": "WR",
             "snap": 83,
-            "ts": 19.2,
+            "ts": 19.1,
             "as": 16.2,
             "ts3": 22.4,
             "log": "PHI|00-0040867"
@@ -67683,8 +67683,8 @@
             "player": "Dallas Goedert",
             "pos": "TE",
             "snap": 69,
-            "ts": 10.7,
-            "as": 7.9,
+            "ts": 10.9,
+            "as": 7.8,
             "ts3": 3.9,
             "log": "PHI|00-0034351"
           },
@@ -67693,7 +67693,7 @@
             "pos": "WR",
             "snap": 68,
             "ts": 10.7,
-            "as": 15.9,
+            "as": 15.8,
             "ts3": 3.9,
             "log": "PHI|00-0040024"
           },
@@ -68170,7 +68170,7 @@
         "off": {
           "epa": -0.062,
           "sr": 40.0,
-          "passEpa": -0.066,
+          "passEpa": -0.065,
           "rushEpa": -0.056,
           "plays": 951,
           "epaRank": 26,
@@ -70113,7 +70113,7 @@
           },
           "expPass": {
             "v": 7.4,
-            "rank": 21
+            "rank": 22
           },
           "expRush": {
             "v": 8.5,
@@ -70124,8 +70124,8 @@
             "rank": 16
           },
           "pressureRate": {
-            "v": 19.5,
-            "rank": 9
+            "v": 19.4,
+            "rank": 7
           }
         },
         "def": {
@@ -70163,7 +70163,7 @@
           },
           "pressureRate": {
             "v": 17.8,
-            "rank": 31
+            "rank": 32
           }
         },
         "rzTrips": 54,
@@ -70193,7 +70193,7 @@
             "pos": "WR",
             "snap": null,
             "ts": 22.9,
-            "as": 38.4,
+            "as": 38.3,
             "ts3": 25.0,
             "log": "PIT|00-0035640"
           },
@@ -70202,7 +70202,7 @@
             "pos": "WR",
             "snap": 74,
             "ts": 16.4,
-            "as": 14.5,
+            "as": 14.6,
             "ts3": 19.8,
             "log": "PIT|00-0041489"
           },
@@ -72701,7 +72701,7 @@
           },
           "explosive": {
             "v": 7.9,
-            "rank": 21
+            "rank": 20
           },
           "expPass": {
             "v": 7.8,
@@ -72747,7 +72747,7 @@
           },
           "expRush": {
             "v": 5.5,
-            "rank": 3
+            "rank": 2
           },
           "sackRate": {
             "v": 7.4,
@@ -75422,8 +75422,8 @@
             "rank": 6
           },
           "pressureRate": {
-            "v": 17.7,
-            "rank": 3
+            "v": 19.3,
+            "rank": 4
           }
         },
         "def": {
@@ -75460,13 +75460,13 @@
             "rank": 21
           },
           "pressureRate": {
-            "v": 24.5,
-            "rank": 14
+            "v": 25.7,
+            "rank": 7
           }
         },
         "rzTrips": 69,
         "fum": {
-          "n": 29,
+          "n": 30,
           "rec": 15
         }
       },
@@ -77956,7 +77956,7 @@
           },
           "pressureRate": {
             "v": 19.9,
-            "rank": 11
+            "rank": 8
           }
         },
         "def": {
@@ -77994,7 +77994,7 @@
           },
           "pressureRate": {
             "v": 22.2,
-            "rank": 21
+            "rank": 26
           }
         },
         "rzTrips": 60,
@@ -78208,7 +78208,7 @@
           "rec": 4.92,
           "pos": "WR",
           "log": "TEN|00-0041438",
-          "ts": 18.9,
+          "ts": 18.8,
           "ts3": 13.1
         },
         {
@@ -78246,13 +78246,13 @@
         },
         {
           "player": "Chimere Dike",
-          "ydsG": 29.5,
-          "td": 0.12,
+          "ydsG": 26.2,
+          "td": 0.11,
           "yr": 9.4,
-          "rec": 3.12,
+          "rec": 2.78,
           "pos": "WR",
           "log": "TEN|00-0040705",
-          "ts": 6.7,
+          "ts": 6.9,
           "ts3": 0.0
         },
         {
@@ -78274,7 +78274,7 @@
           "rec": 2.79,
           "pos": "TE",
           "log": "TEN|00-0040584",
-          "ts": 12.7,
+          "ts": 12.6,
           "ts3": 19.6
         }
       ],
@@ -80643,7 +80643,7 @@
           },
           "pressureRate": {
             "v": 26.0,
-            "rank": 29
+            "rank": 28
           }
         },
         "def": {
@@ -80681,7 +80681,7 @@
           },
           "pressureRate": {
             "v": 22.4,
-            "rank": 20
+            "rank": 24
           }
         },
         "rzTrips": 50,
@@ -80710,8 +80710,8 @@
             "player": "Carnell Tate",
             "pos": "WR",
             "snap": 78,
-            "ts": 18.9,
-            "as": 32.0,
+            "ts": 18.8,
+            "as": 32.1,
             "ts3": 13.1,
             "log": "TEN|00-0041438"
           },
@@ -80728,8 +80728,8 @@
             "player": "Gunnar Helm",
             "pos": "TE",
             "snap": 79,
-            "ts": 12.7,
-            "as": 12.4,
+            "ts": 12.6,
+            "as": 12.3,
             "ts3": 19.6,
             "log": "TEN|00-0040584"
           },
@@ -80746,7 +80746,7 @@
             "player": "Tony Pollard",
             "pos": "RB",
             "snap": 74,
-            "ts": 11.2,
+            "ts": 11.1,
             "as": 1.6,
             "ts3": 13.1,
             "log": "TEN|00-0035261"
@@ -81224,8 +81224,8 @@
         "def": {
           "epa": 0.018,
           "sr": 45.9,
-          "passEpa": 0.073,
-          "rushEpa": -0.072,
+          "passEpa": 0.076,
+          "rushEpa": -0.077,
           "plays": 1010,
           "epaRank": 15,
           "srRank": 22
@@ -83244,7 +83244,7 @@
           },
           "pressureRate": {
             "v": 21.0,
-            "rank": 15
+            "rank": 11
           }
         },
         "def": {
@@ -83274,15 +83274,15 @@
           },
           "expRush": {
             "v": 5.5,
-            "rank": 2
+            "rank": 3
           },
           "sackRate": {
             "v": 4.6,
             "rank": 32
           },
           "pressureRate": {
-            "v": 25.2,
-            "rank": 9
+            "v": 25.1,
+            "rank": 11
           }
         },
         "rzTrips": 53,
@@ -83339,7 +83339,7 @@
             "pos": "WR",
             "snap": 62,
             "ts": 8.9,
-            "as": 17.9,
+            "as": 17.8,
             "ts3": 8.5,
             "log": "WAS|00-0037742"
           },
@@ -84355,7 +84355,7 @@
         "res": "L 13-20",
         "car": 1,
         "rYds": 6,
-        "tgt": 4,
+        "tgt": 5,
         "rec": 2,
         "recYds": 29,
         "fp": 5.5,
@@ -84887,7 +84887,7 @@
         "opp": "PIT",
         "at": true,
         "res": "L 13-20",
-        "tgt": 3,
+        "tgt": 4,
         "rec": 1,
         "recYds": 19,
         "fp": 2.9,
@@ -89796,7 +89796,7 @@
         "res": "L 3-9",
         "car": 16,
         "rYds": 45,
-        "tgt": 5,
+        "tgt": 6,
         "rec": 5,
         "recYds": 54,
         "fl": 1,
@@ -92029,7 +92029,7 @@
         "opp": "PIT",
         "at": true,
         "res": "L 6-27",
-        "tgt": 11,
+        "tgt": 12,
         "rec": 6,
         "recYds": 37,
         "fp": 9.7,
@@ -92285,7 +92285,7 @@
         "res": "L 6-27",
         "car": 1,
         "rYds": 7,
-        "tgt": 8,
+        "tgt": 7,
         "rec": 6,
         "recYds": 62,
         "fp": 12.9,
@@ -100150,7 +100150,7 @@
         "opp": "DEN",
         "at": true,
         "res": "L 13-20",
-        "tgt": 8,
+        "tgt": 9,
         "rec": 3,
         "recYds": 40,
         "fp": 7.0,
@@ -104576,7 +104576,7 @@
         "opp": "NO",
         "at": true,
         "res": "W 35-27",
-        "tgt": 13,
+        "tgt": 14,
         "rec": 10,
         "recYds": 116,
         "recTd": 1,
@@ -106128,7 +106128,7 @@
         "opp": "KC",
         "at": false,
         "res": "L 10-24",
-        "tgt": 7,
+        "tgt": 8,
         "rec": 4,
         "recYds": 67,
         "fp": 10.7,
@@ -106171,7 +106171,7 @@
         "res": "L 19-24",
         "car": 1,
         "rYds": -2,
-        "tgt": 5,
+        "tgt": 6,
         "rec": 4,
         "recYds": 31,
         "fp": 6.9,
@@ -110428,7 +110428,7 @@
         "opp": "JAX",
         "at": false,
         "res": "W 23-18",
-        "tgt": 5,
+        "tgt": 6,
         "rec": 2,
         "recYds": 25,
         "fp": 4.5,
@@ -110576,7 +110576,7 @@
         "res": "W 19-11",
         "car": 1,
         "rYds": -4,
-        "tgt": 4,
+        "tgt": 3,
         "rec": 3,
         "recYds": 54,
         "fp": 8.0,
@@ -110742,7 +110742,7 @@
         "res": "W 23-18",
         "car": 14,
         "rYds": 34,
-        "tgt": 7,
+        "tgt": 6,
         "rec": 3,
         "recYds": 14,
         "fl": 1,
@@ -112533,7 +112533,7 @@
         "opp": "TEN",
         "at": true,
         "res": "W 24-20",
-        "tgt": 2,
+        "tgt": 3,
         "rec": 1,
         "recYds": 4,
         "fp": 1.4,
@@ -130086,47 +130086,6 @@
         "fp": 0.0
       }
     ],
-    "NYG|00-0031484": [
-      {
-        "w": 4,
-        "opp": "ARI",
-        "at": false,
-        "res": "W 36-24",
-        "fp": 0.0
-      },
-      {
-        "w": 6,
-        "opp": "NO",
-        "at": false,
-        "res": "L 27-34",
-        "fp": 0.0
-      },
-      {
-        "w": 10,
-        "opp": "WAS",
-        "at": false,
-        "res": "L 21-24",
-        "fp": 0.0
-      },
-      {
-        "w": 11,
-        "opp": "JAX",
-        "at": false,
-        "res": "W 23-18",
-        "tgt": 1,
-        "rec": 1,
-        "recYds": 14,
-        "fp": 2.4,
-        "recLng": 14
-      },
-      {
-        "w": 13,
-        "opp": "SF",
-        "at": false,
-        "res": "L 23-33",
-        "fp": 0.0
-      }
-    ],
     "NYJ|00-0041056": [
       {
         "w": 10,
@@ -132858,6 +132817,7 @@
         "opp": "CLE",
         "at": false,
         "res": "L 24-27",
+        "tgt": 1,
         "fp": 0.0
       },
       {
