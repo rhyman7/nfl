@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 17 Matchup Report",
  "dataGeneratedAt": "2026-12-30T15:52:06.359499+00:00",
- "generatedAt": "2026-12-31T06:16:48Z",
+ "generatedAt": "2026-12-31T14:36:31Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -22,16 +22,17 @@
    18,
    19,
    20,
-   21
+   21,
+   22
   ],
   "td": [
-   22,
    23,
-   24
+   24,
+   25
   ],
   "floors": [
-   25,
-   26
+   26,
+   27
   ]
  },
  "games": [
