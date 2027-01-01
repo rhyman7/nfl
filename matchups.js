@@ -46,8 +46,16 @@ async function init() {
   rerender();
   // the +EDGE cards show the value board's win chance: draw again once its file is in
   if (typeof EDGE !== "undefined" && EDGE && typeof egLoadSlate === "function") egLoadSlate().then(rerender);
-  if (typeof startLiveWeek === "function") startLiveWeek(games, rerender);
-  if (typeof startWeather === "function") startWeather(games, rerender);
+  // Weather watch: every game of the week, whatever the filters; drawn once the forecast is in
+  let wxIn = false;
+  const watch = () => {
+    if (!wxIn || typeof wwDraw !== "function") return;
+    wwDraw(document.getElementById("weatherWatch"), games.filter(g => !isFinal(g) && !["in", "post"].includes((liveFor(g) || {}).state)).map(g => ({
+      label: `${abbrOf(g.away)} ${g.neutral ? "vs" : "at"} ${abbrOf(g.home)}`, start: gameStart(g), tbd: !g.gametime, outdoor: g.indoor !== true,
+      href: mode === "upcoming" ? null : `matchup.html?game=${encodeURIComponent(g.id)}`, w: WATCH[g.id] || null })));
+  };
+  if (typeof startLiveWeek === "function") startLiveWeek(games, () => { rerender(); watch(); });
+  if (typeof startWeather === "function") startWeather(games, rerender).then(() => { wxIn = true; watch(); });
 }
 
 // Games are grouped by day and kickoff hour. A group whose games all start at the same
