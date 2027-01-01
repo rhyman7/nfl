@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 17 Matchup Report",
  "dataGeneratedAt": "2026-12-31T15:51:45.802413+00:00",
- "generatedAt": "2027-01-01T06:51:50Z",
+ "generatedAt": "2027-01-01T15:17:34Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,20 +19,19 @@
  ],
  "slate": {
   "best": [
+   18,
    19,
    20,
-   21,
-   22,
-   23
+   21
   ],
   "td": [
-   24,
-   25,
-   26
+   22,
+   23,
+   24
   ],
   "floors": [
-   27,
-   28
+   25,
+   26
   ]
  },
  "games": [
@@ -50,12 +49,11 @@
     ],
     "epa": [
      0
-    ],
-    "value": [
-     0
     ]
    },
-   "missing": []
+   "missing": [
+    "Value board"
+   ]
   },
   {
    "id": "2026_17_WAS_JAX",
@@ -73,7 +71,7 @@
      1
     ],
     "value": [
-     1
+     0
     ]
    },
    "missing": []
@@ -94,7 +92,7 @@
      2
     ],
     "value": [
-     2
+     1
     ]
    },
    "missing": []
@@ -115,7 +113,7 @@
      3
     ],
     "value": [
-     3
+     2
     ]
    },
    "missing": []
@@ -136,7 +134,7 @@
      4
     ],
     "value": [
-     4
+     3
     ]
    },
    "missing": []
@@ -147,7 +145,7 @@
    "file": "NFL_Week17_LA-TB_packet",
    "pages": {
     "report": [
-     8
+     7
     ],
     "matchup": [
      10,
@@ -157,7 +155,7 @@
      5
     ],
     "value": [
-     5
+     4
     ]
    },
    "missing": []
@@ -168,7 +166,7 @@
    "file": "NFL_Week17_MIN-NYJ_packet",
    "pages": {
     "report": [
-     9
+     8
     ],
     "matchup": [
      12,
@@ -178,7 +176,7 @@
      6
     ],
     "value": [
-     6
+     5
     ]
    },
    "missing": []
@@ -189,7 +187,7 @@
    "file": "NFL_Week17_NO-ATL_packet",
    "pages": {
     "report": [
-     10
+     9
     ],
     "matchup": [
      14,
@@ -199,7 +197,7 @@
      7
     ],
     "value": [
-     7
+     6
     ]
    },
    "missing": []
@@ -210,7 +208,7 @@
    "file": "NFL_Week17_NYG-DAL_packet",
    "pages": {
     "report": [
-     11
+     10
     ],
     "matchup": [
      16,
@@ -220,7 +218,7 @@
      8
     ],
     "value": [
-     8
+     7
     ]
    },
    "missing": []
@@ -231,7 +229,7 @@
    "file": "NFL_Week17_PIT-TEN_packet",
    "pages": {
     "report": [
-     12
+     11
     ],
     "matchup": [
      18,
@@ -241,7 +239,7 @@
      9
     ],
     "value": [
-     9
+     8
     ]
    },
    "missing": []
@@ -252,7 +250,7 @@
    "file": "NFL_Week17_SEA-CAR_packet",
    "pages": {
     "report": [
-     13
+     12
     ],
     "matchup": [
      20,
@@ -262,7 +260,7 @@
      10
     ],
     "value": [
-     10
+     9
     ]
    },
    "missing": []
@@ -273,7 +271,7 @@
    "file": "NFL_Week17_LV-ARI_packet",
    "pages": {
     "report": [
-     14
+     13
     ],
     "matchup": [
      22,
@@ -283,7 +281,7 @@
      11
     ],
     "value": [
-     11
+     10
     ]
    },
    "missing": []
@@ -294,7 +292,7 @@
    "file": "NFL_Week17_DET-CHI_packet",
    "pages": {
     "report": [
-     15
+     14
     ],
     "matchup": [
      24,
@@ -304,7 +302,7 @@
      12
     ],
     "value": [
-     12
+     11
     ]
    },
    "missing": []
@@ -315,7 +313,7 @@
    "file": "NFL_Week17_PHI-SF_packet",
    "pages": {
     "report": [
-     16
+     15
     ],
     "matchup": [
      26,
@@ -325,7 +323,7 @@
      13
     ],
     "value": [
-     13
+     12
     ]
    },
    "missing": []
@@ -336,7 +334,7 @@
    "file": "NFL_Week17_DEN-NE_packet",
    "pages": {
     "report": [
-     17
+     16
     ],
     "matchup": [
      28,
@@ -346,7 +344,7 @@
      14
     ],
     "value": [
-     14
+     13
     ]
    },
    "missing": []
@@ -357,7 +355,7 @@
    "file": "NFL_Week17_HOU-GB_packet",
    "pages": {
     "report": [
-     18
+     17
     ],
     "matchup": [
      30,
@@ -367,7 +365,7 @@
      15
     ],
     "value": [
-     15
+     14
     ]
    },
    "missing": []
