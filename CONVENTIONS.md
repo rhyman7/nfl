@@ -800,7 +800,8 @@ a time.
 - **This Week's Matchups:** one card per game (`egGameCard()`), grouped by day only (the card has the
   kickoff time), live games first, finished games last (see "Game order"). A card shows each side's spread or score, then before kickoff
   the +EDGE win chance (the board's `win.adj`), the +EDGE line (the board's feed, as the old row's
-  "Board") and the total, then the stadium, the forecast or Indoors, and Division game.
+  "Board") and the total, then the stadium, the forecast (temperature, chance of rain
+  and wind at kickoff; rain added Jan 1, 2027) or Indoors, and Division game.
 - **The matchup page** (this week only; other weeks are as before) gets, under the header and box
   score: sticky jump chips (Overview, Matchup, Players, Usage, +EDGE prices, More), the game
   breakdown (its panels fold at every width in the look; `bkFolds()` in `breakdown.js`), then:

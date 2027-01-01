@@ -19,7 +19,7 @@ const EG_LG = {
   final: g => isFinal(g),
   start: g => gameStart(g),
   timeTbd: g => !g.gametime,
-  where: (g, started) => [g.stadium, g.indoor === true ? "Indoors" : !started && WX[g.id] ? `${WX[g.id].temp}°${WX[g.id].wind != null ? `, ${WX[g.id].wind} mph wind` : ""}` : null, g.divisional ? "Division game" : null],
+  where: (g, started) => [g.stadium, g.indoor === true ? "Indoors" : !started && WX[g.id] ? `${WX[g.id].temp}°${WX[g.id].pop != null ? `, ${WX[g.id].pop}% rain` : ""}${WX[g.id].wind != null ? `, ${WX[g.id].wind} mph wind` : ""}` : null, g.divisional ? "Division game" : null],
   slateId: g => g.id,
   boardUrl: g => boardGameUrl(g),
   games: t => t.games || [],                            // a team's played games, each with res and allowed
