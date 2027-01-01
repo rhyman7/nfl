@@ -4,6 +4,7 @@
 // forecast. Indoor stadiums are labeled on the card and skipped here.
 
 const WX_API = "https://api.open-meteo.com/v1/forecast";
+const WATCH = {};                           // { [game id]: the Weather watch panel's reading }
 const WX_DAYS = 16;                         // Open-Meteo's forecast horizon
 
 // Every lookup gives up after 6 seconds, so a slow weather service can't hold up a page (the PDF
@@ -45,7 +46,7 @@ function startWeather(games, rerender) {
       const params = new URLSearchParams({
         latitude: chunk.map(([, p]) => p.lat).join(","),
         longitude: chunk.map(([, p]) => p.lon).join(","),
-        hourly: "temperature_2m,precipitation_probability,weather_code,wind_speed_10m",
+        hourly: "temperature_2m,precipitation_probability,weather_code,wind_speed_10m" + (typeof WW_HOURLY === "string" ? "," + WW_HOURLY : ""),
         temperature_unit: "fahrenheit",
         wind_speed_unit: "mph",
         timezone: "GMT",
@@ -64,6 +65,7 @@ function startWeather(games, rerender) {
     todo.forEach(g => {
       const f = fc[`${g.lat},${g.lon}`];
       if (!f) return;
+      if (typeof wwRead === "function") WATCH[g.id] = wwRead(f, gameStart(g), false);   // weather-watch.js
       // Nearest hour to kickoff, in GMT to match the API's timestamps.
       const hr = new Date(Math.round(gameStart(g).getTime() / 3600000) * 3600000);
       const key = hr.toISOString().slice(0, 16);
