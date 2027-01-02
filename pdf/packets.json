@@ -4,7 +4,7 @@
  "league": "nfl",
  "title": "NFL Week 17 Matchup Report",
  "dataGeneratedAt": "2027-01-01T15:51:49.171641+00:00",
- "generatedAt": "2027-01-01T23:38:27Z",
+ "generatedAt": "2027-01-02T04:08:07Z",
  "files": {
   "report": "report.pdf",
   "matchup": "matchups.pdf",
@@ -19,6 +19,7 @@
  ],
  "slate": {
   "best": [
+   17,
    18,
    19,
    20,
@@ -125,7 +126,7 @@
    "file": "NFL_Week17_LA-TB_packet",
    "pages": {
     "report": [
-     7
+     6
     ],
     "matchup": [
      10,
@@ -146,7 +147,7 @@
    "file": "NFL_Week17_MIN-NYJ_packet",
    "pages": {
     "report": [
-     8
+     7
     ],
     "matchup": [
      12,
@@ -167,7 +168,7 @@
    "file": "NFL_Week17_NO-ATL_packet",
    "pages": {
     "report": [
-     9
+     8
     ],
     "matchup": [
      14,
@@ -188,7 +189,7 @@
    "file": "NFL_Week17_NYG-DAL_packet",
    "pages": {
     "report": [
-     10
+     9
     ],
     "matchup": [
      16,
@@ -209,7 +210,7 @@
    "file": "NFL_Week17_PIT-TEN_packet",
    "pages": {
     "report": [
-     11
+     10
     ],
     "matchup": [
      18,
@@ -230,7 +231,7 @@
    "file": "NFL_Week17_SEA-CAR_packet",
    "pages": {
     "report": [
-     12
+     11
     ],
     "matchup": [
      20,
@@ -251,7 +252,7 @@
    "file": "NFL_Week17_LV-ARI_packet",
    "pages": {
     "report": [
-     13
+     12
     ],
     "matchup": [
      22,
@@ -272,7 +273,7 @@
    "file": "NFL_Week17_DET-CHI_packet",
    "pages": {
     "report": [
-     14
+     13
     ],
     "matchup": [
      24,
@@ -293,7 +294,7 @@
    "file": "NFL_Week17_PHI-SF_packet",
    "pages": {
     "report": [
-     15
+     14
     ],
     "matchup": [
      26,
@@ -314,7 +315,7 @@
    "file": "NFL_Week17_DEN-NE_packet",
    "pages": {
     "report": [
-     16
+     15
     ],
     "matchup": [
      28,
@@ -335,7 +336,7 @@
    "file": "NFL_Week17_HOU-GB_packet",
    "pages": {
     "report": [
-     17
+     16
     ],
     "matchup": [
      30,
