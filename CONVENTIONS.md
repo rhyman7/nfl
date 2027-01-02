@@ -259,6 +259,13 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
 
 ## Matchup page
 
+- **A side the value board flags is a bet only when it has a stake (Jan 2, 2027; Outstanding tracker L21, mockup approved
+  by Ryan).** The board's feed lists every flagged side with its `stake` and `held`. `boardBetWord()` in `common.js` gives the
+  word, and the week list, the game header, the Overview panel and the +EDGE prices verdict all use it: "Bet sheet" (highlighted)
+  with a stake; "Tracked, no stake" when a release rule holds it; "Model lean, no stake" for the model's opinion alone; "Flagged on
+  the board" on a feed built before those fields. Never call a $0 side a bet or highlight it. On the +EDGE prices cards EV per $1 is
+  the board's record-adjusted value (`ev_rec`), with the model's own number under it as "Model claims". The NFL and CFB sites
+  change together.
 - **Stat radars (Dec 17, 2026; Master tracker M40, mockup approved by Ryan).** `radar.js` (the
   same file on the NFL and CFB sites; every data difference is picked by which field exists, never
   by a site flag) draws `<section id="eg-radar">` in the +EDGE look, between Matchup and Players,
@@ -271,6 +278,8 @@ explained and Ratings explained). `print.html` is not: it is only the PDFs' sour
     percentiles among the same position in every team's Passing, Rushing or Receiving table
     (`RADAR_PLAYER`; interceptions flipped). The radar needs 3+ games in his game log
     (`RADAR_MIN_GAMES`), otherwise the table only. Percentile tags: 75+, 26-74, 25 and under.
+  - The tap text takes the series in the order they are drawn: the defense is 0, the offense 1 (it had them swapped
+    until Jan 2, 2027, Outstanding tracker L21).
   - Screen only (`no-print` wrap and a print rule in `edge.css`): printed matchups, packets and PDFs
     are unchanged. Display only: it reads `data.json`, no model or betting logic. A failure hides
     the section and never breaks the page.
@@ -833,8 +842,10 @@ a time.
   - **+EDGE prices:** moneyline, spread and total cards with Model chance (called "True prob" until Dec 29, 2026; second review F48, the boards' word since B16), Fair odds, the posted price
     and EV per $1, from the board's bet list; other lines from its alternate-line table's
     market-adjusted projection (`*_proj`, which equals the bet list at the posted line). The line
-    buttons step through it. The verdict line is the board's bet sheet (its feed), so it always
-    matches the header's "Bet sheet". Hidden when the board has no game for it.
+    buttons step through it. EV per $1 is the board's record-adjusted one (`ev_rec`), green only when it is
+    positive, with the model's own number under it in grey as "Model claims", as the board does
+    (Outstanding tracker L21, Jan 2, 2027; before, the raw claim showed in green). The verdict line is the
+    board's bet sheet (its feed), so it always matches the header. Hidden when the board has no game for it.
   - **More on this game:** Head to head (with pace and betting trends) and Full team stats fold
     behind two headers. They stay in place in the page (they print); only the screen hides them.
 - **EPA** (Nov 30; mockup "EPA and Weekly edges" approved): `epa.js` calls `egEpaDraw()` at the end

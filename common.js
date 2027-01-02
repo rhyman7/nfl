@@ -124,6 +124,15 @@ function boardSpreadText(g, bg) {
 function boardBetText(b) {
   return `${b.pick.replace(/ -(?=\d)/, " " + MINUS)}${b.odds != null ? ` (${b.odds > 0 ? "+" : MINUS}${Math.abs(b.odds)})` : ""}`;
 }
+// What the board does with a side it flags (its feed's `stake` and `held`; Outstanding tracker L21): only a side with
+// a stake is on the bet sheet. The words are the board's own; a feed built before those fields says neither.
+function boardBetWord(b) {
+  if (b.stake > 0) return "Bet sheet";
+  return b.held ? "Tracked, no stake" : b.stake == null ? "Flagged on the board" : b.tier === "model" ? "Model lean, no stake" : "No stake";
+}
+function boardBetsHtml(bets) {
+  return bets.map(b => `<span class="${b.stake > 0 ? "vb-bet" : "vb-none"}">${escapeHtml(boardBetWord(b))}: ${escapeHtml(boardBetText(b))}</span>`).join(" ");
+}
 
 // Big-play-capped yards (data/capped.json, scripts/capped.py): each player's yards with every
 // completion, catch and run counted at no more than the league's 97.5th percentile, as a share of
@@ -594,7 +603,7 @@ function heroBoard(g) {
   const gap = bg.mkt_spread != null ? bg.margin - bg.mkt_spread : null;
   const lean = gap == null || Math.abs(gap) < 0.5 ? "" : ` (${abbrOf(gap > 0 ? g.home : g.away)} side by ${Math.abs(gap).toFixed(1)})`;
   const bets = bg.bets.length
-    ? bg.bets.map(b => `<span class="vb-bet">Bet sheet: ${escapeHtml(boardBetText(b))}</span>`).join(" ")
+    ? (bg.bets.some(b => b.stake > 0) ? "" : `<span class="vb-none">No bet.</span> `) + boardBetsHtml(bg.bets)
     : `<span class="vb-none">Not on the bet sheet</span>`;
   return `<div class="hero-board">
     <span class="vb-lbl">Value board</span>
